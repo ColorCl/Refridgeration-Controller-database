@@ -1,1 +1,442 @@
 ACCESS|From the standard display press PRG to get the password prompt (PSd), press PRG again and enter the password digit by digit, confirming each with PRG. Factory passwords: User 1000, Service 2000, Manufacturer 1234. Move between parameters with UP/DOWN, press PRG to change and save a value. Exit by holding PRG for 3 seconds or with ESC; the display returns by itself after about 3 minutes without key presses.
+P|System|U000|User pump 1: maintenance hour threshold (x100)||0|999|99|h
+P|System|U001|User pump 1: reset hour counter||0|1|0|
+P|System|U002|User pump 1: operating mode (0 = auto, 1 = off, 2 = on)||0|2|0|
+P|System|U003|User pump 2: maintenance hour threshold (x100)||0|999|99|h
+P|System|U004|User pump 2: reset hour counter||0|1|0|
+P|System|U005|User pump 2: operating mode (0 = auto, 1 = off, 2 = on)||0|2|0|
+P|System|U006|Cooling set point: minimum limit|setpoint_min_limit|-99.9|999.9|5.0|°C/°F
+P|System|U007|Cooling set point: maximum limit|setpoint_max_limit|-99.9|999.9|20.0|°C/°F
+P|System|U008|Heating set point: minimum limit||0.0|999.9|30.0|°C/°F
+P|System|U009|Heating set point: maximum limit||0.0|999.9|45.0|°C/°F
+P|System|U010|Enable set point compensation (0/1 = no/yes)||0|1|0|
+P|System|U011|Cooling compensation: start||-99.9|999.9|25.0|°C/°F
+P|System|U012|Cooling compensation: end||-99.9|999.9|35.0|°C/°F
+P|System|U013|Cooling compensation: maximum value||-99.9|999.9|5.0|K/R
+P|System|U014|Heating compensation: start||-99.9|999.9|5.0|°C/°F
+P|System|U015|Heating compensation: end||-99.9|999.9|-10|°C/°F
+P|System|U016|Heating compensation: maximum value||-99.9|999.9|5.0|K/R
+P|System|U017|Enable scheduler (0/1 = no/yes)||0|1|0|
+P|System|U018|Time band: start hours||0|23|17|h
+P|System|U019|Time band: start minutes||0|59|30|min
+P|System|U020|Time band: end hours||0|23|7|h
+P|System|U021|Time band: end minutes||0|59|0|min
+P|System|U022|Type of changeover in time band (0 = off, 1 = 2nd set point)||0|1|0|
+P|System|U023|2nd cooling set point||U006|U007|10.0|°C/°F
+P|System|U024|2nd heating set point||U008|U009|35.0|°C/°F
+P|System|U025|Remote set point: analogue input (0 = 0-5 V, 1 = 0-10 V, 2 = 4-20 mA)||0|2|0|
+P|System|U026|Remote set point: minimum value||-99.9|999.9|5.0|°C/°F
+P|System|U027|Remote set point: maximum value||-99.9|99.9|35.0|°C/°F
+P|System|U028|Remote set point: offset||-99.9|99.9|0.0|K/R
+P|System|U031|High water temperature alarm: offset|high_temp_alarm|0.0|99.9|10.0|K/R
+P|System|U032|High water temperature alarm: delay at start-up||0|99|15|min
+P|System|U033|High water temperature alarm: delay when running|alarm_delay|0|999|180|s
+P|System|U034|Operating mode changeover (0 = keypad, 1 = digital input)||0|1|0|
+P|System|U035|Cooling/heating changeover delay||0|999|15|min
+P|System|U036|Control probe at start-up (0 = return, 1 = delivery)||0|1|0|
+P|System|U037|PID control delay at start-up/operation||0|999|180|s
+P|System|U038|Control probe when running (0 = return, 1 = delivery)||0|1|1|
+P|System|U039|PID at start-up: Kp||0.0|999.9|50.0|
+P|System|U040|PID at start-up: Ti (0 = integral action disabled)||0|999|0|s
+P|System|U041|PID at start-up: Td (0 = derivative action disabled)||0|99|0|s
+P|System|U042|PID when running: Kp||0.0|999.9|50.0|
+P|System|U043|PID when running: Ti (0 = integral action disabled)||0|999|0|s
+P|System|U044|PID when running: Td (0 = derivative action disabled)||0|99|0|s
+P|System|U045|User pump flow alarm: delay at start-up||0|999|10|s
+P|System|U046|User pump flow alarm: delay when running||0|99|3|s
+P|System|U047|Compressor start delay after user pump|compressor_start_delay|0|999|30|s
+P|System|U048|User pump shutdown delay after compressor||0|999|180|s
+P|System|U049|User pump rotation time||0|999|12|h
+P|System|U050|User side frost protection: alarm threshold||-99.9|999.9|-0.8|°C/°F
+P|System|U051|User side frost protection: differential||0.0|999.9|30.0|K/R
+P|System|U052|User side frost protection: delay time at 1K||0|999|30|s
+P|System|U053|Unit OFF: frost protection set point||-99.9|999.9|4.0|°C/°F
+P|System|U054|Unit OFF: frost protection differential||0.0|99.9|2.0|K/R
+P|System|U055|User return temperature probe: offset|probe_calibration|-99.9|99.9|0.0|K/R
+P|System|U056|User delivery temperature probe: offset|probe_calibration|-99.9|99.9|0.0|K/R
+P|System|U057|Remote alarm: input logic (0/1 = NC/NO)||0|1|0|
+P|System|U058|Cooling/heating input: logic (0/1 = NO/NC)||0|1|1|
+P|System|U059|Remote ON/OFF: input logic (0/1 = NC/NO)||0|1|1|
+P|System|U060|User pump flow switch: input logic (0/1 = NC/NO)||0|1|0|
+P|System|U061|User pump overload protector: input logic (0/1 = NC/NO)||0|1|0|
+P|System|U062|2nd set point: input logic (0/1 = NO/NC)||0|1|1|
+P|System|U063|User pump: input logic (0/1 = NC/NO)||0|1|0|
+P|System|U064|Global alarm relay: output logic (0/1 = NC/NO)||0|1|0|
+P|System|U065|Free cooling valve: output logic (0/1 = NC/NO)||0|1|0|
+P|System|U066|Frost protection heater: output logic (0/1 = NO/NC)||0|1|0|
+P|System|U067|Alarm relay configuration (0/1 = control alarms/all)||0|1|0|
+P|System|U068|Free cooling: enable (0/1 = no/yes)||0|1|0|
+P|System|U069|Free cooling: activation differential||0.0|99.9|3.0|K/R
+P|System|U070|Free cooling: hysteresis||0.0|99.9|1.5|K/R
+P|System|U071|Design free cooling delta T||0.0|99.9|8.0|K/R
+P|System|U072|Water free cooling: valve closing threshold||-999.9|999.9|5.0|°C/°F
+P|System|U073|Water free cooling: valve closing differential||0.0|99.9|3.0|K/R
+P|System|U074|Free cooling type (0 = air, 1 = remote coil, 2 = water)||0|2|0|
+P|System|U075|Frost protection type (0 = heater, 1 = pump, 2 = heater/pump)||0|2|2|
+P|System|U076|Number of user pumps||1|2|1|
+P|System|U077|Type of unit (0 = CH, 1 = HP, 2 = CH/HP, 3 = condensing unit CH, 4 = condensing unit CH/HP, 5 = air/air CH, 6 = air/air CH/HP, 7 = water/water CH/HP with hydronic reversal)||0|7|0|
+P|System|U078|User pump in standby: enable on-off cycles (0/1 = no/yes)||0|1|0|
+P|System|U079|User pump in standby: on time||1|15|3|min
+P|System|U080|User pump in standby: off time||3|99|15|min
+P|System|U081|Pressure alarm reset configuration||0|7|7|
+P|System|U082|Frost protection type (0 = evaporation temperature, 1 = delivery water temperature)||0|1|0|
+P|System|U083|Type of automatic changeover (0 = disabled, 1 = outside temperature, 2 = air return temperature, 3 = delivery water temperature)||0|3|0|
+P|System|U084|Automatic changeover threshold (type 1 only)||-99.9|99.9|23|°C/°F
+P|System|U085|Automatic changeover dead band||0|99.9|2|K/R
+P|System|U086|Automatic changeover set point lower limit||-99.9|999.9|0|°C/°F
+P|System|U087|Automatic changeover set point upper limit||-99.9|999.9|80|°C/°F
+P|System|U088|Frost protection heater position (0 = user, 1 = source, 2 = user and source; WW units)||0|2|0|
+P|System|U089|Probe type for capacity request from analogue input (0 = 0-5 V, 1 = 0-10 V, 2 = 4-20 mA)||0|2|0|
+P|System|U090|Offset for capacity request from analogue input||U091|U092|0|%
+P|System|U091|Minimum value for capacity request from analogue input||-999.9|999.9|0|%
+P|System|U092|Maximum value for capacity request from analogue input||-999.9|999.9|0|%
+P|System|U093|Flow alarm management from flow switch (0 = manual, 1 = 3 attempts)||0|1|0|
+P|Compressor|C000|Compressor 1 circuit 1: maintenance hour threshold (x100)||0|999|99|h
+P|Compressor|C001|Compressor 1 circuit 1: reset hour counter||0|1|0|
+P|Compressor|C002|Compressor 1 circuit 1: operating mode (0 = auto, 1 = off, 2 = on)||0|2|0|
+P|Compressor|C003|Compressor 2 circuit 1: maintenance hour threshold (x100)||0|999|99|h
+P|Compressor|C004|Compressor 2 circuit 1: reset hour counter||0|1|0|
+P|Compressor|C005|Compressor 2 circuit 1: operating mode (0 = auto, 1 = off, 2 = on)||0|2|0|
+P|Compressor|C006|Compressor 1 circuit 2: maintenance hour threshold (x100)||0|999|99|h
+P|Compressor|C007|Compressor 1 circuit 2: reset hour counter||0|1|0|
+P|Compressor|C008|Compressor 1 circuit 2: operating mode (0 = auto, 1 = off, 2 = on)||0|2|0|
+P|Compressor|C009|Compressor 2 circuit 2: maintenance hour threshold (x100)||0|999|99|h
+P|Compressor|C010|Compressor 2 circuit 2: reset hour counter||0|1|0|
+P|Compressor|C011|Compressor 2 circuit 2: operating mode (0 = auto, 1 = off, 2 = on)||0|2|0|
+P|Compressor|C012|Minimum compressor on time|compressor_min_on_time|30|999|180|s
+P|Compressor|C013|Minimum compressor off time|compressor_min_off_time|30|999|60|s
+P|Compressor|C014|Minimum time between consecutive compressor starts||300|999|360|s
+P|Compressor|C015|Compressor load up time||5|999|30|s
+P|Compressor|C016|Compressor load down time||5|999|10|s
+P|Compressor|C017|Maximum high pressure threshold (HP)||0.0|999.9|65.0|°C/°F
+P|Compressor|C018|Minimum low pressure threshold (LP)||-99.9|99.9|0.2|bar/psi
+P|Compressor|C020|Maximum circuit destabilisation time||5|999|240|min
+P|Compressor|C021|Circuit capacity distribution (0 = balanced, 1 = grouped)||0|1|0|
+P|Compressor|C022|Circuit 1: discharge temperature offset|probe_calibration|-99.9|99.9|0.0|K/R
+P|Compressor|C023|Circuit 1: suction temperature offset|probe_calibration|-99.9|99.9|0.0|K/R
+P|Compressor|C024|Circuit 2: discharge temperature offset|probe_calibration|-99.9|99.9|0.0|K/R
+P|Compressor|C025|Circuit 2: suction temperature offset|probe_calibration|-99.9|99.9|0.0|K/R
+P|Compressor|C026|Circuit 1: condensing pressure offset|probe_calibration|-99.9|99.9|0.0|bar/psi
+P|Compressor|C027|Circuit 1: evaporation pressure offset|probe_calibration|-99.9|99.9|0.0|bar/psi
+P|Compressor|C028|Circuit 1: condensing temperature offset|probe_calibration|-99.9|99.9|0.0|K/R
+P|Compressor|C029|Circuit 1: evaporation temperature offset|probe_calibration|-99.9|99.9|0.0|K/R
+P|Compressor|C030|Circuit 2: condensing pressure offset|probe_calibration|-99.9|99.9|0.0|bar/psi
+P|Compressor|C031|Circuit 2: evaporation pressure offset|probe_calibration|-99.9|99.9|0.0|bar/psi
+P|Compressor|C032|Circuit 2: condensing temperature offset|probe_calibration|-99.9|99.9|0.0|K/R
+P|Compressor|C033|Circuit 2: evaporation temperature offset|probe_calibration|-99.9|99.9|0.0|K/R
+P|Compressor|C034|HP pressure switch: input logic (0/1 = NC/NO)||0|1|0|
+P|Compressor|C035|Compressor overload protector: input logic (0/1 = NC/NO)||0|1|0|
+P|Compressor|C036|Compressor: input logic (0/1 = NO/NC)||0|1|0|
+P|Compressor|C037|Evaporation pressure probe type (0 = 0-5 V, 1 = 4-20 mA)||0|1|0|
+P|Compressor|C038|Evaporation pressure probe: minimum value|pressure_transmitter_range|-1.0|99.9|0.0|bar/psi
+P|Compressor|C039|Evaporation pressure probe: maximum value|pressure_transmitter_range|0.0|99.9|17.3|bar/psi
+P|Compressor|C040|Condensing pressure probe type (0 = 0-5 V, 1 = 4-20 mA)||0|1|0|
+P|Compressor|C041|Condensing pressure probe: minimum value|pressure_transmitter_range|-1.0|99.9|0.0|bar/psi
+P|Compressor|C042|Condensing pressure probe: maximum value|pressure_transmitter_range|0.0|99.9|45.0|bar/psi
+P|Compressor|C043|Discharge temperature probe type (0 = NTC, 1 = NTC-HT)||0|1|1|
+P|Compressor|C044|Enable destabilisation (0/1 = no/yes)||0|1|1|
+P|Compressor|C045|Refrigerant (3 = R407C, 4 = R410A, 6 = R290, 10 = R744, 22 = R32 ...; read only)|refrigerant_type|0|99|4|
+P|Compressor|C046|Number of unit circuits||1|2|1|
+P|Compressor|C047|Type of compressors used (0 = 1 on/off, 1 = 2 on/off, 2 = 1 BLDC, 3 = 1 BLDC + on/off)||0|3|0|
+P|Compressor|C049|LP pressure switch: alarm delay from compressor start (0 = alarm also with compressors off)||0|999|90|s
+P|Compressor|C050|LP pressure switch: alarm delay when running||0|999|15|s
+P|Compressor|C051|Low pressure switch input logic (0 = NC, 1 = NO)||0|1|0|
+P|BLDC and inverter|P000|Minimum evaporation temperature: custom limit||-99.9|999.9|-25.0|°C/°F
+P|BLDC and inverter|P001|Maximum condensing temperature: custom limit||-99.9|999.9|70.0|°C/°F
+P|BLDC and inverter|P003|Out of envelope alarm delay||0|999|120|s
+P|BLDC and inverter|P004|Low pressure differential alarm delay||0|999|60|s
+P|BLDC and inverter|P005|Minimum BLDC speed threshold for circuit destabilisation||0|999|35|s
+P|BLDC and inverter|P006|Oil recovery: minimum request for activation||0.0|100.0|35.0|%
+P|BLDC and inverter|P007|Oil recovery: minimum speed for activation||0.0|999.9|35.0|rps
+P|BLDC and inverter|P008|Oil recovery: compressor running time at low speed||0|999|15|min
+P|BLDC and inverter|P009|Oil recovery: forced compressor speed time||0|999|3|min
+P|BLDC and inverter|P010|Oil recovery: forced compressor speed value||0.0|999.9|50.0|rps
+P|BLDC and inverter|P011|Oil equalisation: solenoid valve opening time at start-up||0|999|30|s
+P|BLDC and inverter|P012|Oil equalisation: solenoid valve opening time||0|999|3|s
+P|BLDC and inverter|P013|Oil equalisation: minimum solenoid valve closed time||0|999|1|min
+P|BLDC and inverter|P014|Oil equalisation: maximum solenoid valve closed time||0|999|15|min
+P|BLDC and inverter|P015|Oil equalisation: solenoid valve closed time increment||0|999|20|min
+P|BLDC and inverter|P016|Oil equalisation valve: output logic (0/1 = NO/NC)||0|1|0|
+P|BLDC and inverter|P017|Enable oil equalisation (0/1 = no/yes)||0|1|0|
+P|BLDC and inverter|P018|Enable oil recovery (0/1 = no/yes)||0|1|0|
+P|BLDC and inverter|P019|BLDC compressor circuit 1: operating mode (0 = auto, 1 = 0% ... 101 = 100%)||0|101|0|
+P|BLDC and inverter|P020|BLDC compressor circuit 2: operating mode (0 = auto, 1 = 0% ... 101 = 100%)||0|101|0|
+P|BLDC and inverter|P021|Maximum delta P at start-up||0.0|2000.0|900.0|kPa
+P|BLDC and inverter|P022|EVD: maximum pre-opening time for pressure equalisation||0|999|10|s
+P|BLDC and inverter|P023|EVD: pre-opening value for pressure equalisation||0.0|100.0|50.0|%
+P|BLDC and inverter|P024|Start-up speed||20.0|120.0|50.0|rps
+P|BLDC and inverter|P025|Custom speed: maximum value||0.0|999.9|120.0|rps
+P|BLDC and inverter|P026|Custom speed: minimum value||0.0|999.9|20.0|rps
+P|BLDC and inverter|P027|BLDC speed request threshold to start compressor||0|100|45|%
+P|BLDC and inverter|P028|BLDC speed request threshold % to start 2nd on/off compressor||20|100|85|%
+P|BLDC and inverter|P029|BLDC speed request threshold % to stop 2nd on/off compressor||20|100|25|%
+P|BLDC and inverter|P030|Skip frequency: centre point||0.0|999.9|0.0|Hz
+P|BLDC and inverter|P031|Skip frequency: band||0.0|999.9|0.0|Hz
+P|BLDC and inverter|P032|Enable motor over-temperature alarm (PTC) (0/1 = no/yes)||0|1|0|
+P|BLDC and inverter|P033|Motor over-temperature delay (PTC)||0|999|0|s
+P|BLDC and inverter|P034|Enable crankcase heater function (0/1 = no/yes)||0|1|0|
+P|Valve|E000|EEV circuit 1: manual mode (0/1 = no/yes)||0|1|0|
+P|Valve|E001|EEV circuit 1: steps in manual mode||0|65535|0|steps
+P|Valve|E002|EEV circuit 2: manual mode (0/1 = no/yes)||0|1|0|
+P|Valve|E003|EEV circuit 2: steps in manual mode||0|65535|0|steps
+P|Valve|E004|Superheat in cooling: set point|superheat_setpoint|-40.0|180.0|6.0|K/R
+P|Valve|E005|Superheat in cooling: Kp||0.0|800.0|15.0|
+P|Valve|E006|Superheat in cooling: Ti||0.0|1000.0|150.0|s
+P|Valve|E007|Superheat in cooling: Td||0.0|800.0|1.0|s
+P|Valve|E008|Superheat in heating: set point||-40.0|180.0|6.0|K/R
+P|Valve|E009|Superheat in heating: Kp||0.0|800.0|15.0|
+P|Valve|E010|Superheat in heating: Ti||0.0|1000.0|150.0|s
+P|Valve|E011|Superheat in heating: Td||0.0|800.0|1.0|s
+P|Valve|E012|LowSH in cooling: threshold||-40.0|180.0|1.0|K/R
+P|Valve|E013|LowSH in cooling: Ti||0.0|800.0|10.0|s
+P|Valve|E014|LowSH in heating: threshold||-40.0|180.0|1.0|K/R
+P|Valve|E015|LowSH in heating: Ti||0.0|800.0|10.0|s
+P|Valve|E016|LOP in cooling: threshold||-60.0|200.0|-5.0|°C/°F
+P|Valve|E017|LOP in cooling: Ti||0.0|800.0|5.0|s
+P|Valve|E018|LOP in heating: threshold||-60.0|200.0|-50.0|°C/°F
+P|Valve|E019|LOP in heating: Ti||0.0|800.0|5.0|s
+P|Valve|E020|MOP in cooling: threshold||-60.0|200.0|30.0|°C/°F
+P|Valve|E021|MOP in cooling: Ti||0.0|800.0|15.0|s
+P|Valve|E022|MOP in heating: threshold||-60.0|200.0|20.0|°C
+P|Valve|E023|MOP in heating: Ti||0.0|800.0|15.0|s
+P|Valve|E024|LowSH: alarm delay time||0|18000|300|s
+P|Valve|E025|LOP: alarm delay time||0|18000|300|s
+P|Valve|E026|MOP: alarm delay time||0|18000|300|s
+P|Valve|E032|Valve opening % at start-up in cooling (EVAP/EEV capacity ratio)||0|100|100|%
+P|Valve|E033|Valve opening % at start-up in heating (EVAP/EEV capacity ratio)||0|100|100|%
+P|Valve|E034|Control delay after pre-positioning||3|18000|6|s
+P|Valve|E046|EVD evolution: valve type (1 = CAREL EXV ...; see EVD evolution manual)||1|35|1|
+P|Valve|E047|EEV driver (0 = disabled, 1 = built-in, 2 = EVD evolution)||0|2|0|
+P|Source|S000|Source pump 1: maintenance hour threshold (x100)||0|999|99|h
+P|Source|S001|Source pump 1: reset hour counter||0|1|0|
+P|Source|S002|Source pump 1: operating mode (0 = auto, 1 = off, 2 = on)||0|2|0|
+P|Source|S008|Source fan 1 circuit 1: maintenance hour threshold (x100)||0|999|99|h
+P|Source|S009|Source fan 1 circuit 1: reset hour counter||0|1|0|
+P|Source|S010|Source on/off fan 1 circuit 1: operating mode (0 = auto, 1 = off, 2 = on)|fan_mode|0|2|0|
+P|Source|S011|Source modulating fan circuit 1: operating mode (0 = auto, 1 = 0%, 2 = 1% ... 101 = 100%)||0|101|0|
+P|Source|S012|Source fan 1 circuit 2: maintenance hour threshold (x100)||0|999|99|h
+P|Source|S013|Source fan 1 circuit 2: reset hour counter||0|1|0|
+P|Source|S014|Source on/off fan 1 circuit 2: operating mode (0 = auto, 1 = off, 2 = on)||0|2|0|
+P|Source|S015|Source modulating fan circuit 2: operating mode (0 = auto, 1 = 0% ... 101 = 100%)||0|101|0|
+P|Source|S016|Source fan: cold climate temperature threshold||-999.9|999.9|-0.5|°C/°F
+P|Source|S017|Source fan: minimum cold climate speed||0.0|100.0|10.0|%
+P|Source|S018|Source fan: cold climate speed at start-up||0.0|100.0|50.0|%
+P|Source|S019|Source fan: cold climate speed at start-up time||0|300|5|s
+P|Source|S020|Enable noise reduction (0/1 = no/yes)||0|1|0|
+P|Source|S021|Noise reduction time band: start hours||0|23|22|h
+P|Source|S022|Noise reduction time band: start minutes||0|59|30|min
+P|Source|S023|Noise reduction time band: end hours||0|23|8|h
+P|Source|S024|Noise reduction time band: end minutes||0|59|30|min
+P|Source|S025|Source fan: noise reduction set point||0.0|999.9|45.0|°C/°F
+P|Source|S026|Compressor start delay after pump start||0|999|30|s
+P|Source|S027|Pump (source) shutdown delay after compressor off||0|999|10|s
+P|Source|S028|Source fan in cooling: set point||-999.9|999.9|30.0|°C/°F
+P|Source|S029|Source fan in heating: set point||0.0|99.9|10.0|°C/°F
+P|Source|S031|Source fan in cooling: set point at start-up||0.0|999.9|45.0|°C/°F
+P|Source|S032|Source fan: delay at start-up in cooling||0|999|240|s
+P|Source|S034|Source fan: differential in cooling||0.0|99.9|15.0|K
+P|Source|S035|Source fan: differential in heating||0.0|99.9|5.0|K
+P|Source|S036|Modulating source fan: minimum speed value||0.0|100.0|20.0|%
+P|Source|S037|Modulating source fan: maximum speed value||0.0|100.0|80.0|%
+P|Source|S039|Defrost: start temperature||-99.9|99.0|-1.0|°C/°F
+P|Source|S040|Defrost: reset start defrost delay threshold||S039|99.9|1.0|°C/°F
+P|Source|S041|Defrost: delay at start-up||0|999|30|min
+P|Source|S042|Defrost: end temperature|defrost_end_temp|-999.9|999.9|52.0|°C/°F
+P|Source|S043|Enable sliding defrost (0/1 = no/yes)||0|1|0|
+P|Source|S044|Operation time at minimum capacity before cycle reversing||0|999|20|s
+P|Source|S045|Running time at minimum capacity after reversing cycle||0|999|30|s
+P|Source|S046|Defrost: minimum duration||0|99|1|min
+P|Source|S047|Defrost: maximum duration|defrost_max_duration|0|99|5|min
+P|Source|S048|Dripping: duration (0 = dripping not performed)|drip_time|0|999|90|s
+P|Source|S049|Post-dripping: duration (0 = not performed)||0|999|30|s
+P|Source|S050|Minimum delay between consecutive defrosts||0|999|20|min
+P|Source|S051|BLDC compressor speed in defrost||0.0|999.9|80.0|rps
+P|Source|S052|BLDC compressor speed for reversing the cycle when defrosting||0.0|999.9|40.0|rps
+P|Source|S053|Defrost synchronisation (0 = independent, 1 = separate, 2 = simultaneous)||0|2|0|
+P|Source|S054|4-way valve: pressure differential for reversing||0.0|999.9|3.0|bar/psi
+P|Source|S055|Compressor after defrost (0/1 = on/off)||0|1|0|
+P|Source|S056|BLDC smart start: duration||0|999|20|s
+P|Source|S057|Source frost protection: alarm threshold||-999.9|999.9|-0.8|K/R
+P|Source|S058|Source frost protection: alarm differential||0.0|999.9|30.0|K/R
+P|Source|S059|Frost protection alarm delay at threshold -1K||0|999|30|s
+P|Source|S060|Source: outside air temperature probe offset|probe_calibration|-99.9|99.9|0.0|K/R
+P|Source|S061|Source fan: output logic (0/1 = NO/NC)||0|1|0|
+P|Source|S062|Source pump: output logic (0/1 = NO/NC)||0|1|0|
+P|Source|S063|Reversing valve: output logic (0/1 = NO/NC)||0|1|0|
+P|Source|S064|Type of source air circuit (0 = independent, 1 = common)||0|1|0|
+P|Source|S065|Type of source fan (0/1 = modulating/on-off)||0|1|0|
+P|Source|S066|Source water flow type (0 = independent, 1 = common)||0|1|1|
+P|Source|S068|Unit type (0 = air, 1 = water)||0|1|0|
+P|Source|S069|Defrost with fans: outside temperature threshold (0.0 °C/32.0 °F = function disabled)||0.0|99.9|0.0|
+P|Source|S070|Condenser 1 frost temperature probe offset|probe_calibration|-99.9|99.9|0|
+P|Source|S071|Condenser 2 frost temperature probe offset|probe_calibration|-99.9|99.9|0|
+P|Source|S072|Source pump activation (0 = with unit on, 1 = with compressor on, 2 = modulating on/off with condensing temperature)||0|2|0|
+P|Source|S073|Compressor status at start defrost (0 = on minimum speed, 1 = off)||0|1|0|
+P|Source|S074|Logic for source fan/pump alarm from digital input||0|1|0|
+P|I/O configuration|Hc31|S1 configuration||0|8|7|
+P|I/O configuration|Hc32|S2 configuration||0|8|8|
+P|I/O configuration|Hc00|S3 configuration||0|8|0|
+P|I/O configuration|Hc34|S4 configuration||0|10|7|
+P|I/O configuration|Hc35|S5 configuration||0|10|8|
+P|I/O configuration|Hc03|S6 configuration||0|12|0|
+P|I/O configuration|Hc04|S7 configuration (DIN)||0|8|6|
+P|I/O configuration|Hc41|S1 configuration (circuit 2)||0|8|0|
+P|I/O configuration|Hc42|S2 configuration (circuit 2)||0|8|0|
+P|I/O configuration|Hc43|S3 configuration (circuit 2)||0|8|0|
+P|I/O configuration|Hc44|S4 configuration (circuit 2)||0|10|7|
+P|I/O configuration|Hc45|S5 configuration (circuit 2)||0|10|8|
+P|I/O configuration|Hc05|S6 configuration (circuit 2)||0|11|0|
+P|I/O configuration|Hc47|S7 configuration (circuit 2)||0|8|6|
+P|I/O configuration|Hc14|ID1 configuration|digital_input_config|0|10|1|
+P|I/O configuration|Hc15|ID2 configuration|digital_input_config|0|10|2|
+P|I/O configuration|Hc06|ID4 configuration|digital_input_config|0|10|0|
+P|I/O configuration|Hc07|ID5 configuration|digital_input_config|0|10|7|
+P|I/O configuration|Hc08|ID6 configuration|digital_input_config|0|10|6|
+P|I/O configuration|Hc16|ID1 configuration (circuit 2)||0|10|10|
+P|I/O configuration|Hc17|ID2 configuration (circuit 2)||0|10|2|
+P|I/O configuration|Hc09|ID4 configuration (circuit 2)||0|10|0|
+P|I/O configuration|Hc10|ID5 configuration (circuit 2)||0|10|0|
+P|I/O configuration|Hc11|ID6 configuration (circuit 2)||0|10|0|
+P|I/O configuration|Hc51|NO1 configuration||0|11|1|
+P|I/O configuration|Hc52|NO2 configuration||0|11|2|
+P|I/O configuration|Hc53|NO3 configuration||0|11|4|
+P|I/O configuration|Hc54|NO4 configuration||0|11|7|
+P|I/O configuration|Hc55|NO5 configuration||0|11|10|
+P|I/O configuration|Hc56|NO6 configuration||0|11|0|
+P|I/O configuration|Hc61|NO1 configuration (circuit 2)||0|8|1|
+P|I/O configuration|Hc62|NO2 configuration (circuit 2)||0|8|2|
+P|I/O configuration|Hc63|NO3 configuration (circuit 2)||0|8|4|
+P|I/O configuration|Hc64|NO4 configuration (circuit 2)||0|8|7|
+P|I/O configuration|Hc65|NO5 configuration (circuit 2)||0|8|0|
+P|I/O configuration|Hc66|NO6 configuration (circuit 2)||0|8|0|
+P|I/O configuration|Hc71|Y1 configuration (max 3 on panel model, 2 on DIN model)||0|3|1|
+P|I/O configuration|Hc72|Y2 configuration||0|3|3|
+P|I/O configuration|Hc81|Y1 configuration (circuit 2)||0|2|1|
+P|I/O configuration|Hc82|Y2 configuration (circuit 2)||0|2|0|
+P|I/O configuration|Hc13|Buzzer (0/1 = no/yes)||0|1|0|
+P|mCH2 legacy models|F003|Number of evaporators (0 = 1, 1 = 2)||0|1|0|
+P|mCH2 legacy models|F007|Probe S4 installed on the source heat exchanger (0 = no, 1 = yes)||0|1|0|
+P|mCH2 legacy models|F008|Frost protection alarm delay||0|999|10|
+P|mCH2 legacy models|F009|Supply air temperature limit threshold||0.0|99.9|14.0|°C
+P|mCH2 legacy models|F010|Supply air temperature limit differential||0.0|20.0|4.0|K
+P|mCH2 legacy models|F011|Heater digital output logic (0 = NO, 1 = NC)||0|1|0|
+P|mCH2 legacy models|F012|Offset on set point in cooling mode for the heaters||0.0|99.9|1.0|K
+P|mCH2 legacy models|F013|Differential on set point in cooling mode for the heaters||0.2|99.9|0.5|K
+P|mCH2 legacy models|F014|Offset on set point in heating mode for the heaters||0.0|99.9|3.0|K
+P|mCH2 legacy models|F015|Differential on set point in heating mode for the heaters||0.2|99.9|1.0|K
+P|mCH2 legacy models|F016|Heaters active during defrost (0 = no, 1 = yes)||0|1|0|
+P|mCH2 legacy models|F017|Supply fan operating mode (0 = always on, 1 = on by temperature control)||0|1|0|
+P|mCH2 legacy models|F018|Hot-start set point||0.0|99.9|40.0|°C
+P|mCH2 legacy models|F019|Hot-keep differential||0.0|99.9|5.0|K
+P|mCH2 legacy models|F020|Compressor request logic from digital input (0 = NC, 1 = NO)||0|1|1|
+P|mCH2 legacy models|F021|Mix delivery water temperature probe calibration (S1 expansion)||-99.9|99.9|0.0|K
+P|mCH2 legacy models|F022|Evaporator 2 water outlet temperature probe calibration (S2 expansion)||-99.9|99.9|0.0|K
+P|mCH2 legacy models|F023|Direct relationship between digital inputs and outputs for condensing unit (0 = no, 1 = yes)||0|1|0|
+P|mCH2 legacy models|F024|Manual heater 1 management (0 = auto, 1 = off, 2 = on)||0|2|0|
+P|mCH2 legacy models|F025|Manual heater 2 management (0 = auto, 1 = off, 2 = on)||0|2|0|
+P|mCH2 legacy models|F026|Compressors off at low outside temperature (air/air)||-40.0|99.9|-40.0|°C
+P|mCH2 legacy models|F027|Enable compressor capacity control (0/1 = no/yes)||0|1|0|
+P|mCH2 legacy models|F028|Air heating: probe for user heater temperature control (0 = room, 1 = supply)||||FALSE|
+P|BMS port|Hd00|BMS: serial address|network_address|1|247|1|
+P|BMS port|Hd01|BMS: baud rate (3 = 9600, 4 = 19200, 5 = 38400, 6 = 57600, 7 = 115200)|baud_rate|3|7|7|
+P|BMS port|Hd02|BMS: settings (0 = 8-none-1, 1 = 8-none-2, 2 = 8-even-1, 3 = 8-even-2, 4 = 8-odd-1, 5 = 8-odd-2)||0|5|1|
+P|BMS port|Hd07|BMS: supervisor database (0 = 32 bit, 1 = 16 bit)||0|1|0|
+P|Password|He00|User password|password|0000|9999|1000|
+P|Password|He01|Service password|password|0000|9999|2000|
+P|Password|He02|Manufacturer password|password|0000|9999|1234|
+P|Password|He03|Password for profile 1 (He04-He09 for profiles 2-7, defaults 0002-0007)||0000|9999|0001|
+P|Dashboard|SetU|Automatic set point changeover||U086|U087|23|°C/°F
+P|Settings|SEtC|Cooling set point|setpoint|U006|U007|7.0|°C/°F
+P|Settings|SEtH|Heating set point||U008|U009|40.0|°C/°F
+P|Settings|0-1|Unit on-off from keypad (0 = off, 1 = on)||0|1|0|
+P|Settings|ModE|Cooling/heating from keypad (0 = cooling, 1 = heating)||0|1|0|
+P|Settings|RES|Reset alarms from BMS (0/1 = no/yes)||0|1|0|
+P|Settings|DFr|Force defrost (0 = no, 1 = circuit 1, 2 = circuit 2, 3 = circuits 1 and 2)||0|3|0|
+P|Settings|ClrH|Reset alarm log (0/1 = no/yes)||0|1|0|
+P|Settings|UoM|Unit of measure (0 = °C/barg, 1 = °F/psig)|display_unit|0|1|0|
+P|Settings|rStr|Reset factory parameters||0|1|0|
+A|A01|Unit: number of permanent memory writes|other|Manual reset; fault
+A|A02|Unit: permanent memory writes|other|Manual reset; fault
+A|A03|Unit: remote alarm from digital input|door/DI|Manual reset; unit shutdown
+A|A04|Unit: remote set point probe|sensor|Automatic reset; standard set point used (delay 10 s)
+A|A05|Unit: user return water temperature probe|sensor|Automatic reset; unit shutdown (delay 10 s)
+A|A06|Unit: user delivery water temperature probe|sensor|Automatic reset; unit shutdown (delay 10 s)
+A|A08|Unit: user pump 1 overload|other|Manual reset
+A|A09|Unit: user pump 2 overload|other|Manual reset
+A|A10|Unit: flow switch (with user pump 1 active)|other|Manual reset; unit shutdown; delay U045/U046
+A|A11|Unit: flow switch (with user pump 2 active)|other|Manual reset; unit shutdown; delay U045/U046
+A|A12|Unit: user pump group|other|Manual reset; unit shutdown
+A|A13|Unit: user pump 1 maintenance|other|Automatic reset; hour threshold U000
+A|A14|Unit: user pump 2 maintenance|other|Automatic reset; hour threshold U003
+A|A15|Unit: high chilled water temperature|temperature|Automatic reset; delay U032/U033
+A|A16|Unit: source return water/air temperature probe|sensor|Automatic reset; free cooling and compensation disabled
+A|A17|Unit: source pump 1 maintenance|other|Automatic reset; hour threshold S000
+A|A18|Unit: free cooling warning|other|Manual reset; free cooling disabled
+A|A19|Circuit 1: condensing pressure probe|sensor|Automatic reset; circuit 1 shutdown
+A|A20|Circuit 1: condensing temperature probe|sensor|Automatic reset; circuit 1 shutdown
+A|A21|Circuit 1: evaporation pressure probe|sensor|Automatic reset; circuit 1 shutdown
+A|A22|Circuit 1: evaporation temperature probe|sensor|Automatic reset; circuit 1 shutdown
+A|A23|Circuit 1: discharge temperature probe|sensor|Automatic reset; circuit 1 shutdown
+A|A24|Circuit 1: suction temperature probe|sensor|Automatic reset; circuit 1 shutdown
+A|A25|Circuit 1: high pressure switch|pressure|Reset set by U081; circuit 1 shutdown
+A|A26|Circuit 1: high condensing pressure/temperature transducer|pressure|Manual reset; circuit 1 shutdown
+A|A27|Circuit 1: low pressure transducer|pressure|Automatic reset (3 attempts in 3600 s, then manual); circuit 1 shutdown
+A|A28|Circuit 1: frost protection temperature|temperature|Reset set by U081; circuit 1 shutdown; delay U052
+A|A29|Circuit 1: low pressure switch|pressure|Reset set by U081 (3 attempts in 3600 s); delay C049/C050
+A|A30|Circuit 1: compressor 1 overload|other|Manual reset; compressor 1 circuit 1 shutdown
+A|A31|Circuit 1: compressor 2 overload|other|Manual reset; compressor 2 circuit 1 shutdown
+A|A32|Circuit 1: compressor 1 maintenance|other|Automatic reset; hour threshold C000
+A|A33|Circuit 1: compressor 2 maintenance|other|Automatic reset; hour threshold C003
+A|A34|Circuit 1: source fan maintenance|other|Automatic reset; hour threshold S008
+A|A35|EVD circuit 1: low superheat (LowSH)|temperature|Manual reset; circuit 1 shutdown; delay E024
+A|A36|EVD circuit 1: LOP|temperature|Automatic reset; delay E025
+A|A37|EVD circuit 1: MOP|temperature|Automatic reset; circuit 1 shutdown; delay E026
+A|A38|EVD circuit 1: motor error|other|Manual reset; circuit 1 shutdown
+A|A39|EVD circuit 1: emergency closing|other|Automatic reset
+A|A40|EVD circuit 1: incomplete valve closing|other|Automatic reset
+A|A41|EVD circuit 1: offline|system/communication|Automatic reset; circuits 1 and 2 shutdown (delay 30 s)
+A|A42|Circuit 1: envelope alarm + zone alarm|pressure|Automatic reset (3 attempts in 3600 s); circuit 1 shutdown; delay P003
+A|A43|BLDC circuit 1: high pressure differential at start-up|pressure|Automatic reset; BLDC 1 not allowed to start (delay 5 min)
+A|A44|BLDC circuit 1: failed start-up|other|Automatic reset (5 attempts in 3600 s); circuit 1 shutdown
+A|A45|BLDC circuit 1: low pressure differential|pressure|Automatic reset; circuit 1 shutdown; delay P004
+A|A46|BLDC circuit 1: high gas discharge temperature|temperature|Manual reset; circuit 1 shutdown
+A|A47|Speed drive 1: offline|system/communication|Automatic reset; circuit 1/BLDC 1 shutdown (delay 30 s)
+A|A48|Speed drive 1: alarm + error code (see Power+ manual for the code)|other|Automatic reset (3 attempts in 3600 s); circuit 1/BLDC 1 shutdown
+A|A49|Unit: circuit 2 offline|system/communication|Automatic reset (delay 30 s)
+A|A50|Unit circuit 2: number of permanent memory writes|other|Manual reset; fault
+A|A51|Unit circuit 2: permanent memory writes|other|Manual reset; fault
+A|A52|Circuit 2: condensing pressure probe|sensor|Automatic reset; circuit 2 shutdown
+A|A53|Circuit 2: condensing temperature probe|sensor|Automatic reset; circuit 2 shutdown
+A|A54|Circuit 2: evaporation pressure probe|sensor|Automatic reset; circuit 2 shutdown
+A|A55|Circuit 2: evaporation temperature probe|sensor|Automatic reset; circuit 2 shutdown
+A|A56|Circuit 2: discharge temperature probe|sensor|Automatic reset; circuit 2 shutdown
+A|A57|Circuit 2: suction temperature probe|sensor|Automatic reset; circuit 2 shutdown
+A|A58|Circuit 2: high pressure switch|pressure|Reset set by U081; circuit 2 shutdown
+A|A59|Circuit 2: high condensing pressure/temperature transducer|pressure|Manual reset; circuit 2 shutdown
+A|A60|Circuit 2: low pressure transducer|pressure|Automatic reset (3 attempts in 3600 s, then manual); circuit 2 shutdown
+A|A61|Circuit 2: frost protection temperature|temperature|Reset set by U081; circuit 2 shutdown; delay U052
+A|A62|Circuit 2: low pressure switch|pressure|Reset set by U081 (3 attempts in 3600 s); delay C049/C050
+A|A63|Circuit 2: compressor 1 overload|other|Manual reset; compressor 1 circuit 2 shutdown
+A|A64|Circuit 2: compressor 2 overload|other|Manual reset; compressor 2 circuit 2 shutdown
+A|A65|Circuit 2: compressor 1 maintenance|other|Automatic reset; hour threshold C006
+A|A66|Circuit 2: compressor 2 maintenance|other|Automatic reset; hour threshold C009
+A|A67|Circuit 2: source fan maintenance|other|Automatic reset; hour threshold S012
+A|A68|EVD circuit 2: low superheat (LowSH)|temperature|Manual reset; circuit 2 shutdown; delay E024
+A|A69|EVD circuit 2: LOP|temperature|Automatic reset; circuit 2 shutdown; delay E025
+A|A70|EVD circuit 2: MOP|temperature|Automatic reset; circuit 2 shutdown; delay E026
+A|A71|EVD circuit 2: motor error|other|Manual reset; circuit 2 shutdown
+A|A72|EVD circuit 2: emergency closing|other|Automatic reset; circuit 2 shutdown
+A|A73|EVD circuit 2: incomplete valve closing|other|Automatic reset; circuit 2 shutdown
+A|A74|EVD circuit 2: offline|system/communication|Automatic reset; circuit 2 shutdown (delay 30 s)
+A|A75|Circuit 2: envelope alarm + zone alarm|pressure|Automatic reset (3 attempts in 3600 s); circuit 2 shutdown; delay P003
+A|A76|BLDC circuit 2: high pressure differential at start-up|pressure|Automatic reset; BLDC 2 not enabled to start (delay 5 min)
+A|A77|BLDC circuit 2: failed start-up|other|Automatic reset (5 attempts in 3600 s)
+A|A78|BLDC circuit 2: low pressure differential|pressure|Automatic reset; circuit 2 shutdown; delay P004
+A|A79|BLDC circuit 2: high gas discharge temperature|temperature|Manual reset; circuit 2 shutdown
+A|A80|Speed drive circuit 2: offline|system/communication|Automatic reset; circuit 2/BLDC 2 shutdown (delay 30 s)
+A|A81|Speed drive circuit 2: alarm + error code (see Power+ manual for the code)|other|Automatic reset (3 attempts in 3600 s); circuit 2/BLDC 2 shutdown
+A|A85|Source delivery water temperature probe broken or disconnected, circuit 1|sensor|Automatic reset; circuit 1 shutdown
+A|A87|Unit: EVD evolution not compatible|other|Automatic reset; unit shutdown
+A|A88|Circuit 1: source fan/pump alarm|other|Manual reset; circuit 1 shutdown
+A|A89|Circuit 2: source fan/pump alarm|other|Manual reset; circuit 2 shutdown
+A|A90|No power (blackout)|other|Automatic reset; unit shutdown
