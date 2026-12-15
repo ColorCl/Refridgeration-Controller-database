@@ -48,6 +48,20 @@ files = sorted(f for f in os.listdir(sys.argv[2]) if f.endswith('.txt') and f[:-
 ids = {f[:-4] for f in files}
 params, alarms = keep(P, ids), keep(A, ids)
 have_p = {r[0] for r in params}
+# For a controller with a reviewed (partial) list, only add auto rows for parameters it does not have yet.
+def toks(t):
+    t = re.sub(r'\(.*?\)', ' ', str(t or '').lower())
+    return {w[:5] for w in re.findall(r'[a-z0-9]+', t) if w not in ('of', 'the', 'and', 'for', 'on', 'in', 'to', 'a')}
+known = {}
+for r in params:
+    known.setdefault(r[0], []).append((str(r[2] or '').strip().lower(), toks(r[2]) | toks(r[3]), toks(r[2])))
+def already(cid, code, desc):
+    for kc, kt, kct in known.get(cid, []):
+        if code and code.lower() == kc: return True
+        if not code:
+            d = toks(desc)
+            if d and kct and len(d & kt) / len(d) >= 0.75 and len(kct & d) / len(kct) >= 0.6: return True
+    return False
 have_a = {(r[0], str(r[1]).strip().lower()) for r in alarms}
 added = {}
 for f in files:
@@ -59,9 +73,9 @@ for f in files:
             row[ci['param_access']].value = '|'.join(x[1:]).strip()
             row[ci['param_access_verified']].value = 'auto'
         elif x[0] == 'P' and len(x) >= 5:
-            if cid in have_p: continue  # keep an existing reviewed list as it is
             x += [''] * (9 - len(x))
             _, g, code, desc, c, mn, mx, df, unit = x[:9]
+            if cid in have_p and already(cid, code, desc): continue  # reviewed row wins
             params.append([cid, g or None, code or None, desc, canon(c, desc, g), num(mn), num(mx), num(df), unit or None,
                            None, 'auto', src]); np += 1
         elif x[0] == 'A' and len(x) >= 3:

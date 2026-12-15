@@ -64,13 +64,11 @@ P|Control||MOP protection integral time||0|800|20|s
 P|Control||Enable manual valve position||0|1|0|
 P|Control||Manual valve position||0|9999|0|step
 P|Control||Discharge superheat set point||-40 (-72)|180 (324)|35|K (°F)
-P|Control||Discharge temperature set point||-85 (-121)|200 (392)|105|°C (°F)
 P|Control||Liquid level percentage set point||0|100|50|%
 P|Advanced||High Tcond threshold||-85 (-121)|200 (392)|80|°C (°F)
 P|Advanced||High Tcond integral time||0|800|20|s
 P|Advanced||Modulating thermostat set point||-85 (-121)|200 (392)|0|°C (°F)
 P|Advanced||Modulating thermostat differential||0.1 (0.2)|100 (180)|0.1|°C (°F)
-P|Advanced||Modulating thermostat SH set point offset||0|100 (180)|0|K (°F)
 P|Advanced||CO2 regulation 'A' coefficient||-100|800|3.3|
 P|Advanced||CO2 regulation 'B' coefficient||-100|800|-22.7|
 P|Advanced||Start manual tuning (0 = no, 1 = yes)||0|1|0|
