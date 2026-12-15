@@ -87,6 +87,8 @@ P|Fan control|F30|Fan speed down filter|other|0|999|300|s
 P|Fan control|F31|Fan full speed interval|other|0|96|0|h
 P|Fan control|F32|Fan full speed period|other|0|120|0|min
 P|Time schedule|t00|Defrost schedule enable (0=no, 1=yes)|other|0|1|0|
+P|Time schedule|t01|Defrost start 1 hour|other|0|23|0|h
+P|Time schedule|t11|Defrost start 1 minute|other|0|59|0|min
 P|Time schedule|t02|Defrost start 2 hour|other|0|23|0|h
 P|Time schedule|t12|Defrost start 2 minute|other|0|59|0|min
 P|Time schedule|t03|Defrost start 3 hour|other|0|23|0|h
@@ -181,3 +183,35 @@ P|Manual control|q82|Leak shut-off valve override|other|0|1|0|
 P|Leak detection|q84|Leak alarm reset delay|other|0|300|0|min
 P|Leak detection|q85|Fan ECO at leak (1=ECO speed, 2=full speed)|other|1|2|2|
 A|A45|Standby: controller stopped by main switch|system/communication|Check main switch r12
+A|E01|Hardware failure|system/communication|The controller has a hardware failure
+A|E06|Clock lost time|system/communication|Clock has lost valid time
+A|E20|Pe evap. pressure A - sensor error|sensor|Sensor signal out of range; check the sensor
+A|E24|S2 gas outlet A - sensor error|sensor|Sensor signal out of range; check the sensor
+A|E25|S3 air ON evap. A - sensor error|sensor|Sensor signal out of range; check the sensor
+A|E26|S4 air OFF evap. A - sensor error|sensor|Sensor signal out of range; check the sensor
+A|E27|S5 evaporator A - sensor error|sensor|Sensor signal out of range; check the sensor
+A|E28|S6 product temp. A - sensor error|sensor|Sensor signal out of range; check the sensor
+A|E34|S3 air ON evap. B - sensor error|sensor|Sensor signal out of range; check the sensor
+A|E37|S5 evaporator B - sensor error|sensor|Sensor signal out of range; check the sensor
+A|E59|Humidity sensor - sensor error|sensor|Sensor signal out of range; check the sensor
+A|A01|High temperature alarm A|temperature|Air temperature above the max alarm limit longer than the alarm delay
+A|A02|Low temperature alarm A|temperature|Air temperature below the min alarm limit longer than the alarm delay
+A|A04|Door open alarm|door/DI|Door open too long
+A|A05|Max defrost hold time exceeded|defrost|Waited longer than permitted after a co-ordinated defrost
+A|A11|Refrigerant not selected|other|Refrigerant not selected, control cannot start
+A|A13|S6 high product temperature A|temperature|S6 product temperature above max alarm limit longer than the alarm delay
+A|A14|S6 low product temperature A|temperature|S6 product temperature below min alarm limit longer than the alarm delay
+A|A15|DI alarm 1|door/DI|Alarm signal from digital input
+A|A16|DI alarm 2|door/DI|Alarm signal from digital input
+A|A59|Case in cleaning mode|other|A case cleaning operation has been started
+A|A70|High temperature alarm B|temperature|Air temperature (section B) above max alarm limit longer than the alarm delay
+A|A71|Low temperature alarm B|temperature|Air temperature (section B) below min alarm limit longer than the alarm delay
+A|AA2|CO2 leak detected|other|CO2 leaking from the system (refrigerant leak alarm when refrigerant is CO2)
+A|AA3|Refrigerant leak detected|other|Refrigerant leaking from the system
+A|a02|High humidity alarm|other|Humidity level too high
+A|a03|Low humidity alarm|other|Humidity level too low
+A|a04|Wrong IO configuration|system/communication|Inputs and outputs not configured correctly
+A|X02|Evaporator is icing up|defrost|Adaptive defrost detected heavy ice on evaporator
+A|Z01|Max defrost time exceeded A|defrost|Last defrost stopped on time instead of temperature
+A|A34|Fan alarm|door/DI|Alarm from digital input monitoring function
+A|A43|Valve driver alarm|door/DI|Alarm from digital input monitoring function

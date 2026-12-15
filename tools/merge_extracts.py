@@ -62,7 +62,7 @@ def already(cid, code, desc):
             d = toks(desc)
             if d and kct and len(d & kt) / len(d) >= 0.75 and len(kct & d) / len(kct) >= 0.6: return True
     return False
-have_a = {(r[0], str(r[1]).strip().lower()) for r in alarms}
+have_a = {(r[0], str(r[1]).strip()) for r in alarms}  # case matters: Danfoss uses both A02 and a02
 added = {}
 for f in files:
     cid = f[:-4]; row = rows[cid]; src = row[ci['manual_url']].value
@@ -81,7 +81,7 @@ for f in files:
         elif x[0] == 'A' and len(x) >= 3:
             x += [''] * (5 - len(x))
             _, code, desc, cat, act = x[:5]
-            k = (cid, code.lower())
+            k = (cid, code)
             if not code or k in have_a: continue
             have_a.add(k)
             alarms.append([cid, code, desc, cat if cat in CATS else 'other', act or None, 'auto', src]); na += 1

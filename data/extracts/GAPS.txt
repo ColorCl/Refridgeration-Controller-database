@@ -1,4 +1,4 @@
-DAN-AKCC55: manual text cut at 120k chars by fetch tool; t01/t11 and alarm list (except A45) not reached.
+DAN-AKCC55: full alarm list (table 56, p. 84-85) and t01/t11 read from the manual pages; t01/t11 range and default assumed same as t02/t12.
 DAN-AKCH650: configured by menus in AK-ST 500 service tool (no parameter codes); only access + alarms added.
 DAN-EKC223: shares manual with EKC 224; parameters are the combined list, some may apply only to EKC 224.
 DAN-EKE1A/1B: shared EKE 1 manual is cut at 120k chars by the fetch tool and lacks min/max/default tables in reachable text; only access instructions added.
