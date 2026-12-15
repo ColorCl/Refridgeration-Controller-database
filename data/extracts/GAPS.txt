@@ -10,7 +10,7 @@ CAR-MPXONE: manual cut at 120k chars; parameter list incomplete (fan, compressor
 CAR-UCHILLER: parameter tables (pages 86-93) and alarm list (pages 110-111) read in a browser; read-only dashboard values and the speed drive alarm log left out.
 CAR-EVDEVOLUTIONTWIN: access text taken from the EVD evolution (single) manual; parameter and alarm tables of the twin manual not read yet.
 CAR-UCHILLER3: manual cut at 120k chars; partial parameter list, no alarm table.
-CAR-EVDICE, CAR-HEOS, CAR-CPCO, CAR-PCOWEB, CAR-PR300, CAR-PR300T: manuals longer than the fetch limit and/or application-dependent (cpCO programmable, pCOWeb gateway); not extracted.
+CAR-EVDICE, CAR-CPCO, CAR-PCOWEB, CAR-PR300, CAR-PR300T: manuals longer than the fetch limit and/or application-dependent (cpCO programmable, pCOWeb gateway); not extracted.
 Carel in general: full tables need the PDF read locally (e.g. pdftotext on Kim's PC), the web fetch stops at 120k characters.
 DIX-XM670K: manual cut at 100k chars; defrost, fan, alarm and DI parameters not reached.
 DIX-IPG108: linked document is a sales leaflet, no parameter list.
@@ -21,3 +21,4 @@ COP-EC2-551 / COP-EC2-XC645CX: linked document is a French replacement guide, no
 BIT-CM-RC-01: configured in BITZER BEST software; access text and discharge-gas alarms only.
 Eckelmann and Wurm: manuals need a login or a JS viewer; not extracted.
 CAR-EVDEVOLUTION: parameters read from PDF pages 39-42 in a browser. The driver has no parameter codes, so the code column is empty; the CAREL SVP/Modbus addresses were not copied.
+CAR-HEOS: parameter table (pages 40-52) and alarm table (pages 54-56) read in a browser. Repeated per-probe rows (type, reading, offset) and dual-temperature set B rows are summarised; the alarm table may continue after page 56.

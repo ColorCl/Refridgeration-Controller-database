@@ -1,0 +1,449 @@
+ACCESS|Parameters are set on the pGDe terminal from the main menu. Each screen has an index that gives its path, e.g. main menu > B. In./Out. > a. Status > b. Analogue in. for screen Bab01. Log in with the password for your level: user (factory 000), service (factory 123) or manufacturer (factory 123); the login stays valid for PD minutes (default 15) without re-entering the password. Which screens and parameters are shown depends on the configuration and the access level.
+P|Unit (Aa01)|O/F|Select unit status (0 = unit off, 1 = unit on, 2 = unit forced off)||0|1|0|
+P|Unit (Aa02)|H2|Enable on/off from supervisor (0 = no, 1 = yes)||0|1|0|
+P|Unit (Aa02)|H3|Enable on/off from keypad (0 = no, 1 = yes)||0|1|1|
+P|Defrost (Ab01)|J1|Run local defrost from keypad (0 = no, 1 = yes)||0|1|0|
+P|Defrost (Ab01)|J2|Run network defrost from keypad (0 = no, 1 = yes)||0|1|0|
+P|Light (Ab03)|J4|Management of light digital input (0 = switch lights on, 1 = switch lights off)||0|1|0|
+P|Water valve (Ab04)|J5|Enable force water valve (0 = no, 1 = yes)||0|1|0|
+P|Water valve (Ab04)|J6|Maximum valve forcing time||0|999|480|min
+P|Probes (Baa01)|/FA|Select outlet temperature probe position (Sm) (0 = none, 1-10 = U01-U10, 11 = SPV, 12 = MST, 13 = SL1)||0|10|1|
+P|Probes (Baa01)||Select type of outlet temperature probe (Sm) (0 = NTC, 1 = NTC-HT, 2 = PT1000)||0|2|0|
+P|Probes (Baa01)||Outlet temperature probe offset (Sm)|probe_calibration|-50.0 (-90.0)|50.0 (90.0)|0.0 (0.0)|°C (°F)
+P|Probes (Baa02)|/Fb|Select defrost temperature probe position (Sd) (0 = none, 1-10 = U01-U10, 11 = SPV, 12 = MST, 13 = SL1)||0|10|2|
+P|Probes (Baa02)||Select type of defrost temperature probe (Sd) (0 = NTC, 1 = NTC-HT, 2 = PT1000)||0|2|0|
+P|Probes (Baa02)||Defrost temperature probe offset (Sd)|probe_calibration|-50.0 (-90.0)|50.0 (90.0)|0.0 (0.0)|°C (°F)
+P|Probes (Baa03)|/Fc|Select intake temperature probe position (Sr)||0|10|3|
+P|Probes (Baa03)||Select type of intake temperature probe (Sr) (0 = NTC, 1 = NTC-HT, 2 = PT1000)||0|2|0|
+P|Probes (Baa03)||Intake temperature probe offset (Sr)|probe_calibration|-50.0 (-90.0)|50.0 (90.0)|0.0 (0.0)|°C (°F)
+P|Probes (Baa04)|/P3|Select condensing pressure probe position||0|10|7|
+P|Probes (Baa04)||Select type of condensing pressure probe (0 = ratiometric 0-5 V, 1 = 4-20 mA, 2 = 4-20 mA remote, 3 = 4-20 mA external)||0|3|0|
+P|Probes (Baa04)||Maximum condensing pressure probe value|pressure_transmitter_range|min|200.0 (2938.0)|45.0 (650.0)|barg/psig
+P|Probes (Baa04)||Minimum condensing pressure probe value|pressure_transmitter_range|-1.0 (-14.7)|max|0.0 (0.0)|barg/psig
+P|Probes (Baa04)||Condensing pressure probe offset|probe_calibration|-10.0 (-146.9)|10.0 (146.9)|0.0 (0.0)|bar/psi
+P|Probes (Baa05)|/P4|Select evaporation pressure probe position||0|15|5|
+P|Probes (Baa05)||Select type of evaporation pressure probe (0 = ratiometric 0-5 V, 1 = 4-20 mA, 2 = 4-20 mA remote, 3 = 4-20 mA external)||0|3|0|
+P|Probes (Baa05)||Maximum evaporation pressure probe value|pressure_transmitter_range|min|200.0 (2938.0)|17.3 (250.0)|barg/psig
+P|Probes (Baa05)||Minimum evaporation pressure probe value|pressure_transmitter_range|-1.0 (-14.7)|max|0.0 (0.0)|barg/psig
+P|Probes (Baa05)||Evaporation pressure probe offset|probe_calibration|-10.0 (-146.9)|10.0 (146.9)|0.0 (0.0)|bar/psi
+P|Probes (Baa06)|/P1|Select discharge temperature probe position||0|10|6|
+P|Probes (Baa06)||Select type of discharge temperature probe (0 = NTC, 1 = NTC-HT, 2 = PT1000 ...)||0|5|1|
+P|Probes (Baa06)||Discharge temperature probe offset|probe_calibration|-50.0 (-90.0)|50.0 (90.0)|0.0 (0.0)|°C (°F)
+P|Probes (Baa07)|/P2|Select suction temperature probe position||0|10|4|
+P|Probes (Baa07)||Select type of suction temperature probe (0 = NTC, 1 = NTC-HT, 2 = PT1000 ...)||0|5|0|
+P|Probes (Baa07)||Suction temperature probe offset|probe_calibration|-50.0 (-90.0)|50.0 (90.0)|0.0 (0.0)|°C (°F)
+P|Probes (Baa08)|/Fq|Select liquid temperature probe position||0|10|8|
+P|Probes (Baa08)||Select type of liquid temperature probe (0 = NTC, 1 = NTC-HT, 2 = PT1000)||0|2|0|
+P|Probes (Baa08)||Liquid temperature probe offset|probe_calibration|-50.0 (-90.0)|50.0 (90.0)|0.0 (0.0)|°C (°F)
+P|Probes (Baa09)|/FI|Select room temperature probe position||0|15|0|
+P|Probes (Baa09)||Select type of room temperature probe (0 = NTC, 1 = NTC-HT, 2 = PT1000)||0|2|0|
+P|Probes (Baa09)||Room temperature probe offset|probe_calibration|-50.0 (-90.0)|50.0 (90.0)|0.0 (0.0)|°C (°F)
+P|Probes (Baa10)|/FL|Select room humidity probe position||0|15|0|
+P|Probes (Baa10)||Select type of room humidity probe (0 = 4-20 mA, 1 = 0-1 V, 2 = 0-10 V)||0|2|0|
+P|Probes (Baa10)||Maximum room humidity probe value||min|100.0|100.0|%RH
+P|Probes (Baa10)||Minimum room humidity probe value||0.0|max|0.0|%RH
+P|Probes (Baa10)||Room humidity probe offset||-20.0|20.0|0.0|%RH
+P|Probes (Baa11)|/FM|Select glass temperature probe position||0|15|0|
+P|Probes (Baa11)||Select type of glass temperature probe (0 = NTC, 1 = NTC-HT, 2 = PT1000)||0|2|0|
+P|Probes (Baa11)||Glass temperature probe offset|probe_calibration|-50.0 (-90.0)|50.0 (90.0)|0.0 (0.0)|°C (°F)
+P|Probes (Baa12)|/FW|Select water inlet temperature probe position||0|14|0|
+P|Probes (Baa12)||Select type of water inlet temperature probe (0 = NTC, 1 = NTC-HT, 2 = PT1000)||0|2|0|
+P|Probes (Baa12)||Water inlet temperature probe offset|probe_calibration|-50.0 (-90.0)|50.0 (90.0)|0.0 (0.0)|°C (°F)
+P|Probes (Baa13)|/FY|Select water outlet temperature probe position||0|14|0|
+P|Probes (Baa13)||Select type of water outlet temperature probe (0 = NTC, 1 = NTC-HT, 2 = PT1000)||0|2|0|
+P|Probes (Baa13)||Water outlet temperature probe offset|probe_calibration|-50.0 (-90.0)|50.0 (90.0)|0.0 (0.0)|°C (°F)
+P|Probes (Baa14)|/FG|Select position of auxiliary probe 1||0|15|0|
+P|Probes (Baa14)||Select type of auxiliary probe 1 (NTC, PT1000, 0-1 V, 0-10 V, 4-20 mA, 0-20 mA, on/off, 0-5 V ratiometric, NTC-HT, PTC, PT500, PT100)||0|16|0|
+P|Probes (Baa14)||Select function of auxiliary probe 1 (0 = temperature, 1 = pressure, 2 = humidity, 3 = generic)||0|3|0|
+P|Probes (Baa14)||Minimum value of range for auxiliary probe 1||-999.9|max|0.0 (32.0)|°C (°F)/%RH/barg
+P|Probes (Baa14)||Maximum value of range for auxiliary probe 1||min|999.9|0.0 (32.0)|°C (°F)/%RH/barg
+P|Probes (Baa14)||Auxiliary probe 1 offset|probe_calibration|-999.9|999.9|0.0 (0.0)|°C (°F)/%RH/barg
+P|Probes (Baa15)|/FH|Select position of auxiliary probe 2 (type, function, range and offset as auxiliary probe 1)||0|15|0|
+P|Probes (Baa16)|/FO|Condenser air outlet temperature probe position||0|14|0|
+P|Probes (Baa16)||Condenser air outlet temperature probe offset|probe_calibration|-50.0 (-90.0)|50.0 (90.0)|0.0 (0.0)|°C (°F)
+P|Probes (Baa17)|/FE|Select discharge temperature probe position compressor 1 (0 = CAREL NTC, 1 = NTC-HT, 2 = PT1000 type; offset -50 to 50)||0|10|6|
+P|Probes (Baa18)|/FF|Select discharge temperature probe position compressor 2||0|10|6|
+P|Probes (Baa19)|/FN|Select discharge temperature probe position compressor 3||0|10|6|
+P|Probes (Baa20)|/FP|Select discharge temperature probe position compressor 4||0|10|6|
+P|Probes (Baa21)||Discharge temperature probe position compressor 5 (same layout as compressors 1-4)||0|10|6|
+P|Outputs (Bab01)|/LA|Select modulating fan output position (0 = none, 1 = Y1, 2 = Y2, 3 = Y3)||0|3|0|
+P|Outputs (Bab01)||Modulating fan output: maximum voltage||min|10.0|10|V
+P|Outputs (Bab01)||Modulating fan output: minimum voltage||0.0|max|0|V
+P|Outputs (Bab02)|/Lb|Select anti-sweat heater output position (0 = none, 1 = Y1, 2 = Y2, 3 = Y3; voltage range 0-10 V)||0|3|0|
+P|Outputs (Bab05)|/LE|Select auxiliary output position (0 = none, 1 = Y1, 2 = Y2, 3 = Y3; voltage range 0-10 V)||0|3|0|
+P|Outputs (Bab06)|/LF|Select water-cooled condenser output position (0 = none, 1 = Y1, 2 = Y2, 3 = Y3; voltage range 0-10 V)||0|3|0|
+P|Outputs (Bab07)|/LG|Select air-cooled condenser output position (0 = none, 1 = Y1, 2 = Y2, 3 = Y3; voltage range 0-10 V)||0|3|0|
+P|Digital inputs (Bac01)|/b1|Select remote alarm input position (0 = none, 1-4 = DI1-DI4, 5 = MST)|digital_input_config|0|MaxPosDin|0|
+P|Digital inputs (Bac01)||Select remote alarm input logic (0 = NC, 1 = NO)||0|1|0|
+P|Digital inputs (Bac02)|/b2|Select delayed remote alarm input position (0 = none, 1-4 = DI1-DI4, 5 = MST)|digital_input_config|0|5|0|
+P|Digital inputs (Bac02)||Select delayed remote alarm input logic (0 = NC, 1 = NO)||0|1|0|
+P|Digital inputs (Bac03)|/b3|Select enable defrost input position (0 = none, 1-4 = DI1-DI4, 5 = MST; logic 0 = NC, 1 = NO)|digital_input_config|0|5|0|
+P|Digital inputs (Bac04)|/b4|Select start network defrost input position (logic 0 = NC, 1 = NO)|digital_input_config|0|5|0|
+P|Digital inputs (Bac05)|/b5|Select door sensor input position (logic 0 = NC, 1 = NO)|digital_input_config|0|5|0|
+P|Digital inputs (Bac06)|/b6|Select remote on/off input position (logic 0 = NC, 1 = NO)|digital_input_config|0|5|0|
+P|Digital inputs (Bac07)|/b7|Select day/night input position (1-4 = ID1-ID4, 5-14 = U01-U10)|digital_input_config|0|5|0|
+P|Digital inputs (Bac09)|/b9|Select curtain contact input position (logic 0 = NC, 1 = NO)|digital_input_config|0|5|0|
+P|Digital inputs (Bac10)|/bA|Select showcase cleaning input position (logic 0 = NC, 1 = NO)|digital_input_config|0|5|0|
+P|Digital inputs (Bac11)|/bb|Select inverter alarm input position (logic 0 = NC, 1 = NO)|digital_input_config|0|5|0|
+P|Digital inputs (Bac12)|/bC|Select showcase light input position|digital_input_config|0|MaxPosDin|0|
+P|Digital inputs (Bac14)|A9|Select virtual digital input (function shown: remote alarm, delayed remote alarm, enable defrost, network defrost, door, remote on/off, day/night, cold room maintenance, cleaning, inverter alarm, lights, curtain)||0|4|0|
+P|Digital inputs (Bac15)|/bE|Select position of alarm input on compressor 1 (1-4 = ID1-ID4, 5-14 = U01-U10; logic 0 = NC, 1 = NO)|digital_input_config|0|5|0|
+P|Digital inputs (Bac16)|/bF|Select position of alarm input on compressor 2|digital_input_config|0|5|0|
+P|Digital inputs (Bac17)|/bG|Select position of alarm input on compressor 3|digital_input_config|0|5|0|
+P|Digital inputs (Bac18)|/bH|Select position of alarm input on compressor 4|digital_input_config|0|5|0|
+P|Digital inputs (Bac19)||Select position of alarm input on compressor 5|digital_input_config|0|5|0|
+P|Digital inputs (Bac20)|/bL|Select dual temperature valve output position (logic 0 = NC, 1 = NO)||0|5|0|
+P|Digital outputs (Bad01)|/EA|Select fan output 1 position (1-8 = NO1-NO8, 9-11 = Y1-Y3; logic 0 = NO, 1 = NC)||0|8|6|
+P|Digital outputs (Bad03)|/EC|Select light output position (1-8 = NO1-NO8, 9-11 = Y1-Y3)||0|8|7|
+P|Digital outputs (Bad04)|/Ed|Select defrost output position (1-8 = NO1-NO8, 9-11 = Y1-Y3)||0|8|8|
+P|Digital outputs (Bad05)|/EE|Select alarm output position (1-8 = NO1-NO8, 9-11 = Y1-Y3)||0|8|1|
+P|Digital outputs (Bad06)|/EF|Select auxiliary output position (1-8 = NO1-NO8, 9-11 = Y1-Y3)||0|8|0|
+P|Digital outputs (Bad08)|/EM|Select liquid injection solenoid output position (1-8 = NO1-NO8, 9-11 = Y1-Y3)||0|8|0|
+P|Digital outputs (Bad09)|/EN|Select curtain contact output position||0|8|0|
+P|Digital outputs (Bad10)|/Eo|Select position of on/off compressor output||0|8|0|
+P|Digital outputs (Bad13)|/Er|Select inverter valve output position||0|8|0|
+P|Digital outputs (Bad15)|/Et|Select position of compressor output 1 (1-8 = NO1-NO8, 9-11 = Y1-Y3; logic 0 = NO, 1 = NC)||0|8|0|
+P|Digital outputs (Bad16)|/Eu|Select position of compressor output 2||0|8|0|
+P|Digital outputs (Bad17)|/EV|Select position of compressor output 3||0|8|0|
+P|Digital outputs (Bad18)|/EW|Select position of compressor output 4||0|8|0|
+P|Digital outputs (Bad19)|/EX|Select position of compressor output 5||0|8|0|
+P|Digital outputs (Bad20)|/EY|Select dual temperature valve output position||0|8|0|
+P|Manual control (Bb01)|J5|Enable manual procedure (manual control of outputs DO1-DO8, AO1-AO3)||0|1|0|
+P|Manual control (Bb04)|J8|Enable compressor in manual mode||0|1|0|
+P|Manual control (Bb04)|J9|Compressor capacity percentage in manual mode||0.0|100.0|0.0|%
+P|Manual control (Bb05)|PMP|Enable manual expansion valve positioning (A) (0 = auto, 1 = manual)||0|1|0|
+P|Manual control (Bb05)|PMu|Manual expansion valve position (A)||0|480|0|steps
+P|Manual control (Bb06)|PME|Enable manual expansion valve positioning (B) (0 = auto, 1 = manual)||0|1|0|
+P|Manual control (Bb06)|PMV|Manual expansion valve position (B)||0|480|0|steps
+P|Manual control (Bb07)|MMT|Maximum time before exiting manual mode||60|999|240|min
+P|Control (Ca01)|tPS|Type of set point in multi-evaporator configuration (0 = temperature, 1 = pressure)||0|1|0|
+P|Control (Ca01)|tPU|Pressure set point set as (0 = temperature, 1 = pressure)||0|1|0|
+P|Control (Ca02)|St|User temperature set point|setpoint|r1|r2|2.0 (35.6)|°C (°F)
+P|Control (Ca02)|/4|Virtual probe composition (weighted average Sr, Sm)||0|100|0|%
+P|Control (Ca03)|Kp|Temperature control differential|differential|1|200|10|%/°C
+P|Control (Ca03)|tI|Compressor control integral time||0|999|500|s
+P|Control (Ca04)|StP|Pressure control set point||1.2 (17.3)|8.3 (121.9)|5.8 (84.1)|barg (psig)
+P|Control (Ca04)|KpP|Pressure control proportional coefficient||1|200|10|%/bar
+P|Control (Ca04)|tiP|Compressor control integral time (pressure)||0|999|500|s
+P|Control (Ca05)|r0|Control offset with probe error (intake, outlet)||0.0 (0.0)|20.0 (36.0)|5.0 (9.0)|°C (°F)
+P|Control (Ca06)|Enc|Enable cut-off (0 = no, 1 = yes)||0|1|0|
+P|Control (Ca06)|cof|Cut-off offset||0|99.9 (179.8)|2.0 (3.6)|°C (°F)
+P|Night (Cba01)|r4|Set point offset in night mode||-50.0 (-90.0)|50.0 (90.0)|3.0 (5.4)|°C (°F)
+P|Night (Cba01)||Pressure set point offset in night mode||-99.9 (-1449)|99.9 (1449)|0|bar (psi)
+P|Night (Cba01)|r6|Enable night-time control on intake probe (Sr) (0 = no, 1 = yes)||0|1|0|
+P|Night (Cba01)|HL|Enable lights off at night (0 = no, 1 = yes)||0|1|1|
+P|Night (Cbb01)|S1|Night time band 1 days (0 = none, 1-7 = Mon-Sun, 8 = Mon-Fri, 9 = Mon-Sat, 10 = weekend, 11 = always); start hS1/mS1, end hE1/mE1||0|11|0|
+P|Night (Cbb02)|S2|Night time band 2 days; start hS2/mS2, end hE2/mE2||0|11|0|
+P|Night (Cbb03)|S3|Night time band 3 days; start hS3/mS3, end hE3/mE3||0|11|0|
+P|Limits (Cc01)|r1|Minimum control set point limit|setpoint_min_limit|-50.0 (-58.0)|max|-50.0 (-58.0)|°C (°F)
+P|Limits (Cc01)|r2|Maximum control set point limit|setpoint_max_limit|min|50.0 (122.0)|50.0 (122.0)|°C (°F)
+P|Limits (Cc02)|Pr1|Minimum pressure control set point limit||1.2 (17.3)|8.3 (121.9)|1.2 (17.3)|barg (psig)
+P|Limits (Cc02)|Pr2|Maximum pressure control set point limit||1.2 (17.3)|8.3 (121.9)|8.3 (121.9)|barg (psig)
+P|Compressor (Daa01)|Kp|Temperature control proportional coefficient||1|200|10|%/°C
+P|Compressor (Daa01)|tI|Compressor control integral time||0|999|500|s
+P|Compressor (Daa02)|cE1|Select equalising procedure mode (0 = EEV pre-opening, 1 = equalising valve)||0|1|0|
+P|Compressor (Daa02)|cE2|Maximum EEV opening time during equalisation||0|999|90|s
+P|Compressor (Daa02)|cE3|EEV pre-opening percentage during equalisation||20|99.9|60|%
+P|Compressor (Daa03)|LIV|Type of liquid injection valve (0 = on-off, 1 = EEV)||0|1|0|
+P|Compressor (Daa03)|LIt|Liquid injection function activation threshold||50.0 (122.0)|150.0 (302.0)|95.0 (203.0)|°C (°F)
+P|Compressor (Daa03)|LIP|Liquid injection control proportional coefficient (with LIV = 1)||1|200|5|
+P|Compressor (Daa03)|LII|Liquid injection control integral time (with LIV = 1)||1|999|100|s
+P|Compressor (Daa03)|LId|Liquid injection differential (with LIV = 0)||0.1 (0.2)|20.0 (36.0)|5.0 (9.0)|°C (°F)
+P|Compressor (Daa03)|LIc|Duty cycle (with LIV = 0)||0|100|100|%
+P|Compressor (Daa03)|LIS|Duty cycle period (with LIV = 0)||0|60|30|s
+P|Compressor (Daa04)|dts|Discharge temperature set point managed by EEV (read only)||50.0 (122.0)|150.0 (302.0)|100.0 (212)|°C (°F)
+P|Compressor (Daa04)|dtd|Discharge temperature differential managed by EEV (read only)||0.1 (0.2)|20.0 (36.0)|0.1 (0.2)|°C (°F)
+P|Compressor (Daa04)|dto|Discharge temperature offset managed by EEV (read only)||0.0 (0.0)|99.9 (179.8)|0.1 (0.2)|°C (°F)
+P|Compressor (Daa05)|cH1|Discharge temperature limit (reduced compressor speed) (read only)||50.0 (122.0)|150.0 (302.0)|100.0 (212)|°C (°F)
+P|Compressor (Daa05)|cH2|Discharge temperature alarm (read only)||50.0 (122.0)|150.0 (302.0)|105.0 (221.0)|°C (°F)
+P|Compressor (Daa05)|cH3|Discharge temperature activation differential (reduced compressor speed) (read only)||0.1 (0.2)|30.0 (48.0)|20.0 (36.0)|°C (°F)
+P|Compressor (Daa05)|cH4|Pause in speed reduction above discharge temperature limit (read only)||1|300|90|s
+P|Compressor (Daa05)|cH5|Speed reduction percentage above discharge temperature limit (read only)||0.5|20|3.0|%
+P|Condenser (Daa06)|co1|Type of condenser cooling (0 = water, 1 = air)||0|1|0|
+P|Condenser (Daa07)|co3|Type of water-cooled condenser control (0 = condensing temperature, 1 = water out-in temperature, 2 = water out temperature, 3 = water in temperature)||0|3|0|
+P|Condenser (Daa07)|co4|Condensing temperature set point||10.0 (50.0)|55.0 (131.0)|20.0 (68.0)|°C (°F)
+P|Condenser (Daa07)||Condenser water temperature differential set point||0.1 (0.18)|20.0 (36.0)|5.0 (9.0)|°C (°F)
+P|Condenser (Daa07)|co5|Condenser control proportional coefficient||1|999|40|%/°C
+P|Condenser (Daa07)|co6|Condenser control integral time||0|999|100|s
+P|Condenser (Daa08)|cot|Valve pre-positioning at start-up||0|100|50|%
+P|Condenser (Daa08)|cov|Pre-opening duration||0|999|6|s
+P|Condenser (Daa11)|coE|Enable inverter anti-sweat (0 = no, 1 = yes)||0|1|0|
+P|Condenser (Daa11)|coc|Inverter anti-sweat temperature threshold||0.0 (32.0)|50.0 (122.0)|15.0 (59.0)|°C (°F)
+P|Condenser (Daa11)|cod|Inverter anti-sweat temperature differential||0.0 (0.0)|10.0 (18.0)|3.0 (5.4)|°C (°F)
+P|Condenser (Daa12)|com|Minimum % fan/valve output||0.0|100|0.0|%
+P|Condenser (Daa12)|con|Maximum % fan/valve output||0.0|100|100|%
+P|Condenser (Daa13)|coo|Valve closing delay on compressor shutdown||0|999|10|s
+P|Condenser (Daa13)|cor|Pre-opening duration at compressor start-up||0|999|10|s
+P|Compressor (Daa14)|cPE|Enable pump down (0 = no, 1 = yes)||0|1|1|
+P|Compressor (Daa14)|cPt|Pump down activation threshold||0 (0)|10 (145)|1.7|barg (psig)
+P|Compressor (Daa14)|cPd|Pump down differential||0.1 (1.45)|10 (145)|2.0|barg (psig)
+P|Compressor (Daa14)|cPM|Maximum time to complete pump down procedure||0|999|120|s
+P|Compressor (Daa14)|cPP|Maximum speed in pump down||0|100|50|%
+P|Compressor (Daa14)|cPL|Delay in changing compressor speed||0|99|5|s
+P|Compressor (Daa15)|dbC|Conversion used for calculating condensing temperature from discharge pressure (0 = average, 1 = dew, 2 = bubble)||0|2|0|
+P|Compressor (Dab01)||Compressor model used (0 = BLDC, 1 = on/off); type of on/off compressor (0 = single, 1 = multiple); number of on/off multi compressors 0-5||0|1|0|
+P|Compressor (Dab14)|C8|Enable mandatory probe control (on/off compressors only) (0 = no, 1 = yes)||0|1|1|
+P|Compressor (Dab02)||Model of compressor used (Hitachi, Toshiba BLDC models)||||52|
+P|Compressor (Dab02)||Refrigerant type (0 = R22, 1 = R134a, 2 = R404A, 3 = R407C, 4 = R410A, 5 = R507A, 6 = R290, 7 = R600, 8 = R600a, 9 = R717, 10 = R744, 11 = R728, 12 = R1270, 13 = R417A; read only)|refrigerant_type|0|13|2|
+P|Compressor (Dab03)|c0|Start control delay at power on|compressor_start_delay|0|15|0|min
+P|Compressor (Dab03)|c1|Minimum time between successive compressor calls||0|15|6|min
+P|Compressor (Dab03)|c2|Minimum compressor off time|compressor_min_off_time|0|15|3|min
+P|Compressor (Dab03)|c3|Minimum compressor on time|compressor_min_on_time|0|15|3|min
+P|Compressor (Dab04)|c13|Compressor capacity percentage with probe alarm||0|100|50|%
+P|Compressor (Dab04)|c4|Compressor on time in duty setting from probe alarm (0 = always on)|compressor_on_time_probe_fault|0|100|3|min
+P|Compressor (Dab04)|c5|Compressor off time in duty setting from probe alarm|compressor_off_time_probe_fault|0|100|3|min
+P|Compressor (Dab05)|c15|Maximum pressure delta for compressor start (read only)||0.0 (0.0)|120 (1762.8)|0.5 (7.3)|bar/psi
+P|Compressor (Dab05)|c16|Minimum pressure delta for compressor start (read only)||0.1 (1.5)|2.0 (29.4)|0.2 (2.9)|bar/psi
+P|Compressor (Dab05)|c17|Pressure delta control delay to check compressor start-up (read only)||1|99|10|s
+P|Compressor (Dab06)|c18|Restart delay after failed start (read only)||1|360|30|s
+P|Compressor (Dab06)|c19|Number of restart attempts after failed start (read only)||0|9|5|
+P|Compressor (Dab07)|c1A|Compressor speed when starting||c1c|c1b|50.0|rps
+P|Compressor (Dab07)|c1b|Maximum compressor speed||c1c|compressor type|compressor dependent|rps
+P|Compressor (Dab07)|c1c|Minimum compressor speed||compressor type|c1b|compressor dependent|rps
+P|Compressor (Dab08)|c1d|Maximum speed increase (control) (read only)||0.1|compressor type|1.0|rps/s
+P|Compressor (Dab08)|c1E|Maximum speed decrease (control) (read only)||0.1|compressor type|1.0|rps/s
+P|Compressor (Dab08)|c1F|Maximum speed decrease (shutdown) (read only)||0.1|compressor type|1.0|rps/s
+P|Compressor (Dab09)|c1H|Acceleration decrease to return inside envelope (read only)||0.1|compressor type|0.5|rps/s
+P|Compressor (Dab09)|c1I|Minimum compressor speed to remain inside envelope (read only)||compressor type|c1b|compressor dependent|rps
+P|Compressor (Dab09)|c1J|Out of envelope alarm delay (read only)||0|600|180|s
+P|Compressor (Dab10)|c1L|Low compression ratio alarm delay (read only)||1|600|180|s
+P|Compressor (Dab10)|c1n|Enable low compression ratio management by closing EEV (read only)||0|1|1|
+P|Compressor (Dab10)|c1o|Enable increase of compressor speed with low compression ratio (read only)||0|1|1|
+P|Compressor (Dab11)|c1P|Enable oil recovery management (0 = no, 1 = yes)||0|1|1|
+P|Compressor (Dab11)|c1r|Oil recovery procedure activation time||1|480|30|min
+P|Compressor (Dab11)|c1S|Compressor override time during oil recovery procedure||1|10|2|min
+P|Compressor (Dab12)|c1u|Minimum compressor output to activate oil recovery procedure||10.0|99.9|compressor dependent|%
+P|Compressor (Dab12)|c1V|Compressor speed during oil recovery procedure||0|100|100|%
+P|Compressor (Dab13)|c6|On delay between two compressors||0|999|10|s
+P|Compressor (Dab13)|c7|Off delay between two compressors||0|999|10|s
+P|Compressor (Dab14)|c8|Enable mandatory probes (on/off compressors only) (0 = not present, 1 = present)||0|1|1|
+P|Pressure alarms (Dad01)|AI1|Set high compressor pressure||-1.0 (-14.7)|200.0 (2938.0)|33.0 (484.7)|barg/psig
+P|Pressure alarms (Dad01)|AI2|High compressor pressure differential||0.0 (0.0)|20.0 (293.8)|3.0 (44.1)|bar/psi
+P|Pressure alarms (Dad02)|AI3|Set low compressor pressure||-1.0 (-14.7)|200.0 (2938.0)|0.5 (7.3)|barg/psig
+P|Pressure alarms (Dad02)|AI4|Low pressure compressor differential||0.0 (0.0)|20.0 (293.8)|2.0 (29.4)|bar/psi
+P|Pressure alarms (Dad03)|AI5|Low compressor pressure alarm delay at start-up||0|999|30|s
+P|Pressure alarms (Dad03)|AI6|Low compressor pressure alarm delay in steady operation||0|999|5|s
+P|Pressure alarms (Dad03)|AI7|Type of low compressor pressure alarm reset (0 = 5 attempts, 1 = 0 attempts)||0|1|0|
+P|Pressure alarms (Dad04)|AI8|Type of envelope alarm reset (0 = semi-automatic, 1 = manual)||0|1|0|
+P|Pressure alarms (Dad04)|AIA|Envelope alarm time range||0|999|60|min
+P|Pressure alarms (Dad04)|AIb|Envelope alarm number of attempts||0|10|5|
+P|Pressure alarms (Dad05)|AI9|Type of Power+ alarm reset (0 = semi-automatic, 1 = manual)||0|1|0|
+P|Pressure alarms (Dad05)|AIC|Power+ alarm time range||0|999|60|min
+P|Pressure alarms (Dad05)|AId|Power+ alarm number of attempts||0|10|5|
+P|Alarms (Dad06)|dtt|Low inverter temperature threshold||-99.9 (-147.8)|99.9 (212.0)|2.0 (3.6)|°C (°F)
+P|Alarms (Dad06)|dtE|Inverter temperature differential||0.0 (0.0)|10.0 (18.0)|3.0 (5.4)|°C (°F)
+P|Alarms (Dad07)|Hdt|Threshold high alarm discharge temperature on-off compressor||0.0 (32)|200.0 (392.0)|90.0 (194.0)|°C (°F)
+P|Alarms (Dad07)|Hdd|Differential discharge temperature on-off compressor||0.0 (0.0)|20.0 (36.0)|5.0 (9.0)|°C (°F)
+P|Alarms (Dad07)|dHd|Delay alarm discharge temperature on-off compressor||0|999|30|s
+P|Valve (Dba01)|P3|Superheat set point|superheat_setpoint|0.0 (0.0)|30.0 (54.0)|10.0 (36.0)|°C (°F)
+P|Valve (Dba02)|P4|PID: EEV proportional gain||0.0|100.0|15.0|
+P|Valve (Dba02)|P5|PID: EEV integral time||0|999|150|s
+P|Valve (Dba02)|P6|PID: EEV derivative time||0.0|100.0|5.0|s
+P|Valve (Dbb01)|EVP|EEV present (0 = not present, 1 = present)||0|1|1|
+P|Valve (Dbb02)|PH|Refrigerant type, depends on selected compressor (0 = R22, 1 = R134a, 2 = R404A, 3 = R407C, 4 = R410A, 5 = R507A, 6 = R290, 7 = R600, 8 = R600a, 9 = R717, 10 = R744, 11 = R728, 12 = R1270, 13 = R417A; read only)||0|13|compressor dependent|
+P|Valve (Dbb03)|CP1|EEV opening at power on||0|100|50|%
+P|Valve (Dbb03)|Psb|Enable EEV opening in standby (0 = no, 1 = yes)||0|1|0|
+P|Valve (Dbb03)|cP2|EEV pre-positioning delay||0|300.0|6|s
+P|Valve (Dbb03)|PoP|EEV opening percentage in standby||0|100|0|%
+P|Valve (Dbb04)|dbE|Conversion used for calculating evaporation temperature from suction pressure (0 = average, 1 = dew, 2 = bubble)||0|2|1|
+P|Valve (Dbc01)|P7|Low superheat threshold||0.0 (0.0)|30.0 (54.0)|2.0 (3.6)|°C (°F)
+P|Valve (Dbc01)|P8|LowSH: EEV low superheat integral time||0.0|999|10|s
+P|Valve (Dbc01)|P9|LowSH: EEV low superheat alarm delay||0|300.0|120|s
+P|Valve (Dbc02)|PL1|LOP threshold (read only)||-50.0 (-58.0)|MOP|-50.0 (-58.0)|°C (°F)
+P|Valve (Dbc02)|PL2|LOP: low evaporation temperature integral time (read only)||0.0|999|10|s
+P|Valve (Dbc02)|PL3|LOP: low evaporation temperature alarm delay (read only)||0|300.0|120|s
+P|Valve (Dbc03)|PM1|MOP threshold (read only)||LOP|30.0 (86.0)|15.0 (59.0)|°C (°F)
+P|Valve (Dbc03)|PM2|MOP: high evaporation temperature integral time (read only)||0.0|999|20.0|s
+P|Valve (Dbc03)|PM3|MOP: high evaporation temperature alarm delay (read only)||0|300.0|240|s
+P|Valve (Dbc04)|P11|Low suction temperature alarm threshold (read only)||-50.0 (-58.0)|30.0 (86.0)|-40.0 (-40.0)|°C (°F)
+P|Valve (Dbc04)|P12|Low suction temperature alarm delay (read only)||0|300|120|s
+P|Valve (Dbc05)|Pa|High superheat threshold||0.0 (32.0)|50.0 (122.0)|35.0 (95.0)|°C (°F)
+P|Valve (Dbc05)|Pb|High superheat alarm delay||0|999|600|s
+P|Valve (Dbc06)|Pb1|Valve threshold position warning||0|100|99|%
+P|Valve (Dbc06)|Pb2|Valve threshold position alarm delay||0|999|10|min
+P|Valve (Dbc07)|Pb3|Superheat offset set point for low refrigerant charge warning||0 (0)|20.0 (36.0)|3.0 (5.4)|°C (°F)
+P|Valve (Dbc07)|Pb4|Low refrigerant charge alarm delay||0|999|10|min
+P|Valve (Dbc08)|P15|Offset for LP calculation||0 (0)|68.0 (122.4)|3.0 (5.4)|°C (°F)
+P|Defrost (Dca01)|d0|Type of defrost/end defrost (0 = electric/temp-timeout, 1 = reverse cycle/temp-timeout, 2 = electric/timeout only, 3 = reverse cycle/timeout only, 4 = electric/temp control time, 5 = bypass hot gas/temp-timeout, 6 = bypass hot gas/timeout only)|defrost_type|0|6|0|
+P|Defrost (Dca02)|dt1|End defrost temperature|defrost_end_temp|-50.0 (-58.0)|50.0 (122.0)|8.0 (46.4)|°C (°F)
+P|Defrost (Dca02)|dP1|Maximum defrost duration|defrost_max_duration|1|240|40|min
+P|Defrost (Dca02)|dd|Dripping time after defrost (fans off)|drip_time|0|600|120|s
+P|Defrost (Dca02)|d9|Disable evaporation pressure alarm in defrost (0 = no, 1 = yes)||0|1|0|
+P|Defrost (Dca03)|dP0|Minimum defrost time/period after starting defrost before checking the defrost temperature||0|dP1|0|min
+P|Defrost (Dca03)|dI|Interval between two consecutive defrosts (0 = disabled)|defrost_interval|0|500|8|h
+P|Defrost (Dca03)|d4|Enable defrost at start-up (0 = no, 1 = yes)|defrost_at_startup|0|1|0|
+P|Defrost (Dca03)|d5|Defrost delay at start-up or from digital input||0|240|0|min
+P|Defrost (Dca04)|r3|Enable end defrost signal for maximum time (0 = no, 1 = yes)||0|1|0|
+P|Defrost (Dca04)|d2|Defrost control in pLAN (0 = start only, 1 = start and end, 2 = local only)||0|2|1|
+P|Defrost (Dca04)|d8|High temperature alarm bypass time after defrost and/or door open|alarm_delay_after_defrost|0|240|30|min
+P|Defrost (Dca05)|d13|Restart control delay during maintenance (0 = disabled)||0|240|0|min
+P|Defrost (Dca05)|dR1|Enable compressor off in defrost (0 = no, 1 = yes)||0|1|0|
+P|Defrost (Dca05)|/10|Select probe used for end defrost with d0 = 4 (0 = control, 1 = outlet, 2 = defrost, 3 = intake)||0|3|2|
+P|Defrost (Dca06)|dG2|Compressor speed (defrost by reversing cycle)||c1c|c1b|50.0|rps
+P|Defrost (Dca06)|dG3|Maximum acceleration in defrost by reversing cycle||c1d|c1E|1.0|rps
+P|Defrost (Dca06)|dG4|Out of envelope alarm delay (defrost by reversing cycle)||0|999|600|s
+P|Defrost (Dca07)|dG5|4-way valve changeover delay in defrost||0|99|10|s
+P|Defrost (Dca07)|dG6|4-way valve changeover delay after defrost||0|99|10|s
+P|Defrost (Dca07)|dG7|End defrost delay (defrost by reversing cycle)||0|180|60|s
+P|Defrost (Dca08)|dG8|EXV mode at start defrost (0 = control, 1 = manual); manual opening 0-100% (default 50)||0|1|1|
+P|Defrost (Dca08)|dG9|EXV mode during defrost (0 = control, 1 = manual); manual opening 0-100% (default 50)||0|1|1|
+P|Defrost (Dca08)|dG10|EXV mode at end defrost (0 = control, 1 = manual); manual opening 0-100% (default 50)||0|1|1|
+P|Defrost (Dca09)|dH2|Compressor speed (hot gas defrost)||c1c|c1b|80.0|%
+P|Defrost (Dca09)|dH4|Out of envelope alarm delay (hot gas defrost)||0|999|600|s
+P|Defrost (Dca10)|dH5|Bypass valve opening delay (hot gas defrost)||0|99|10|s
+P|Defrost (Dca10)|dH6|Bypass valve closing delay (hot gas defrost)||0|99|10|s
+P|Defrost (Dca11)|dH7|Enable manual mode (hot gas defrost) (0 = no, 1 = yes)||0|1|0|
+P|Defrost (Dca11)|dH8|Manual positioning (hot gas defrost)||0|100|0|%
+P|Defrost (Dca12)|dH9|Defrost duration threshold (hot gas defrost)||-5.0 (-23.0)|10.0 (50.0)|-2.0 (28.4)|°C (°F)
+P|Defrost (Dca12)|dH10|Alarm delay after defrost (hot gas defrost)||0|99|2|min
+P|Defrost (Dcb01-04)|td1-td8|Scheduled defrost day (0 = none, 1-7 = Mon-Sun, 8 = Mon-Fri, 9 = Mon-Sat, 10 = weekend, 11 = always); hours tt1-8 (0-23), minutes (0-59), tP1-8 enable power defrost||0|11|0|
+P|Defrost (Dcc01)|d7|Enable skip defrost (0 = no, 1 = yes)||0|1|0|
+P|Defrost (Dcc01)|dn|Nominal defrost duration for skip defrost||0|240|45|min
+P|Defrost (Dcc01)|do|Number of defrosts performed when starting before activating skip defrost (read only)||1|9|7|
+P|Defrost (Dcc02)|dA1|Probe used for running time (0 = defrost, 1 = saturated evaporation temperature)||0|1|0|
+P|Defrost (Dcc02)|d11|Running time temperature set point||-50.0 (-58.0)|30.0 (86.0)|-4.0 (24.8)|°C (°F)
+P|Defrost (Dcc02)|d10|Defrost duration in running time mode (0 = disabled)||0|240|0|min
+P|Defrost (Dcc02)|dA2|Delay at start-up before activating running time (read only)||0|480|120|min
+P|Defrost (Dcc03)|ddt|Additional temperature for power defrost||-20.0 (-36.0)|20.0 (36.0)|0.0 (0.0)|°C (°F)
+P|Defrost (Dcc03)|ddP|Additional defrost duration in power defrost||0|60|0|min
+P|Defrost (Dcc06)|ddn|Power defrost in night-time operation (0 = no/normal defrost, 1 = yes/power defrost)||0|1|1|
+P|Defrost (Dcc04)|dS0|Enable sequential stops (0 = no, 1 = yes)||0|1|0|
+P|Defrost (Dcc04)|dS1|Compressor off time for sequential stop defrost||0|999|10|min
+P|Defrost (Dcc04)|dS2|Compressor on time for sequential stop defrost||0|999|180|min
+P|Fans (Dd01)|F0|Configure fan management (0 = always on, 1 = by Sd-Sv difference, 2 = by defrost temperature)|fan_mode|0|2|0|
+P|Fans (Dd01)|F1|Fan activation threshold||-50.0 (-58.0)|50.0 (122.0)|-5.0 (23.0)|°C (°F)
+P|Fans (Dd01)|F2|Enable fans off with controller off (0 = no, 1 = yes)||0|1|0|
+P|Fans (Dd02)|F3|Enable fans off during defrost (0 = always on, 1 = always off, 2 = always on, off in dd)||0|2|0|
+P|Fans (Dd02)|Fd|Fan off time in post-dripping|fan_delay_after_defrost|0|240|60|s
+P|Fans (Dd02)|Frd|Fan differential||0.1 (0.2)|20.0 (36.0)|2.0 (3.6)|°C (°F)
+P|Fans (Dd03)|F6|Maximum fan speed||min|100|80|%
+P|Fans (Dd03)|F7|Minimum fan speed||0|max|10|%
+P|Fans (Dd04)|F5|Fan cut-off temperature|fan_stop_temp|-50.0 (-58.0)|50.0 (122.0)|0.0 (32.0)|°C (°F)
+P|Fans (Dd04)|F8|Fan peak time||0|240|10|s
+P|Fans (Dd04)|F9|Override fan output to 100% every||0|240|0|min
+P|Fans (Dd05)|F10|Off time during curtain closing||0|999|50|s
+P|Fans (Dd05)|F11|Off time during curtain opening||0|999|50|s
+P|Anti-sweat (De01)|rHo|Anti-sweat modulation offset from dew point (read only)||-20.0 (-36.0)|20.0 (36.0)|2.0 (3.6)|°C (°F)
+P|Anti-sweat (De01)|rHd|Anti-sweat heater differential modulation||0.0 (0.0)|20.0 (36.0)|0.0 (0.0)|°C (°F)
+P|Anti-sweat (De02)|rHB|Anti-sweat modulation cut-off||0.0 (0.0)|20.0 (36.0)|10.0 (18.0)|°C (°F)
+P|Anti-sweat (De02)|rHC|Anti-sweat heater modulation cut-off differential||0.0 (0.0)|10.0 (18.0)|1.0 (1.8)|°C (°F)
+P|Anti-sweat (De03)|rHt|Anti-sweat heater activation period||10|180|30|min
+P|Anti-sweat (De03)|rHu|Manual anti-sweat heater activation percentage||0|100|70|%
+P|Anti-sweat (De04)|rH6|Minimum anti-sweat heater output (read only)||0|max|10|%
+P|Anti-sweat (De04)|rH7|Maximum anti-sweat heater output||min|100|100|%
+P|Anti-sweat (De05)|rH8|Type of anti-sweat heater modulation (0 = P, 1 = P+I)||0|1|0|
+P|Anti-sweat (De05)|rH9|Anti-sweat heater integral time||0|999|60|s
+P|Anti-sweat (De06)|Ga|Coefficient 'a' for glass temperature formula||-20.0 (-36.0)|20.0 (36.0)|2.0 (3.6)|°C (°F)
+P|Anti-sweat (De06)|Gb|Coefficient 'b' for glass temperature formula||0|100|22|%
+P|Anti-sweat (De07)|Gc|Coefficient 'c' for glass temperature formula||0|100|80|%
+P|Cleaning (Df01)|bA1|Showcase/cold room cleaning duration||0|360|240|min
+P|Cleaning (Df01)|bA2|Light status while showcase cleaning is in progress (0 = independent, 1 = off)||0|1|0|
+P|Cleaning (Df02)|bA3|Showcase cleaning with end via DI (0 = yes, 1 = no)||0|1|0|
+P|Dual temperature (Df03)|bA4|Enable dual temperature (0 = no, 1 = yes)||0|1|0|
+P|Dual temperature (Df03)|bA5|Enable digital input for dual temperature (0 = no, 1 = yes)||0|1|0|
+P|Dual temperature (Df03)|bA6|EPR activated by DO (0 = set A, 1 = set B)||0|1|0|
+P|Dual temperature (Df04)|bA7|Change status (0 = set A, 1 = set B); set B repeats set point, defrost and fan parameters (Df05-Df20)||0|1|0|
+P|Alarms (Df13/22)|AH|High temperature alarm threshold AL1 (absolute if A1 = 1: default 10.0, -50 to 50; relative if A1 = 0: default 10.0, 0 to 50)|high_temp_alarm|-50.0 (-58.0)|50.0 (122.0)|10.0 (50.0)|°C (°F)
+P|Alarms (Df13/22)|AL|Low temperature alarm threshold AL1 (absolute if A1 = 1: default 4.0; relative if A1 = 0)|low_temp_alarm|-50.0 (-58.0)|50.0 (122.0)|4.0 (39.2)|°C (°F)
+P|Alarms (Df13/22)|AH2|High temperature alarm threshold AL2||-50.0 (-58.0)|50.0 (122.0)|10.0 (50.0)|°C (°F)
+P|Alarms (Df13/22)|AL2|Low temperature alarm threshold AL2||-50.0 (-58.0)|50.0 (122.0)|4.0 (39.2)|°C (°F)
+P|Door (Df23)|dFo|Fan speed when door open (-1 = automatic, 0-100%)||-1|100|0|%
+P|Door (Df23)|dCo|Compressor speed when door open (-1 = automatic, 0-100%)||-1|100|0|%
+P|Door (Df23)|dLo|Lights forced on when door open (0 = no, 1 = yes)||0|1|0|
+P|Supervisor (Ea01)|H0|Serial address for supervisor (BMS)|network_address|0|199|194|
+P|Supervisor (Ea01)|H6|BMS communication speed (0 = 1200, 1 = 2400, 2 = 4800, 3 = 9600, 4 = 19200 baud; read only)|baud_rate|0|4|4|
+P|Supervisor (Ea01)|H7|BMS communication protocol (0 = CAREL, 1 = Modbus, 2 = Winload, 3 = Modbus ext.; read only)||0|2|0|
+P|Supervisor (Ea02)||Modbus main protocol baud rate (0 = 1200 ... 4 = 19200); stop bits 0 = 1, 1 = 2; parity 0 = none, 1 = even, 2 = odd; timeout 100-5000 ms (default 500)||0|4|4|
+P|Network (Ea03)||Main/secondary unit address (1 = main, 2-6 = secondary 1-5)||1|6|1|
+P|Multi-evaporator (Eb01)||Multi-evaporator unit with single compressor (0 = no, 1 = yes)||0|1|0|
+P|Multi-evaporator (Eb02)|Sn|Number of secondary units||0|5|0|
+P|Multi-evaporator (Eb03)|PE1|Number of evaporators (for multi-evaporator)||1|6|1|
+P|Multi-evaporator (Eb03)|PE5|Enable modulating superheat (0 = no, 1 = yes)||0|1|0|
+P|Multi-evaporator (Eb04)|PE2|Evaporator capacity||0|15000|500|W
+P|Multi-evaporator (Eb05)|PE5|Multi-evaporator superheat control proportional gain||1.0|99.9|4.0|
+P|Multi-evaporator (Eb05)|PE6|Multi-evaporator superheat control integral time||0|999|120|s
+P|Multi-evaporator (Eb05)|PE7|Multi-evaporator superheat control offset||0.0 (0.0)|40.0 (72.0)|20.0 (36.0)|°C (°F)
+P|Multi-evaporator (Eb06)|PEA|Change unit delay in superheat mode||0|999|180|s
+P|Multi-evaporator (Eb06)|PEB|Modulating superheat mode (0 = best unit, 1 = all)||0|1|0|
+P|Multi-evaporator (Eb07)|PEV|Valve opening during oil recovery||0|100|80|%
+P|Multi-evaporator (Eb08)|P15|Offset on control T when LP probe is broken or disconnected||0 (0)|68.0 (122.4)|3.0 (5.4)|°C (°F)
+P|Display (Ec01)|/7|Type of showcase display (0 = PLD with buttons, 1 = PLD display)||0|1|0|
+P|Display (Ec01)|/t2|Value shown on showcase display (0 = none, 1-10 = U01-U10, 11 = control probe, 12 = virtual probe, 13 = set point)||0|13|12|
+P|Display (Ec02)|/t|Enable show alarms on showcase display (0 = no, 1 = yes)||0|1|1|
+P|Display (Ec02)|d6|Display management during defrost (0 = temperature value and dEF, 1 = temperature value frozen, 2 = always dEF; read only)|display_during_defrost|0|2|0|
+P|Display (Ec02)|H4|Enable buzzer (0 = no, 1 = yes)||0|1|1|
+P|Display (Ec03)|Ut|Temperature unit of measure (0 = °C, 1 = °F)|display_unit|0|1|0|
+P|Display (Ec03)|UP|Pressure unit of measure (0 = barg, 1 = psig)||0|1|0|
+P|Display (Ec04)||Select language used on pGDe (0 = Italian, 1 = English)||0|2|1|
+P|Clock (Ed02)|cLK|Clock setting: hour (0-23), minutes, day, month, year||0|23|0|h
+P|Clock (Ed03)|cKu|Type of clock update||0|1|0|
+P|Password (Ee01)|Y0|User password|password|0|999|000|
+P|Password (Ee01)|Y1|Service password|password|0|999|123|
+P|Password (Ee01)|Y2|Manufacturer password|password|0|999|123|
+P|Password (Ee02)|PP|Login password||0|999|0|
+P|Password (Ee03)|PD|Menu access time without re-entering password||0|90|15|min
+P|Configuration (Ef01)|Y3|Install CAREL default parameters (1 = default installation)||0|1|0|
+P|Configuration (Ef02)||Save configuration (1 = save)||0|1|0|
+P|Configuration (Ef03)||Load the saved configuration||0|1|0|
+P|Configuration (Ef04)||Delete previous configuration (1 = delete)||0|1|0|
+P|Alarms (Fc01)|Aa|Select probe for high and low temperature alarm AL1 (0 = virtual, 1 = outlet, 2 = defrost, 3 = intake, 4 = suction, 5 = saturation, 7-8 = auxiliary 1-2, 9 = dew point)||0|9|1|
+P|Alarms (Fc02)|A0|Temperature alarm differential||0.1 (0.18)|20.0 (36.0)|2.0 (3.6)|°C (°F)
+P|Alarms (Fc02)|Ad|High and low temperature alarm delay|alarm_delay|0|240|120|min
+P|Alarms (Fc03)|Ar|Enable alarm propagation from secondary to main (0 = no, 1 = yes)||0|1|0|
+P|Alarms (Fc03)|A7|Delay time for delayed external alarm||0|240|1|min
+P|Alarms (Fc04)|Aa2|Select probe for high and low temperature alarm AL2 (same choices as Aa)||0|9|0|
+P|Alarms (Fc04)|A2|Type of alarm thresholds, relative to control set point or absolute (0 = relative, 1 = absolute; read only)||0|1|0|
+P|Alarms (Fc05)|AdE|Delayed external alarm priority (0 = low, 1 = high)||0|1|0|
+P|Alarms (Fc05)|As|Serial probe alarm delay||10|500|30|min
+P|Alarms (Fd00)|rF|Reset alarm log (0 = no, 1 = yes)||0|1|0|
+A|rE|Control probe broken or not connected|sensor|Automatic reset after 10 s; duty setting mode
+A|EA|Air outlet (air off) probe broken or not connected|sensor|Automatic reset; behaviour set by r0 (screen Ca05)
+A|Eb|Defrost probe 1 broken or not connected|sensor|Automatic reset; defrost with maximum duration dP1
+A|Ec|Air intake (air on) probe broken or not connected|sensor|Automatic reset; behaviour set by r0 (screen Ca05)
+A|EG|Auxiliary probe 1 broken or not connected|sensor|Automatic reset
+A|EH|Auxiliary probe 2 broken or not connected|sensor|Automatic reset
+A|EI|Humidity probe for dew point calculation broken or not connected|sensor|Automatic reset; anti-sweat output in continuous operation
+A|EL|Temperature probe for dew point calculation broken or not connected|sensor|Automatic reset; anti-sweat output in continuous operation
+A|EM|Glass probe broken or not connected|sensor|Automatic reset; anti-sweat output in continuous operation
+A|IA|Immediate external alarm|door/DI|Automatic reset; compressor stops immediately (no pump down)
+A|dA|Delayed external alarm|door/DI|Automatic reset; delay A7; compressor behaviour set by priority AdE
+A|Lo|Low temperature alarm|temperature|Signal only; delay Ad
+A|Lo2|Low temperature 2 alarm|temperature|Signal only; delay Ad
+A|HI|High temperature alarm|temperature|Signal only; delay Ad
+A|HI2|High temperature 2 alarm|temperature|Signal only; delay Ad
+A|Ed1|Defrost finished by timeout|defrost|Signal only; maximum time dP1
+A|MOP|MOP alarm (high evaporation temperature)|temperature|Automatic reset; compressor stops immediately (delay PM3)
+A|LOP|LOP alarm (low evaporation temperature)|temperature|Automatic reset; compressor stops immediately (delay PL3)
+A|LSh|Low superheat alarm|temperature|Automatic reset; compressor stops immediately (delay P9)
+A|HSh|High superheat temperature alarm|temperature|Signal only; delay Pb
+A|tC|RTC invalid or low battery power|other|Automatic reset; clock-based functions no longer run
+A|MA|Lost communication with main unit|system/communication|Automatic reset; multi-evaporator unit switches off (delay 30 s start-up, 15 s running)
+A|u1|Lost communication with secondary 1 (u2-u5 for secondaries 2-5)|system/communication|Automatic reset; functions not synchronised
+A|n1|Alarm on secondary 1 (n2-n5 for secondaries 2-5)|system/communication|Signal only
+A|dr|Door open timeout|door/DI|Signal only (delay d8); compressor behaviour with door open set by dFo, dCo
+A|LSA|Low suction temperature alarm|temperature|Automatic reset; compressor stops immediately (delay P12)
+A|Mnt|Cold room maintenance timeout|other|Signal only (30 min)
+A|Ul|Power+ 1: device offline|system/communication|Automatic reset; unit off
+A|eQ1|Equalisation in case of BLDC failed|pressure|Manual reset; unit off (after time cE2)
+A|ISF|Start failure compressor 1 (check motor wiring)|other|Automatic reset; up to c19 start attempts, then manual reset needed
+A|AEI|Envelope alarm compressor 1 (shows current envelope zone)|pressure|Semi-automatic (AIb attempts in AIA period unless disabled by AI8); delay c1J
+A|Hid|High discharge gas temperature compressor 1|temperature|Automatic reset; compressor stops immediately
+A|dLP|Low pressure differential (insufficient lubrication) compressor 1|pressure|Semi-automatic (AIb attempts in AIA period); compressor stops immediately
+A|Pnr|Power+ not recognised compressor 1|system/communication|Automatic reset; compressor stops immediately
+A|LP|Low pressure alarm compressor 1|pressure|Manual or semi-automatic (5 attempts) set by AI7; unit off; delay AI5 at start-up, AI6 running
+A|HP|High pressure alarm compressor 1|pressure|Automatic reset; compressor stops immediately
+A|ELP|Water inlet probe broken or not connected|sensor|Automatic reset after 10 s; compressor stops immediately
+A|Est|Water outlet probe broken or not connected|sensor|Automatic reset after 10 s; compressor stops immediately
+A|EHP|Water inlet probe broken or not connected (second circuit)|sensor|Automatic reset after 10 s; compressor stops immediately
+A|Edt|Water outlet probe broken or not connected (second circuit)|sensor|Automatic reset after 10 s; compressor stops immediately
+A|LqP|Liquid probe broken or not connected|sensor|Automatic reset after 10 s; compressor stops immediately
+A|WIP|Water inlet probe broken or not connected|sensor|Signal only
+A|WoP|Water outlet probe broken or not connected|sensor|Signal only
+A|dtA|Low Power+ drive temperature (Power+ 1)|temperature|Signal only
+A|VPA|Valve position warning EEV 1|other|Signal only (delay Pb2)
+A|LCA|Low refrigerant charge warning EEV 1|other|Signal only (delay Pb4)
+A|CSF|Compressor start-up failed|other|Manual reset; compressor stops immediately
+A|GEA|Envelope alarm with shutdown|pressure|Manual reset; compressor stops immediately
+A|GIA|Inverter alarm with shutdown|other|Manual reset; compressor stops immediately
+A|AC1|Compressor 1 alarm from digital input (AC2-AC5 for compressors 2-5)|door/DI|Automatic reset; that compressor off
+A|td1|Discharge temperature probe error compressor 1 (td2-td5 for compressors 2-5)|sensor|Automatic reset after 10 s; that compressor off
