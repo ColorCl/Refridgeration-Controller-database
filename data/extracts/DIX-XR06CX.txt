@@ -1,0 +1,42 @@
+ACCESS|Hold SET + DOWN arrow for 3 seconds to enter programming mode (the °C/°F LED blinks). Pick a parameter, press SET to show it, change it with the arrows and press SET to store it and move on. For the hidden level, release the keys, then hold SET + DOWN for more than 7 seconds until "L2" appears. Exit with SET + UP or wait 15 seconds; values are stored even on timeout. No password.
+P|Regulation|Hy|Differential|differential|0.1|25|2.0|K
+P|Regulation|LS|Min set point|setpoint_min_limit|-55|SET|-55|°C
+P|Regulation|US|Max set point|setpoint_max_limit|SET|99|99|°C
+P|Regulation|ot|Thermostat probe calibration|probe_calibration|-9.9|9.9|0.0|K
+P|Regulation|P2|Evaporator probe present|other|n|y|y|
+P|Regulation|oE|Evaporator probe calibration|probe_calibration|-9.9|9.9|0.0|K
+P|Regulation|od|Output delay at power-up|compressor_start_delay|0|99|0|min
+P|Regulation|AC|Anti-short-cycle delay|compressor_min_off_time|0|50|1|min
+P|Regulation|Cy|Compressor ON time with faulty probe|compressor_on_time_probe_fault|0|99|15|min
+P|Regulation|Cn|Compressor OFF time with faulty probe|compressor_off_time_probe_fault|0|99|30|min
+P|Display|CF|Temperature unit|display_unit|||°C|
+P|Display|rE|Resolution (dE decimal, in integer)|other|||dE|
+P|Display|Ld|Default display (P1/P2)|other|||P1|
+P|Display|dy|Display delay for rising temperature|other|0|15|0|min
+P|Defrost|td|Defrost type (EL heater, in hot gas)|defrost_type|||EL|
+P|Defrost|dE|Defrost end temperature|defrost_end_temp|-55|50|8.0|°C
+P|Defrost|id|Interval between defrosts|defrost_interval|0|99|6|h
+P|Defrost|Md|Max defrost duration|defrost_max_duration|0|99|30|min
+P|Defrost|dd|Defrost start delay|other|0|99|0|min
+P|Defrost|dF|Display during defrost (rt, it, SP, dF)|display_during_defrost|||it|
+P|Defrost|dt|Drip time|drip_time|0|99|0|min
+P|Defrost|dP|Defrost at power-on|defrost_at_startup|n|y|n|
+P|Fans|FC|Fan mode (cn, on, cY, oY)|fan_mode|||on|
+P|Fans|Fd|Fan delay after defrost|fan_delay_after_defrost|0|99|10|min
+P|Fans|FS|Fan stop temperature|fan_stop_temp|-55|50|2.0|°C
+P|Alarms|AU|High temperature alarm|high_temp_alarm|AL|99|99|°C
+P|Alarms|AL|Low temperature alarm|low_temp_alarm|-55|AU|-55|°C
+P|Alarms|Ad|Temperature alarm delay|alarm_delay|0|99|15|min
+P|Alarms|dA|Temperature alarm bypass after power-up|other|0|99|90|min
+P|Digital input|iP|Digital input polarity|other|oP|cL|cL|
+P|Digital input|iF|Digital input function|digital_input_config|||EA|
+P|Digital input|di|Digital input delay|door_alarm_delay|0|99|5|min
+P|Digital input|dC|Compressor and fan state with door open|other|||Fc|
+P|Digital input|rd|Restart regulation with door open|other|n|y|y|
+A|P1|Thermostat probe failure|sensor|Check probe wiring, then replace probe
+A|P2|Evaporator probe failure|sensor|Check probe wiring; defrost ends on time
+A|HA|High temperature alarm|temperature|Check for overheating
+A|LA|Low temperature alarm|temperature|Check for overcooling
+A|EA|External alarm|door/DI|Check external device
+A|CA|Serious external alarm (outputs off)|door/DI|Check external device
+A|dA|Door open|door/DI|Close the door

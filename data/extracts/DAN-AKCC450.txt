@@ -1,0 +1,171 @@
+ACCESS|Hold the upper button for a couple of seconds to enter the parameter column. Use the upper or lower button to find a code, press the middle button to show its value, change it with the upper or lower button, then press the middle button again to save. Access code 1 (o05) protects all settings, with range 0-100 and factory default 0 (off); entering 99 always gives access. Access code 2 (o64) limits access to adjustments only and also requires o05. Some settings (e.g., o61) can only be changed when r12 is 0. Factory reset: cut supply power, hold upper and lower buttons, then reconnect power.
+P|Normal operation||Temperature setpoint|setpoint|-50|50|2|°C
+P|Thermostat|r01|Differential|differential|0.1|20|2|K
+P|Thermostat|r02|Max setpoint limit|setpoint_max_limit|-49|50|50|°C
+P|Thermostat|r03|Min setpoint limit|setpoint_min_limit|-50|49|-50|°C
+P|Thermostat|r04|Display offset adjustment|other|-10|10|0|K
+P|Thermostat|r05|Temperature unit (0=°C, 1=°F)|display_unit|0|1|0|
+P|Thermostat|r09|Correction of S4 signal|probe_calibration|-10|10|0|K
+P|Thermostat|r10|Correction of S3 signal|probe_calibration|-10|10|0|K
+P|Thermostat|r12|Main switch (-1 manual, 0 stop, 1 start)|other|-1|1|0|
+P|Thermostat|r13|Night setback offset|other|-50|50|0|K
+P|Thermostat|r14|Thermostat mode (1=ON/OFF, 2=PWM)|other|1|2|1|
+P|Thermostat|r15|Thermostat sensor weighting S4%|other|0|100|100|%
+P|Thermostat|r16|Time between melt periods|other|0|10|1|hrs
+P|Thermostat|r17|Melt period duration|other|0|30|5|min
+P|Thermostat|r21|Setpoint for thermostat band 2|setpoint|-50|50|2|°C
+P|Thermostat|r53|Correction of S3B signal|probe_calibration|-10|10|0|K
+P|Thermostat|r59|Correction of S6 signal|probe_calibration|-10|10|0|K
+P|Thermostat|r60|Correction of S6B signal|probe_calibration|-10|10|0|K
+P|Thermostat|r61|Sensor weighting S4% during night|other|0|100|100|%
+P|Thermostat|r62|Heat function neutral zone|other|0|50|2|K
+P|Thermostat|r63|Heat start time delay|other|0|240|0|min
+P|Thermostat|r93|Differential for thermostat band 2|differential|0.1|20|2|K
+P|Alarms|A03|Temperature alarm delay|alarm_delay|0|240|30|min
+P|Alarms|A04|Door alarm delay|door_alarm_delay|0|240|60|min
+P|Alarms|A12|Pull-down alarm delay (after start/defrost)|alarm_delay_after_defrost|0|240|90|min
+P|Alarms|A13|High alarm limit, thermostat 1|high_temp_alarm|-50|50|8|°C
+P|Alarms|A14|Low alarm limit, thermostat 1|low_temp_alarm|-50|50|-30|°C
+P|Alarms|A20|High alarm limit, thermostat 2|high_temp_alarm|-50|50|8|°C
+P|Alarms|A21|Low alarm limit, thermostat 2|low_temp_alarm|-50|50|-30|°C
+P|Alarms|A22|High alarm limit S6, thermostat 1|high_temp_alarm|-50|50|8|°C
+P|Alarms|A23|Low alarm limit S6, thermostat 1|low_temp_alarm|-50|50|-30|°C
+P|Alarms|A24|High alarm limit S6, thermostat 2|high_temp_alarm|-50|50|8|°C
+P|Alarms|A25|Low alarm limit S6, thermostat 2|low_temp_alarm|-50|50|-30|°C
+P|Alarms|A26|S6 alarm delay (240 = off)|alarm_delay|0|240|240|min
+P|Alarms|A27|DI1 alarm delay|alarm_delay|0|240|30|min
+P|Alarms|A28|DI2 alarm delay|alarm_delay|0|240|30|min
+P|Alarms|A36|Alarm thermostat sensor weighting S4%|other|0|100|100|%
+P|Alarms|A52|S6 pull-down alarm delay|alarm_delay_after_defrost|0|240|90|min
+P|Alarms|A53|S3B alarm delay during normal regulation|alarm_delay|0|240|90|min
+P|Compressor|c01|Minimum compressor on time|compressor_min_on_time|0|30|0|min
+P|Compressor|c02|Minimum compressor off time|compressor_min_off_time|0|30|0|min
+P|Compressor|c05|Step delay between two compressors|compressor_start_delay|0|999|5|sec
+P|Compressor|c08|Step mode (1=sequential, 2=cyclic)|other|1|2|2|
+P|Compressor|c85|Compressor 2 in thermostat band 2 (0=no, 1=yes)|other|0|1|0|
+P|Compressor|c86|Compressor on time at sensor fault|compressor_on_time_probe_fault|0|240|15|min
+P|Compressor|c87|Compressor off time at sensor fault|compressor_off_time_probe_fault|0|240|30|min
+P|Defrost|d01|Defrost method (0=off, 1=el, 2=gas, 3=brine)|defrost_type|0|3|1|
+P|Defrost|d02|Defrost stop temperature|defrost_end_temp|0|50|6|°C
+P|Defrost|d03|Interval between defrost starts (0=off)|defrost_interval|0|240|8|hrs
+P|Defrost|d04|Max defrost duration|defrost_max_duration|0|360|45|min
+P|Defrost|d05|Time stagger at start-up|defrost_at_startup|0|240|0|min
+P|Defrost|d06|Drip-off time|drip_time|0|60|0|min
+P|Defrost|d07|Fan start delay after defrost|fan_delay_after_defrost|0|60|0|min
+P|Defrost|d08|Fan start temperature|fan_mode|-50|0|-5|°C
+P|Defrost|d09|Fan operation during defrost (0=stopped, 1=running, 2=running during pump down/defrost)|fan_mode|0|2|1|
+P|Defrost|d10|Defrost sensor selection (0=time, 1=S5, 2=S4, 3=S5A+S6A/S5B)|other|0|3|0|
+P|Defrost|d16|Pump-down delay|other|0|60|0|min
+P|Defrost|d17|Drain delay (hot gas only)|other|0|60|0|min
+P|Defrost|d18|Max aggregate refrigeration time between defrosts (0=off)|other|0|48|0|hrs
+P|Defrost|d20|Drip tray heater stop delay|other|0|240|30|min
+P|Defrost|d23|Delay before opening hot gas valve|other|0|60|0|min
+P|Defrost|d27|Rail heat during defrost (0=off, 1=on, 2=pulsing)|other|0|2|2|
+P|Defrost|d28|Defrost stop temperature, thermostat band 2|defrost_end_temp|0|50|6|°C
+P|Defrost|d29|Max defrost duration, thermostat band 2|defrost_max_duration|0|360|45|min
+P|Regulation|n63|PWM period|other|30|900|300|sec
+P|Regulation|n64|PWM max opening degree|other|0|100|100|%
+P|Regulation|n65|PWM min opening degree|other|0|90|0|%
+P|Regulation|n66|PWM windup factor (expert)|other|0.2|1.0|1.0|
+P|Regulation|n67|PWM amplification factor Kp (expert)|other|0.5|10.0|4.0|
+P|Regulation|n68|PWM integration time Tn (expert)|other|60|1800|300|sec
+P|Fan|F04|Fan stop temperature (S5)|fan_stop_temp|-50|50|50|°C
+P|Fan|F05|Fan pulse mode (0=none, 1=off at thermostat cut-out, 2=only at night cut-out)|fan_mode|0|2|0|
+P|Fan|F06|Fan pulse period|fan_mode|1|30|5|min
+P|Fan|F07|Fan on-time share of pulse period|fan_mode|0|100|100|%
+P|Real time clock|t01-t06|Defrost start hours (0=off)|other|0|23|0|hrs
+P|Real time clock|t11-t16|Defrost start minutes (0=off)|other|0|59|0|min
+P|Real time clock|t07|Clock hours|other|0|23|0|hrs
+P|Real time clock|t08|Clock minutes|other|0|59|0|min
+P|Real time clock|t45|Clock date|other|1|31|1|day
+P|Real time clock|t46|Clock month|other|1|12|1|month
+P|Real time clock|t47|Clock year|other|0|99|0|year
+P|Miscellaneous|o01|Output delay after start-up or power failure|other|0|600|5|sec
+P|Miscellaneous|o02|DI1 function|digital_input_config|0|15|0|
+P|Miscellaneous|o03|Network address (0=off)|network_address|0|240|0|
+P|Miscellaneous|o04|Service pin on/off (LON/DANBUSS only)|other|0|1|0|
+P|Miscellaneous|o05|Access code 1 (all settings)|password|0|100|0|
+P|Miscellaneous|o06|Sensor type (0=Pt1000, 1=PTC1000)|other|0|1|0|
+P|Miscellaneous|o08|Software version (read-only)|other|100|999||
+P|Miscellaneous|o16|Max hold time after coordinated defrost|other|0|360|20|min
+P|Miscellaneous|o17|Display sensor weighting S4%|other|0|100|100|%
+P|Miscellaneous|o37|DI2 function|digital_input_config|0|15|0|
+P|Miscellaneous|o38|Light configuration|other|1|4|1|
+P|Miscellaneous|o39|Light remote on/off (when o38=2)|other|0|1|0|
+P|Miscellaneous|o41|Rail heat on-time, day|other|0|100|100|%
+P|Miscellaneous|o42|Rail heat on-time, night|other|0|100|100|%
+P|Miscellaneous|o43|Rail heat cycle period|other|6|60|10|min
+P|Miscellaneous|o46|Case cleaning (0=none, 1=fans on, 2=all off)|other|0|2|0|
+P|Miscellaneous|o61|Application selection (requires r12=0)|other|1|8|1|
+P|Miscellaneous|o62|Preset settings download|other|0|6|0|
+P|Miscellaneous|o64|Access code 2 (adjustments)|password|0|100|0|
+P|Miscellaneous|o67|Save current settings as factory settings|other|0|1|0|
+P|Miscellaneous|o84|DI3 function|digital_input_config|0|15|0|
+P|Miscellaneous|o85|Rail heat control (0=none, 1=timer, 2=dew point)|other|0|2|0|
+P|Miscellaneous|o86|Dew point where rail heat is minimum|other|-10|50|8|°C
+P|Miscellaneous|o87|Dew point where rail heat is 100%|other|-9|50|17|°C
+P|Miscellaneous|o88|Minimum rail heat effect|other|0|100|30|%
+P|Miscellaneous|o89|Refrigeration restart delay when door open|other|0|240|30|min
+P|Miscellaneous|o90|Fan and defrost behaviour during forced closing|other|0|3|1|
+P|Miscellaneous|o92|Lower button reading selection|other|1|4|1|
+P|Miscellaneous|o97|Display temperature (1=air, 2=product)|other|1|2|1|
+P|Miscellaneous|o98|Light and night blind dependence on main switch|other|0|1|0|
+P|Miscellaneous|P41|Alarm relay group sum|other|0|63|47|
+P|Service|u09|S5 temperature (read-only)|other||||°C
+P|Service|u10|DI1 status (read-only)|other||||
+P|Service|u11|Defrost duration (read-only)|other||||min
+P|Service|u12|S3 air temperature (read-only)|other||||°C
+P|Service|u13|Night operation status (read-only)|other||||
+P|Service|u16|S4 air temperature (read-only)|other||||°C
+P|Service|u17|Thermostat temperature (read-only)|other||||°C
+P|Service|u18|Thermostat cut-in runtime (read-only)|other||||min
+P|Service|u36|S6 product temperature (read-only)|other||||°C
+P|Service|u37|DI2 status (read-only)|other||||
+P|Service|u56|Display air temperature, weighted S3/S4 (read-only)|other||||°C
+P|Service|u57|Alarm thermostat temperature (read-only)|other||||°C
+P|Service|u58|Compressor 1 / LLSV relay status (read-only)|other||||
+P|Service|u59|Fan relay status (read-only)|other||||
+P|Service|u60|Defrost relay status (read-only)|other||||
+P|Service|u61|Rail heat relay status (read-only)|other||||
+P|Service|u62|Alarm relay status (read-only)|other||||
+P|Service|u63|Light relay status (read-only)|other||||
+P|Service|u64|Suction line valve relay status (read-only)|other||||
+P|Service|u67|Compressor 2 relay status (read-only)|other||||
+P|Service|u75|S5B temperature (read-only)|other||||°C
+P|Service|u76|S3B air temperature (read-only)|other||||°C
+P|Service|u79|S6B product temperature (read-only)|other||||°C
+P|Service|u80|Hot gas / drain valve relay status (read-only)|other||||
+P|Service|u81|Drip tray heater relay status (read-only)|other||||
+P|Service|u82|Night blind relay status (read-only)|other||||
+P|Service|u83|Defrost B relay status (read-only)|other||||
+P|Service|u84|Heat function relay status (read-only)|other||||
+P|Service|u85|Actual rail heat effect (read-only)|other||||%
+P|Service|u86|Active thermostat 1 or 2 (read-only)|other||||
+P|Service|u87|DI3 status, 230 V (read-only)|other||||
+P|Service|u90|Thermostat actual cut-in value (read-only)|other||||°C
+P|Service|u91|Thermostat actual cut-out value (read-only)|other||||°C
+P|Service|U02|Brine PWM opening degree (read-only)|other||||%
+A|A1|High temperature alarm|temperature|Check cooling and product temperature; setpoint or high alarm limit may be wrong
+A|A2|Low temperature alarm|temperature|Check thermostat and low alarm limit; possible overcooling
+A|A4|Door alarm|door/DI|Close the door; check door contact and door alarm delay
+A|A5|Max hold time exceeded during coordinated defrost|defrost|Check system unit and other controllers in the defrost group
+A|A13|High temperature alarm, S6 product sensor|temperature|Check product temperature and S6 alarm limit
+A|A14|Low temperature alarm, S6 product sensor|temperature|Check S6 alarm limit and thermostat setting
+A|A15|DI1 alarm|door/DI|Check the device connected to DI1
+A|A16|DI2 alarm|door/DI|Check the device connected to DI2
+A|A45|Standby mode (refrigeration stopped via r12 or DI)|other|Normal if stop was intended; otherwise check r12 and DI inputs
+A|A59|Case cleaning active (signal from DI)|other|Normal during cleaning
+A|A70|High temperature alarm, S3B|temperature|Check air temperature at S3B and its alarm limit
+A|A71|Low temperature alarm, S3B|temperature|Check S3B reading and low alarm limit
+A|A72|High temperature alarm, S6B product sensor|temperature|Check product temperature at S6B
+A|A73|Low temperature alarm, S6B product sensor|temperature|Check product temperature at S6B
+A|E1|Controller fault|system/communication|Replace or reset the controller
+A|E6|Real-time clock error|system/communication|Check and reset the clock
+A|E25|S3 sensor error|sensor|Check S3 sensor wiring and sensor
+A|E26|S4 sensor error|sensor|Check S4 sensor wiring and sensor
+A|E27|S5 sensor error|sensor|Check S5 defrost sensor wiring and sensor
+A|E28|S6 sensor error|sensor|Check S6 product sensor wiring and sensor
+A|E34|S3B sensor error|sensor|Check S3B sensor wiring and sensor
+A|E37|S5B sensor error|sensor|Check S5B defrost sensor wiring and sensor
+A|E38|S6B sensor error|sensor|Check S6B product sensor wiring and sensor
+A|Max Def.Time|Defrost stopped by time instead of temperature|defrost|Check defrost sensor and defrost stop temperature

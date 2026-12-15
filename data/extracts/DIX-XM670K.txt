@@ -1,0 +1,174 @@
+ACCESS|Hold SET + DOWN for a few seconds until the display blinks to open the user list (Pr1). For the hidden list (Pr2), select "Pr2" in Pr1, press SET and enter the security code 321 digit by digit with UP/DOWN and SET; alternatively hold SET + DOWN for 30 seconds right after power-on. Press SET to store a value and move on; exit with SET + UP or wait 15 seconds.
+P|Regulation|SEt|Set point|setpoint|LS|US|2.0|°C
+P|Regulation|Hy|Differential|differential|||2.0|K
+P|Regulation|Int|Integral time for room PI regulator (XM679K)|other|0|255|150|s
+P|Regulation|CrE|Continuous regulation (XM679K)|other|||n|
+P|Regulation|LS|Min set point|setpoint_min_limit|-55.0|SET|-30|°C
+P|Regulation|US|Max set point|setpoint_max_limit|SET|150.0|20|°C
+P|Regulation|odS|Output delay at start-up|compressor_start_delay|0|255|0|min
+P|Regulation|AC|Anti-short-cycle delay|compressor_min_off_time|0|60|0|min
+P|Regulation|CCt|Continuous cycle duration|other|0.0|24.0|0.0|h
+P|Regulation|CCS|Continuous cycle set point|other|-55.0|150.0|2.0|°C
+P|Regulation|Con|Valve/compressor ON time with faulty probe|compressor_on_time_probe_fault|0|255|15|min
+P|Regulation|CoF|Valve/compressor OFF time with faulty probe|compressor_off_time_probe_fault|0|255|30|min
+P|Display|CF|Temperature unit|display_unit|||°C|
+P|Display|PrU|Pressure mode (relative/absolute)|other|||rEL|
+P|Display|PMU|Pressure unit (bar, PSI, MPa)|other|||bAr|
+P|Display|PMd|Show pressure as temperature or pressure|other|||tEM|
+P|Display|rES|Resolution (in integer, dE decimal)|other|||dE|
+P|Display|Lod|Probe on local display|other|||P1|
+P|Display|rEd|Probe on remote display|other|||P1|
+P|Display|dLy|Display update delay|other|0|24.0|0|min
+P|Probes|rPA|Regulation probe A|other|||P1|
+P|Probes|rPb|Regulation probe B|other|||nP|
+P|Probes|rPE|Virtual regulation probe mix|other|0|100|100|%
+P|EEV|FtY|Refrigerant type|refrigerant_type|||404|
+P|EEV|SSH|Superheat set point|superheat_setpoint||||K
+P|EEV|CyP|Valve cycle period|other|1|15|6|s
+P|EEV|Pb|Superheat proportional band|other||||K
+P|EEV|rS|Superheat band offset|other||||K
+P|EEV|inC|Superheat integration time|other|0|255|120|s
+P|EEV|PEO|Valve opening with probe error|other|0|100|50|%
+P|EEV|PEd|Delay before stop on probe error|other|0|239|On|s
+P|EEV|OPE|Start-up opening|other|0|100|85|%
+P|EEV|SFd|Start function duration|other|0.0|42.0|1.3|min
+P|EEV|OPd|Opening after defrost|other|0|100|100|%
+P|EEV|Pdd|Post-defrost function duration|other|0.0|42.0|1.3|min
+P|Defrost|dPA|Defrost probe A selection|other|nP|P5|P2|
+P|Defrost|dPb|Defrost probe B selection|other|nP|P5|nP|
+P|Defrost|dPE|Virtual probe percentage for defrost temperature|other|0|100|100|%
+P|Defrost|tdF|Defrost type|defrost_type|EL|in|EL|
+P|Defrost|EdF|Defrost mode|other|in|in||
+P|Defrost|Srt|Heater setpoint during defrost|other|-55.0|150|150|°C
+P|Defrost|Hyr|Differential for defrost heater|other|0.1|25.5|2.0|K
+P|Defrost|tod|Heater defrost timeout|other|0|255|255|min
+P|Defrost|dtP|Minimum temperature difference to start defrost|other|0.1|50.0|0.1|K
+P|Defrost|ddP|Delay before starting defrost|other|0|60|60|min
+P|Defrost|d2P|Defrost with two probes|other|n|Y|n|
+P|Defrost|dtE|Defrost termination temperature, probe A|defrost_end_temp|-55.0|50.0|8.0|°C
+P|Defrost|dtS|Defrost termination temperature, probe B|other|-55.0|50.0|8.0|°C
+P|Defrost|idF|Interval between defrosts|defrost_interval|0|120|6|h
+P|Defrost|MdF|Maximum defrost duration|defrost_max_duration|0|255|30|min
+P|Defrost|dSd|Start defrost delay|other|0|255|0|min
+P|Defrost|dFd|Display during defrost|display_during_defrost|rt|dEF|it|
+P|Defrost|dAd|Defrost display timeout|other|0|255|30|min
+P|Defrost|Fdt|Drain down time|drip_time|0|255|0|min
+P|Defrost|dPo|Defrost at start-up|defrost_at_startup|n|Y|n|
+P|Defrost|dAF|Defrost delay after continuous cycle|other|0|24.0|0.0|h
+P|Fans|FPA|Fan probe A selection|other|nP|P5|P2|
+P|Fans|FPb|Fan probe B selection|other|nP|P5|nP|
+P|Fans|FPE|Virtual probe percentage for fan management|other|0|100|100|%
+P|Fans|FnC|Fan operating mode|fan_mode|C-n|O-y|O-n|
+P|Fans|Fnd|Fan delay after defrost|fan_delay_after_defrost|0|255|10|min
+P|Fans|FCt|Temperature differential to avoid fan short cycles|other|0.0|50.0|10|K
+P|Fans|FSt|Fan stop temperature|fan_stop_temp|-55.0|50.0|2.0|°C
+P|Fans|FHy|Fan stop differential|other|0.1|25.5|1.0|K
+P|Fans|Fod|Fan activation time after defrost without compressor|other|0|255|0|min
+P|Fans|Fon|Fan ON time|other|0|15|0|min
+P|Fans|FoF|Fan OFF time|other|0|15|0|min
+P|Fans|trA|Kind of regulation for modulating output|other|UAL|AC||
+P|Fans|SOA|Fixed speed for fan|other|AMi|AMA||%
+P|Fans|SdP|Default dew point value|other|-55.0|50.0||°C
+P|Fans|ASr|Fan differential or anti-sweat heater offset|other|-25.5|25.5||K
+P|Fans|PbA|Proportional band for modulating output|other|0.1|25.5||K
+P|Fans|AMi|Minimum output for modulating output|other|0|AMA||%
+P|Fans|AMA|Maximum output for modulating output|other|AMi|100||%
+P|Fans|AMt|Time with fan at maximum speed|other|0|255||s
+P|Alarms|rAL|Probe used for temperature alarm|other|nP|tEr|P1|
+P|Alarms|ALC|Temperature alarm configuration (rE relative, Ab absolute)|other|rE|Ab|Ab|
+P|Alarms|ALU|High temperature alarm setting|high_temp_alarm|0.0|50.0|10|°C
+P|Alarms|ALL|Low temperature alarm setting|low_temp_alarm|-55.0|50.0|-30|°C
+P|Alarms|AHy|Differential for temperature alarm recovery|other|0.1|25.5|1.0|K
+P|Alarms|ALd|Temperature alarm delay|alarm_delay|0|255|15|min
+P|Alarms|dLU|High temperature alarm, defrost probe|other|0.0|50.0|150|°C
+P|Alarms|dLL|Low temperature alarm, defrost probe|other|-55.0|50.0|-55|°C
+P|Alarms|dAH|Differential for defrost probe alarm|other|0.1|25.5|1.0|K
+P|Alarms|ddA|Defrost probe alarm delay|other|0|255|15|min
+P|Alarms|FLU|High temperature alarm, fan probe|other|0.0|50.0|150|°C
+P|Alarms|FLL|Low temperature alarm, fan probe|other|-55.0|50.0|-55|°C
+P|Alarms|FAH|Differential for fan probe alarm|other|0.1|25.5|1.0|K
+P|Alarms|FAd|Fan probe alarm delay|other|0|255|15|min
+P|Alarms|dAO|Temperature alarm delay at start-up|other|0|23.5|1.3|h
+P|Alarms|EdA|Alarm delay at end of defrost|alarm_delay_after_defrost|0|255|30|min
+P|Alarms|dot|Temperature alarm exclusion after door open|door_alarm_delay|0|255|15|min
+P|Alarms|Sti|Stop regulation interval (XM679 only)|other|0.0|24.0|nu|h
+P|Alarms|Std|Stop duration (XM679 only)|other|0|60|3|min
+P|Outputs|oA6|Sixth relay configuration|other|CPr|OnF|AUS|
+P|Outputs|oA7|Modulating output configuration when CoM=oA7|other|CPr|OnF|ALr|
+P|Outputs|CoM|Type of modulating output functioning|other|Cur|oA7|Cur|
+P|Outputs|AOP|Alarm relay polarity|other|OP|CL|cL|
+P|Outputs|iAU|Auxiliary output independent of ON/OFF state|other|n|Y|n|
+P|Digital inputs|i1P|Digital input 1 polarity|other|OP|CL|cL|
+P|Digital inputs|i1F|Digital input 1 function|digital_input_config|EAL|Hdy|dor|
+P|Digital inputs|d1d|Digital input 1 delay or interval|other|0|255|15|min
+P|Digital inputs|i2P|Digital input 2 polarity|other|OP|CL|cL|
+P|Digital inputs|i2F|Digital input 2 function|other|EAL|Hdy|LiG|
+P|Digital inputs|d2d|Digital input 2 delay or interval|other|0|255|5|min
+P|Digital inputs|i3P|Digital input 3 polarity|other|OP|CL|cL|
+P|Digital inputs|i3F|Digital input 3 function|other|EAL|Hdy|ES|
+P|Digital inputs|d3d|Digital input 3 delay or interval|other|0|255|0|min
+P|Digital inputs|nPS|Pressure switch activation count before lock|other|0|15|15|
+P|Digital inputs|odC|Compressor and fan status when door open|other|no|F-C|F-C|
+P|Digital inputs|rrd|Outputs restart delay after door open alarm|other|0|255|30|min
+P|Energy saving|ESP|Energy saving probe selection|other|nP|tEr|P1|
+P|Energy saving|HES|Setpoint increase during energy saving cycle|other|-30.0|30.0|0.0|K
+P|Energy saving|PEL|Energy saving activated when light is off|other|n|Y|n|
+P|LAN|LMd|Defrost synchronization (send defrost start command)|other|n|Y|y|
+P|LAN|dEM|Defrost end synchronization|other|n|Y|y|
+P|LAN|LSP|Setpoint synchronization across LAN sections|other|n|Y|n|
+P|LAN|LdS|Display synchronization across LAN sections|other|n|Y|n|
+P|LAN|LOF|On/off command synchronization across LAN|other|n|Y|n|
+P|LAN|LLi|Light command synchronization across LAN|other|n|Y|y|
+P|LAN|LAU|Auxiliary output synchronization across LAN|other|n|Y|n|
+P|LAN|LES|Energy saving synchronization across LAN|other|n|Y|n|
+P|LAN|LSd|Remote probe display from another section|other|n|Y|n|
+P|LAN|LPP|Remote pressure probe sent via LAN|other|n|Y|n|
+P|LAN|StM|Solenoid activation via LAN cooling request|other|n|Y|n|
+P|Probes|P1C|Probe 1 configuration|other|nP|PtM|NtC|
+P|Probes|ot|Probe 1 calibration offset|probe_calibration|-12.0|12.0|0.0|K
+P|Probes|P2C|Probe 2 configuration|other|nP|PtM|NtC|
+P|Probes|oE|Probe 2 calibration offset|other|-12.0|12.0|0.0|K
+P|Probes|P3C|Probe 3 configuration|other|nP|PtM|NtC|
+P|Probes|o3|Probe 3 calibration offset|other|-12.0|12.0|0.0|K
+P|Probes|P4C|Probe 4 configuration|other|nP|PtM|NtC|
+P|Probes|o4|Probe 4 calibration offset|other|-12.0|12.0|0.0|K
+P|Probes|P5C|Probe 5 configuration (XM679 only)|other|nP|5Vr|420|
+P|Probes|o5|Probe 5 calibration offset (XM679 only)|other|-12.0|12.0|0.0|K
+P|Probes|P6C|Probe 6 configuration (XM679 only)|other|nP|PtM|PtM|
+P|Probes|o6|Probe 6 calibration offset (XM679 only)|other|-12.0|12.0|0.0|K
+P|Service|CLt|Cooling time percentage calculated during regulation (read only)|other|0|100||%
+P|Service|tMd|Time to next defrost (read only)|other||||min
+P|Service|LSn|Number of LAN sections available (read only)|other|1|8||
+P|Service|Lan|LAN serial address of device (read only)|other|1|247||
+P|Service|Adr|RS485 Modbus device address|network_address|1|247|1|
+P|Service|Rel|Software release version (read only)|other||||
+P|Service|Ptb|Parameter table code (read only)|other|||4|
+P|Service|Pr2|Access to protected parameter list|password||||
+A|P1|Probe 1 failure|sensor|Check wiring; output runs on Con/CoF
+A|P2|Probe 2 failure|sensor|Defrost ends on time; check evaporator probe
+A|P3|Probe 3 failure|sensor|Check probe 3
+A|P4|Probe 4 failure|sensor|Check probe 4
+A|P5|Probe 5 failure|sensor|Check probe 5
+A|P6|Probe 6 failure|sensor|Check probe 6
+A|PPF|Slave not receiving shared pressure|pressure|Check LAN link to master transducer
+A|CPF|Remote probe 4 not working|sensor|Check probe 4 and remote link
+A|HA|High temperature alarm|temperature|Check cooling and set point
+A|LA|Low temperature alarm|temperature|Check set point and limits
+A|HAd|Defrost probe high temperature|defrost|Check defrost settings
+A|LAd|Defrost probe low temperature|defrost|Check defrost probe
+A|HAF|Fan probe high temperature|temperature|Check fan probe
+A|LAF|Fan probe low temperature|temperature|Check fan probe
+A|StP|Regulation paused|other|Normal during pause interval
+A|PAL|Pressure switch lockout (outputs off)|door/DI|Check pressure switch
+A|dA|Door open|door/DI|Close the door
+A|EA|External alarm|door/DI|Check external device
+A|CA|Serious external alarm (outputs off)|door/DI|Check external device
+A|LOP|Min operating pressure reached|pressure|Check suction pressure
+A|MOP|Max operating pressure reached|pressure|Check suction pressure
+A|LSH|Low superheat (valve closed)|other|Check superheat and valve
+A|MSH|High superheat|other|Check valve and refrigerant charge
+A|rtC|Clock settings lost|system/communication|Set the clock; defrost runs on interval meanwhile
+A|rtF|Clock failure|system/communication|Service the controller
+A|EE|EEPROM failure (outputs off)|system/communication|Service the controller
+A|Err|Hot key upload/download error|system/communication|Repeat the transfer
+A|noL|Keyboard cannot reach controller|system/communication|Check connection

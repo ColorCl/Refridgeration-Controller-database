@@ -1,0 +1,143 @@
+ACCESS|Frequent (F) parameters: hold PRG for more than 5 seconds. Configuration (C) parameters: hold PRG and SET together for more than 5 seconds, set the password with UP/DOWN (factory password 22) and confirm with SET. Scroll with UP/DOWN, press SET to show and change a value and SET to confirm; store all changes by holding PRG for more than 5 seconds. After 60 seconds without a key press the menu closes without saving, and switching off before saving also loses the changes.
+P|Probes|Pw|Password|password|0|200|22|
+P|Probes|/2|Measurement stability||1|15|4|
+P|Probes|/3|Probe display response||0|15|0|
+P|Probes|/4|Virtual probe||0|100|0|
+P|Probes|/5|Select °C or °F|display_unit|0|1|0|flag
+P|Probes|/6|Decimal point||0|1|0|flag
+P|Probes|/tI|Display on internal terminal||1|7|1|
+P|Probes|/tE|Display on external terminal||0|6|0|
+P|Probes|/P|Select type of probe||0|2|0|
+P|Probes|/A2|Configuration of probe 2 (S2) (default 2 on Y/F models, 0 on M/S)||0|3|2|
+P|Probes|/A3|Configuration of probe 3 (S3, DI1)||0|3|0|
+P|Probes|/A4|Configuration of probe 4 (S4, DI2)||0|3|0|
+P|Probes|/A5|Configuration of probe 5 (S5, DI3)||0|3|0|
+P|Probes|/c1|Calibration of probe 1|probe_calibration|-20|20|0.0|°C/°F
+P|Probes|/c2|Calibration of probe 2|probe_calibration|-20|20|0.0|°C/°F
+P|Probes|/c3|Calibration of probe 3|probe_calibration|-20|20|0.0|°C/°F
+P|Probes|/c4|Calibration of probe 4|probe_calibration|-20|20|0.0|°C/°F
+P|Probes|/c5|Calibration of probe 5|probe_calibration|-20|20|0.0|°C/°F
+P|Control|St|Temperature set point|setpoint|r1|r2|0.0|°C/°F
+P|Control|rd|Control delta|differential|0.1|20|2.0|°C/°F
+P|Control|rn|Dead band||0.0|60|4.0|°C/°F
+P|Control|rr|Reverse differential for control with dead band||0.1|20|2.0|°C/°F
+P|Control|r1|Minimum set point allowed|setpoint_min_limit|-50|r2|-50|°C/°F
+P|Control|r2|Maximum set point allowed|setpoint_max_limit|r1|200|60|°C/°F
+P|Control|r3|Operating mode||0|2|0|flag
+P|Control|r4|Automatic night-time set point variation||-20|20|3.0|°C/°F
+P|Control|r5|Enable temperature monitoring||0|1|0|flag
+P|Control|rt|Temperature monitoring interval||0|999||hours
+P|Control|rH|Maximum temperature read (read only)|||||°C/°F
+P|Control|rL|Minimum temperature read (read only)|||||°C/°F
+P|Compressor|c0|Compressor, fan and AUX start delay on power up in dead zone|compressor_start_delay|0|15|0|min
+P|Compressor|c1|Minimum time between successive starts||0|15|0|min
+P|Compressor|c2|Minimum compressor OFF time|compressor_min_off_time|0|15|0|min
+P|Compressor|c3|Minimum compressor ON time|compressor_min_on_time|0|15|0|min
+P|Compressor|c4|Duty setting (compressor ON time with probe fault)|compressor_on_time_probe_fault|0|100|0|min
+P|Compressor|cc|Continuous cycle duration||0|15|0|hours
+P|Compressor|c6|Alarm bypass after continuous cycle||0|250|2|h/min
+P|Compressor|c7|Maximum pump down time||0|900|0|s
+P|Compressor|c8|Compressor start delay after opening PD valve||0|60|5|s
+P|Compressor|c9|Enable autostart function in pump down||0|1|0|flag
+P|Compressor|c10|Select pump down by time or pressure||0|1|0|flag
+P|Compressor|c11|Second compressor delay||0|250|4|s
+P|Defrost|d0|Type of defrost|defrost_type|0|4|0|flag
+P|Defrost|dI|Interval between defrosts|defrost_interval|0|250|8|h/min
+P|Defrost|dt1|End defrost temperature, evaporator|defrost_end_temp|-50|200|4.0|°C/°F
+P|Defrost|dt2|End defrost temperature, auxiliary evaporator||-50|200|4.0|°C/°F
+P|Defrost|dt3|End defrost temperature, evaporator probe 3||-50|200|4.0|°C/°F
+P|Defrost|dP1|Maximum defrost duration, evaporator|defrost_max_duration|1|250|30|min
+P|Defrost|dP2|Maximum defrost duration, auxiliary evaporator||1|250|30|min
+P|Defrost|d3|Defrost start delay||0|250|0|min
+P|Defrost|d4|Enable defrost on start-up|defrost_at_startup|0|1|0|flag
+P|Defrost|d5|Defrost delay on start-up||0|250|0|min
+P|Defrost|d6|Display on hold during defrost|display_during_defrost|0|2|1|
+P|Defrost|dd|Dripping time after defrost|drip_time|0|15|2|min
+P|Defrost|d8|Alarm bypass after defrost|alarm_delay_after_defrost|0|250|1|h/min
+P|Defrost|d8d|Alarm bypass after door open||0|250|0|min
+P|Defrost|d9|Defrost priority over compressor protectors||0|1|0|flag
+P|Defrost|d/1|Display of defrost probe 1 (read only)|||||°C/°F
+P|Defrost|d/2|Display of defrost probe 2 (read only)|||||°C/°F
+P|Defrost|dC|Time base for defrost||0|1|0|flag
+P|Defrost|d10|Compressor running time||0|250|0|hours
+P|Defrost|d11|Running time temperature threshold||-20|20|1.0|°C/°F
+P|Defrost|d12|Advanced defrost||0|3|0|
+P|Defrost|dn|Nominal defrost duration||1|100|65|
+P|Defrost|dH|Proportional factor, variation in dI||0|100|50|
+P|Alarms|A0|Alarm and fan differential||0.1|20|2.0|°C/°F
+P|Alarms|A1|Type of threshold AL and AH (relative/absolute)||0|1|0|flag
+P|Alarms|AL|Low temperature alarm threshold|low_temp_alarm|-50|200|0.0|°C/°F
+P|Alarms|AH|High temperature alarm threshold|high_temp_alarm|-50|200|0.0|°C/°F
+P|Alarms|Ad|Low and high temperature signal delay|alarm_delay|0|250|120|min
+P|Alarms|A4|Digital input 1 configuration (DI1) (default 3 on model M)|digital_input_config|0|14|0|
+P|Alarms|A5|Digital input 2 configuration (DI2)|digital_input_config|0|14|0|
+P|Alarms|A6|Stop compressor from external alarm||0|100|0|min
+P|Alarms|A7|Delay for delayed external alarm||0|250|0|min
+P|Alarms|A8|Enable alarms Ed1 and Ed2||0|1|0|flag
+P|Alarms|A9|Digital input 3 configuration (DI3)|digital_input_config|0|14|0|
+P|Alarms|Ado|Light management mode with door switch||0|1|0|flag
+P|Alarms|Ac|High condenser temperature alarm||0.0|200|70.0|°C/°F
+P|Alarms|AE|High condenser temperature alarm differential||0.1|20|10.0|°C/°F
+P|Alarms|Acd|High condenser temperature alarm delay||0|250|0|min
+P|Alarms|AF|Light sensor OFF time||0|250|0|s
+P|Alarms|ALF|Antifreeze alarm threshold||-50|200|-5.0|°C/°F
+P|Alarms|AdF|Antifreeze alarm delay||0|15|1|min
+P|Fans|F0|Fan management|fan_mode|0|2|0|flag
+P|Fans|F1|Fan start temperature||-50|200|5.0|°C/°F
+P|Fans|F2|Fan OFF with compressor OFF||0|1|1|flag
+P|Fans|F3|Fans in defrost||0|1|1|flag
+P|Fans|Fd|Fan OFF after dripping|fan_delay_after_defrost|0|15|1|min
+P|Fans|F4|Condenser fan stop temperature||-50|200|40|°C/°F
+P|Fans|F5|Condenser fan start differential||0.1|20|5.0|°C/°F
+P|Configuration|H0|Serial address|network_address|0|207|1|
+P|Configuration|H1|Function of AUX output||0|13|1|
+P|Configuration|H2|Disable keypad/IR||1|6|1|
+P|Configuration|H3|Remote control enabling code||0|255|0|
+P|Configuration|H4|Disable buzzer||0|1|0|flag
+P|Configuration|H5|Function of AUX output 2||0|13|3|
+P|Configuration|H6|Lock keypad||0|255|0|
+P|Configuration|H7|Select keypad||0|1|0|flag
+P|Configuration|H8|Select activation of output with time band||0|1|0|flag
+P|Configuration|H9|Enable set point variation with time band||0|1|0|flag
+P|Configuration|HPr|Print profile||0|15|0|
+P|Configuration|Hdh|Anti-sweat heater offset||-50|200|0.0|°C/°F
+P|Configuration|Hdn|Number of default parameter sets available (read only)||0|6|0|
+P|Configuration|Hrl|Enable remote signalling of the master light relay status||0|1|0|flag
+P|Configuration|HrA|Enable remote signalling of the master auxiliary relay status||0|1|0|flag
+P|Configuration|HSA|Enable alarms from other devices in the local network||0|1|0|flag
+P|Configuration|In|Unit type: normal, master or slave||0|6|0|
+P|HACCP|HAn|Number of HA events recorded||0|15|0|
+P|HACCP|HA|Date/time of last HA event (also HA1, HA2 for older events; read only)|||||
+P|HACCP|HFn|Number of HF events recorded||0|15|0|
+P|HACCP|HF|Date/time of last HF event (also HF1, HF2 for older events; read only)|||||
+P|HACCP|Htd|HACCP alarm delay||0|250|0|min
+P|Clock|td1|Defrost time band 1 (day 0-11, hours 0-23, minutes 0-59); td2 to td8 the same|||||
+P|Clock|ton|Light/AUX on time band (day, hours, minutes)|||||
+P|Clock|toF|Light/AUX off time band (day, hours, minutes)|||||
+P|Clock|tc|RTC date/time setting (year, month, day of month, day of week, hours, minutes)|||||
+A|LP|Low pressure alarm from pressure switch|pressure|Check refrigerant pressure; resets automatically
+A|HI|High temperature alarm|temperature|Check cabinet temperature and load
+A|LO|Low temperature alarm|temperature|Check set point and control
+A|IA|Immediate alarm from external digital input|door/DI|Check the external contact; compressor is stopped
+A|dA|Delayed alarm from external digital input|door/DI|Check the external contact (delay A7)
+A|dor|Door open too long|door/DI|Close the door
+A|Ed1|Defrost on evaporator 1 ended by timeout|defrost|Check defrost probe and heater/hot gas
+A|Ed2|Defrost on evaporator 2 ended by timeout|defrost|Check defrost probe and heater/hot gas
+A|Pd|Pump-down ended by maximum time|pressure|Check pump-down valve for leaks
+A|AtS|Compressor autostart during pump-down|pressure|Pump-down valve may be leaking
+A|cht|High condenser temperature pre-alarm|temperature|Clean condenser, check fans
+A|CHt|High condenser temperature alarm|temperature|Clean condenser, check fans
+A|AFr|Antifreeze alarm|temperature|Check antifreeze probe and temperature
+A|HA|HACCP high temperature alarm saved|other|View and delete in the HACCP menu
+A|HF|HACCP power failure alarm saved|other|View and delete in the HACCP menu
+A|rE|Control probe error|sensor|Check or replace the control probe
+A|E0|Probe 1 error|sensor|Check probe wiring, replace probe
+A|E1|Probe 2 error|sensor|Check probe wiring, replace probe
+A|E2|Probe 3 error|sensor|Check probe wiring, replace probe
+A|E3|Probe 4 error|sensor|Check probe wiring, replace probe
+A|E4|Probe 5 error|sensor|Check probe wiring, replace probe
+A|Etc|Real-time clock alarm|other|Reset the clock
+A|EE|EEPROM error, unit parameters|other|Contact service
+A|EF|EEPROM error, operating parameters|other|Re-save parameters; contact service if it recurs
+A|n1-n6|Alarm on unit 1 to 6 in the local network|other|Check the unit shown
+A|d1-d6|Download with errors on unit 1 to 6|other|Repeat the parameter download

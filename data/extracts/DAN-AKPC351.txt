@@ -1,0 +1,105 @@
+ACCESS|Hold Enter for 2 seconds to get the password prompt, enter the access code with the arrow keys and confirm with Enter. Levels: 100 = view only, 200 = change values, 300 = change configuration (factory codes 100/200/300). Press X to go back one screen; hold X for 3 seconds on the home screen to log out (it also logs out automatically after the user logout time). Settings are menu-based (no parameter codes).
+P|Suction||Regulation mode (off/manual/auto)|other|||AUTO|
+P|Suction||Suction setpoint|setpoint|-80|30|-15|°C
+P|Suction||Neutral zone around reference|differential|0.1|20|6|K
+P|Suction||Night offset added to reference|other|-25|25|0|K
+P|Suction||Maximum regulation reference|setpoint_max_limit|-50|80|80|°C
+P|Suction||Minimum regulation reference|setpoint_min_limit|-80|25|-80|°C
+P|Suction||PI response speed (0=custom, 1-10)|other|0|10|5|
+P|Suction||Wait time before next compressor step|other|0|300|120|s
+P|Suction||Pump-down enable|other|||No|
+P|Suction||Pump-down limit Po|other|-80|30|-40|°C
+P|Suction||Emergency capacity, day|other|0|100|50|%
+P|Suction||Emergency capacity, night|other|0|100|25|%
+P|Suction||Compressor start delay after valve close|compressor_start_delay|0|180|30|s
+P|Suction||Injection off delay|other|0|300|120|s
+P|Configuration||Control sensor (Po ratiometric or S4)|other|||Po ratiometric|
+P|Configuration||Po sensor upper range|pressure_transmitter_range|-1|159|12|bar
+P|Configuration||Po sensor lower range|pressure_transmitter_range|-1|159|-1|bar
+P|Configuration||Compressor mode|other|||2 digital|
+P|Configuration||Lead compressor size|other|1|100|1|kW
+P|Configuration||Other compressor size|other|1|100|1|kW
+P|Configuration||VSD minimum speed|other|10|60|30|Hz
+P|Configuration||VSD start speed|other|20|60|45|Hz
+P|Configuration||VSD maximum speed|other|40|120|60|Hz
+P|Configuration||PWM period time|other|10|40|20|s
+P|Configuration||PWM minimum cycle|other|10|50|10|%
+P|Configuration||PWM start cycle|other|10|60|30|%
+P|Configuration||PWM maximum cycle|other|60|100|100|%
+P|Configuration||Sd temperature monitoring enable|other|||No|
+P|Configuration||Sd maximum discharge temperature|other|0|195|125|°C
+P|Compressor timers||Lead compressor minimum on time|compressor_min_on_time|0|60|0|min
+P|Compressor timers||Lead compressor minimum off time|compressor_min_off_time|0|30|0|min
+P|Compressor timers||Lead compressor restart time|other|1|60|4|min
+P|Compressor timers||Lead compressor safety delay|other|1|10|1|min
+P|Compressor timers||Other compressors minimum on time|other|0|60|0|min
+P|Compressor timers||Other compressors minimum off time|other|0|30|0|min
+P|Compressor timers||Other compressors restart time|other|1|60|4|min
+P|Compressor timers||Other compressors safety delay|other|1|10|0|min
+P|Compressor service||Compressor out of service (per unit)|other|||No|
+P|Condenser||Condenser control mode|other|||AUTO|
+P|Condenser||Condenser setpoint|other|-25|90|35|°C
+P|Condenser||Sc3 offset for floating reference|other|0|20|6|K
+P|Condenser||Minimum condenser reference|other|-25|100|10|°C
+P|Condenser||Maximum condenser reference|other|-25|100|50|°C
+P|Condenser||Gain factor Kp|other|1|30|10|
+P|Condenser||Integration time Tn|other|30|240|180|s
+P|Fan configuration||Fan control sensor (Pc or S7)|other|||Pc|
+P|Fan configuration||Pc upper range|pressure_transmitter_range|-1|159|34|bar
+P|Fan configuration||Pc lower range|pressure_transmitter_range|-1|159|-1|bar
+P|Fan configuration||Reference mode (fixed or floating)|other|||Setpoint|
+P|Fan configuration||Fan mode|other|||Fan speed & DO|
+P|Fan configuration||Fan control type (PI or P)|other|||PI|
+P|Fan configuration||Fan VSD start speed|other|0|60|35|%
+P|Fan configuration||Fan VSD minimum speed|other|0|40|20|%
+P|Fan configuration||Fans at compressor off|other|||Normal ctrl|
+P|Safety||Po minimum safety limit|other|-120|30|-40|°C
+P|Safety||Po high alarm limit|other|-30|100|100|°C
+P|Safety||Po high alarm delay|other|0|240|5|min
+P|Safety||Pc maximum safety limit|other|-1|159|40|bar
+P|Safety||S7 maximum safety limit|other|-50|100|100|°C
+P|Safety||Pc/S7 high alarm delay|other|0|240|0|min
+P|Safety||Safety restart delay|other|0|60|1|min
+P|Safety||Sensor alarm reset time|other|0|30|10|min
+P|General||DI7 function|digital_input_config|||Not used|
+P|General||DI8 function|digital_input_config|||Not used|
+P|General||DI8 alarm delay|other|0|360|5|min
+P|General||Display contrast|other|0|100|30|
+P|General||Screen saver time|other|1|60|1|min
+P|General||User logout time|other|1|60|2|min
+P|General||Temperature units|display_unit|||°C|
+P|General||Pressure units|other|||bar|
+P|General||Engineering units|other|||SI|
+P|General||Setpoint unit (temperature or pressure)|other|||Saturated|
+P|General||Language|other|||UK English|
+P|General||Mains frequency|other|||50 Hz|
+P|General||Refrigerant type|refrigerant_type|||None|
+P|General||Alarm relay priority|other|||No relay|
+P|General||Plant type|other|||None|
+P|General||Password level 1 (view)|password|||100|
+P|General||Password level 2 (settings)|password|||200|
+P|General||Password level 3 (configuration)|password|||300|
+P|Network||Modbus address|network_address|1|120|1|
+P|Network||Baud rate|baud_rate|||38400|
+P|Network||Serial mode|other|||8E1|
+P|Network||Reset to factory settings|other|||No|
+A|Standby|Standby mode (main switch off)|other|Main switch off or external switch open
+A|Po sensor error|Suction pressure transmitter error|sensor|Check Po transmitter signal and wiring
+A|S4 sensor error|S4 media temperature sensor error|sensor|Check sensor and wiring
+A|Sd sensor error|Discharge gas temperature sensor error|sensor|Check sensor and wiring
+A|Pc sensor error|Condensing pressure transmitter error|sensor|Check transmitter and wiring
+A|S7 sensor error|S7 condenser media sensor error|sensor|Check sensor and wiring
+A|Sc3 sensor error|Outdoor air sensor error|sensor|Check sensor and wiring
+A|Sd comp 1 sensor error|Discharge sensor on digital scroll/stream compressor error|sensor|Check sensor and wiring
+A|Refrigerant not selected|No refrigerant selected|other|Select refrigerant type in settings
+A|Output in manual mode|An output is in manual mode|other|Return the output to automatic
+A|IO configuration error|More functions than available outputs|system/communication|Reduce DO functions to available outputs
+A|General alarm (DI8)|External alarm input active|door/DI|Check device on DI8
+A|Low suction pressure|Po/S4 below safety limit|pressure|Check refrigerant charge and load
+A|LP safety switch cut out|Low-pressure switch on DI7 opened|pressure|Check switch and system pressure
+A|High suction pressure|Po/S4 above alarm limit|pressure|Check load and expansion valves
+A|Comp 1 high discharge temp|High discharge temperature on compressor 1|temperature|Check compressor cooling and superheat
+A|Compressor safety cut out|Compressor safety input opened (comp 1-4)|other|Check that compressor's safety circuit
+A|High condensing pressure|Pc/S7 near or above limit|pressure|Check condenser fans and airflow
+A|HP safety switch cut out|High-pressure switch on DI8 opened|pressure|Check switch and condenser
+A|Common fan safety cut out|Fan safety input opened|other|Check condenser fan motors and protection

@@ -17,6 +17,10 @@ Visitors who are not signed in see only the welcome page. Catalogue data is neve
 2. Run `python3 -I convert.py data/controller-catalogue-seed.xlsx private/catalogue.json public/stats.json` (needs `openpyxl`).
 3. Open a pull request. Merging to `main` updates the live site.
 
+### Parameter lists and alarm codes from manuals
+`data/extracts/<controller_id>.txt` holds parameter lists, alarm codes and the "How to enter the parameter menu" text read from each controller's official manual (format described in `tools/merge_extracts.py`). `data/extracts/GAPS.txt` lists what could not be read. To load them into the spreadsheet:
+`python3 -I tools/merge_extracts.py data/controller-catalogue-seed.xlsx data/extracts`, then run `convert.py` as above. These rows get `verified = auto` and show an "Auto-extracted" label with a link to the manual until someone proofreads them and sets `verified = yes`. Controllers that already had a reviewed list keep it; only parameters that are not in that list yet, new alarm codes and the access text are added.
+
 Link policy in convert.py: only manufacturer and distributor domains become links. Mirror sites are shown as "third-party copy, not linked". Rows with verified = no show an "Unverified" label.
 
 ## Accounts setup (once)

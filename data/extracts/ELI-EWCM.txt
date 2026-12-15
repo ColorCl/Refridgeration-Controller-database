@@ -1,0 +1,120 @@
+ACCESS|Short-press SET for the machine status menu. Hold SET for 5 seconds to open programming, then open the PAR folder and the PASS folder and enter a password: level 1 installer (UI20, factory 1) or level 2 manufacturer (UI21, factory 2) to show more parameters. Press SET to confirm a value or FNC to cancel; after 15 seconds without a key press changes are cancelled. Defaults below are given as EWCM 4120 / 4150 / 4180; pressure values are in tenths of bar (or °C x10) depending on probe setup.
+P|CF|CF02|AI3 input type|other|||3/3/3|
+P|CF|CF03|AI4 input type|other|||3/3/3|
+P|CF|CF04|AI3 full-scale value|pressure_transmitter_range||||
+P|CF|CF05|AI3 start-of-scale value|pressure_transmitter_range||||
+P|CF|CF06|AI4 full-scale value|pressure_transmitter_range||||
+P|CF|CF07|AI4 start-of-scale value|pressure_transmitter_range||||
+P|CF|CF10|AI3 calibration|probe_calibration||||
+P|CF|CF11|AI4 calibration|probe_calibration||||
+P|CF|CF14|AI3 use|other|||1/1/1|
+P|CF|CF15|AI4 use|other|||0/0/2|
+P|CF|CF16-CF20|DI1-DI5 function|digital_input_config|||3, 4, 5, 6, 13|
+P|CF|CF23-CF26|AI1-AI4 used as digital input, function|digital_input_config||||
+P|CF|CF27|AO3 output type|other|||-/0/0|
+P|CF|CF30|AO3 use|other|-24|26|-/0/25|
+P|CF|CF33-CF35|TC / AO1 / AO2 analog output enable|other||||
+P|CF|CF36-CF38|TC / AO1 / AO2 phase shift|other|0|90|27|
+P|CF|CF39-CF41|TC / AO1 / AO2 pulse length|other|5|40|10|
+P|CF|CF42-CF44|TC / AO1 / AO2 output configuration|other|-24|26||
+P|CF|CF45-CF52|DO1-DO6 and AO1-AO2 digital output configuration|other|-24|24||
+P|CF|CF54|COM1 protocol|other|||0|
+P|CF|CF55|Televis address|network_address|0|14|0|
+P|CF|CF56|Televis family|other|0|14|0|
+P|CF|CF63|Modbus address|network_address|1|255|1|
+P|CF|CF64|Modbus baud rate|baud_rate|||3|
+P|CF|CF65|Modbus parity|other|||1|
+P|CF|CF72|RTC present|other|0|1|1|
+P|UI|UI00-UI10|LED 1-11 function|other||||
+P|UI|UI12|Main set point display|other|||0/-/0|
+P|UI|UI13|Main display|other|||2|
+P|UI|UI20|Installer password (level 1)|password|0|255|1|
+P|UI|UI21|Manufacturer password (level 2)|password|0|255|2|
+P|UI|UI22|Temperature unit|display_unit|||0|
+P|UI|UI23|Pressure unit|other|||0|
+P|ST|St01|Central or lateral set point|other|||1|
+P|ST|St02|Heating/cooling mode|other|||1|
+P|ST|St03|Absolute/relative alarms|other|||0|
+P|ST|St04|Regulator configuration|other|||1|
+P|CP|CP00|Compressor regulation set point|setpoint|CP01|CP02|230|x0.1 bar
+P|CP|CP01|Set point lower limit|setpoint_min_limit|-999|CP02|-100|x0.1 bar
+P|CP|CP02|Set point upper limit|setpoint_max_limit|CP01|9999|700|x0.1 bar
+P|CP|CP03|Proportional band|differential|0|9999|50|x0.1 bar
+P|CP|CP04|Minimum cut-off delta|other|0|9999|20|x0.1 bar
+P|CP|CP05|Saturation cut-off delta|other|0|9999|20|x0.1 bar
+P|CP|CP06|Minimum cut-off hysteresis|other|0|9999|10|x0.1 bar
+P|CP|CP07|Saturation cut-off hysteresis|other|0|9999|10|x0.1 bar
+P|CP|CP08|Enable minimum cut-off|other|0|1|1|
+P|CP|CP09|Enable saturation cut-off|other|0|1|1|
+P|CP|CP10|Activation policy|other|0|2|1|
+P|CP|CP11|Power step relay sequence|other|0|2|2|
+P|CP|CP12|Compressor min OFF-to-ON time|compressor_min_off_time|0|255|1|min
+P|CP|CP13|Compressor min ON-to-ON time|other|0|255|1|min
+P|CP|CP14|Compressor min ON-to-OFF time|compressor_min_on_time|0|255|15|s
+P|CP|CP15|Interstep time up|other|0|255|30|s
+P|CP|CP16|Interstep time down|other|0|255|10|s
+P|CP|CP17|Max compressor run hours|other|0|6500|0|x10 h
+P|CP|CP18|Inverter min speed|other|0|100|20|%
+P|CP|CP19|Inverter max speed|other|0|100|80|%
+P|CP|CP20|Inverter saturation speed|other|0|100|100|%
+P|CP|CP21|Capacity on probe error|other|0|100|0|%
+P|CP|CP22|Compressor steps per circuit|other|0|4|4|
+P|CP|CP23-CP25|Steps for compressor 1-3|other|1|4|1|
+P|Fn|Fn00|Fan regulation set point|other|Fn01|Fn02|151|x0.1 bar
+P|Fn|Fn01|Fan set point lower limit|other|-999|Fn02|-500|x0.1 bar
+P|Fn|Fn02|Fan set point upper limit|other|Fn01|9999|999|x0.1 bar
+P|Fn|Fn03|Fan proportional band|other|0|9999|20|x0.1 bar
+P|Fn|Fn04|Fan minimum cut-off delta|other|0|9999|20|x0.1 bar
+P|Fn|Fn05|Fan saturation cut-off delta|other|0|9999|20|x0.1 bar
+P|Fn|Fn06|Fan minimum cut-off hysteresis|other|0|9999|10|x0.1 bar
+P|Fn|Fn07|Fan saturation cut-off hysteresis|other|0|9999|10|x0.1 bar
+P|Fn|Fn08|Enable fan minimum cut-off|other|0|1|1|
+P|Fn|Fn09|Enable fan saturation cut-off|other|0|1|1|
+P|Fn|Fn10|Fans only with compressor request|other|0|1|0/-/1|
+P|Fn|Fn11|Fan rotation|other|0|1|0|
+P|Fn|Fn12|Max pick-up speed mode|other|0|1|0|
+P|Fn|Fn13|Fan pick-up time|other|0|255|2/-/5|s
+P|Fn|Fn14|Fan cut-off bypass time|other|0|255|80|s
+P|Fn|Fn15|Fan pre-ventilation time|other|0|255|0|s
+P|Fn|Fn16|Fan interstep time up|other|0|255|15|s
+P|Fn|Fn17|Fan interstep time down|other|0|255|5|s
+P|Fn|Fn18|Max time all fans off|other|0|500|500|h
+P|Fn|Fn19|Max fan run hours|other|0|6500|0|x10 h
+P|Fn|Fn20|Fan min speed|other|0|100|40|%
+P|Fn|Fn21|Fan max silent speed|other|0|100|100/-/90|%
+P|Fn|Fn22|Fan max speed|other|0|100|100|%
+P|Fn|Fn23|Fan max pick-up speed|other|0|100|100|%
+P|Fn|Fn24|Fan speed on probe error|other|0|100|100|%
+P|Fn|Fn25|Fans per step (fan coil)|other|-1|4|0|
+P|Fn|Fn26|Fan forcing time after max OFF|other|0|54|10|min
+P|AL|AL00|Alarm event counting interval|other|1|99|60|min
+P|AL|AL01-AL16|Event counts and bypass times for pressure switches, analog limits, compressor shut-down and fan thermal|other|0|255|0|
+P|AL|AL17|Suction (inlet) high alarm threshold|other|-999|9999|350|x0.1 bar
+P|AL|AL18|Suction high alarm hysteresis|other|0|9999|50|x0.1 bar
+P|AL|AL19|Suction low alarm threshold|other|-999|9999|160|x0.1 bar
+P|AL|AL20|Suction low alarm hysteresis|other|0|9999|50|x0.1 bar
+P|AL|AL21|Discharge (outlet) high alarm threshold|other|-999|9999|195|x0.1 bar
+P|AL|AL22|Discharge high alarm hysteresis|other|0|9999|20|x0.1 bar
+P|AL|AL23|Discharge low alarm threshold|other|-999|9999|134|x0.1 bar
+P|AL|AL24|Discharge low alarm hysteresis|other|0|9999|20|x0.1 bar
+P|AL|AL25|Max alarm log events for signal|other|0|99|0|
+A|Er01|Suction low pressure switch|pressure|Check suction pressure and switch wiring
+A|Er02|Suction high pressure switch|pressure|Check suction pressure and switch wiring
+A|Er03|Discharge low pressure switch|pressure|Check discharge pressure and switch wiring
+A|Er04|Discharge high pressure switch|pressure|Check discharge pressure and switch wiring
+A|Er05|Suction probe above max|pressure|Check load and set point
+A|Er06|Suction probe below min|pressure|Check load and set point
+A|Er07|Discharge probe above max|pressure|Check condenser
+A|Er08|Discharge probe below min|pressure|Check condenser
+A|Er09-Er12|Compressor 1-4 block input|door/DI|Check that compressor's protection contact
+A|Er13|Inverter compressor shut-down|door/DI|Check inverter shut-down input
+A|Er14-Er17|Fan 1-4 thermal switch|door/DI|Check fan thermal protection
+A|Er18|Shared fan thermal switch|door/DI|Check shared fan protection
+A|Er19-Er28|Compressor / fan run hours exceeded|other|Service, then reset hours in the state menu
+A|Er29|General alarm (system blocked)|door/DI|Check external alarm input
+A|Er30|Suction probe error|sensor|Check probe connection
+A|Er31|Discharge probe error|sensor|Check probe connection
+A|Er33|Clock communication error|system/communication|Reset clock, set time, restart
+A|Er34|Clock value invalid|system/communication|Reset clock, set time, restart
+A|Er35|Configuration error|system/communication|Check configuration parameters
+A|Er37|Alarm log full|other|Clear the alarm log (Eur folder)

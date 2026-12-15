@@ -1,0 +1,1 @@
+ACCESS|Press and hold SET for about 3 seconds to open the parameter menu (cFg is shown); press SET to enter the group. If a password is set (o05) it must be entered when asked; factory value 0 = no password. Short-press SET to edit a value, change it with UP/DOWN and press SET to save. Short-press BACK (<) to return to the group list. P76 can lock the keypad after 5 minutes idle.

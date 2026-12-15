@@ -1,0 +1,76 @@
+ACCESS|Press and hold SET for about 3 seconds to open the parameter menu (cFg is shown); press SET to enter the group. If a password is set (o05) it must be entered when asked; factory value 0 = no password. Short-press SET to edit a value, change it with UP/DOWN and press SET to save. Short-press BACK (<) to return to the group list. P76 can lock the keypad after 5 minutes idle.
+P|Config|r12|Main switch (-1 service, 0 off, 1 on)|other|-1|1|1|
+P|Config|o61|Predefined application (AP0 = fully configurable)|other|AP0|AP5 (211) / AP7 (213, 214)|AP0|
+P|Config|o07|Application type (rE cooling, Ht heating)|other|rE|Ht|rE|
+P|Config|o06|Sensor type (n5, n10, ptc, pt1)|other|n5|pt1|n5 (ERC 214: n10)|
+P|Config|o71|DO2 function (dEF defrost, ALA alarm, Lig light)|other|dEF|Lig|dEF|
+P|Config|o36|DO4 function (Lig light, ALA alarm)|other|Lig|ALA|Lig|
+P|Thermostat|r00|Setpoint|setpoint|r03|r02|2.0|°C
+P|Thermostat|r01|Differential|differential|0.1|20.0|2.0|K
+P|Thermostat|r02|Max setpoint limit|setpoint_max_limit|-100.0|200.0|50.0|°C
+P|Thermostat|r03|Min setpoint limit|setpoint_min_limit|-100.0|200.0|-35.0|°C
+P|Thermostat|r04|Display offset|other|-10.0|10.0|0.0|K
+P|Thermostat|r05|Display unit (-C or -F)|display_unit|||-C|
+P|Thermostat|r09|Sair sensor calibration|probe_calibration|-20.0|20.0|0.0|K
+P|Thermostat|r13|Night setback offset|other|-50.0|50.0|0.0|K
+P|Thermostat|r40|Reference displacement offset|other|-50.0|20.0|0.0|K
+P|Thermostat|r96|Pull-down max duration (0 = off)|other|0|960|0|min
+P|Thermostat|r97|Pull-down lowest allowed temperature|other|-100.0|200.0|0.0|°C
+P|Alarm|A03|Temperature alarm delay|alarm_delay|0|240|30|min
+P|Alarm|A12|Alarm delay during pull-down, start-up and defrost|alarm_delay_after_defrost|0|240|60|min
+P|Alarm|A13|High temperature alarm limit|high_temp_alarm|-100.0|200.0|8.0|°C
+P|Alarm|A14|Low temperature alarm limit|low_temp_alarm|-100.0|200.0|-30.0|°C
+P|Alarm|A27|DI1 alarm delay|door_alarm_delay|0|240|30|min
+P|Alarm|A28|DI2 alarm delay|other|0|240|30|min
+P|Alarm|A37|Condenser high alarm limit|other|0|200|80|°C
+P|Alarm|A54|Condenser block limit (compressor stops)|other|0|200|85|°C
+P|Alarm|A72|Voltage protection enable|other|no|YES|no|
+P|Alarm|A73|Min cut-in voltage|other|0|270|0|V
+P|Alarm|A74|Min cut-out voltage|other|0|270|0|V
+P|Alarm|A75|Max voltage|other|0|270|270|V
+P|Defrost|d01|Defrost type (no, nAt natural, EL electric, gAS hot gas)|defrost_type|||no|
+P|Defrost|d02|Defrost stop temperature|defrost_end_temp|0.0|50.0|6.0|°C
+P|Defrost|d03|Defrost interval|defrost_interval|0|240|8|h
+P|Defrost|d04|Max defrost duration|defrost_max_duration|0|480|30|min
+P|Defrost|d05|Defrost delay at power-up or DI signal|defrost_at_startup|0|240|0|min
+P|Defrost|d06|Drip time|drip_time|0|60|0|min
+P|Defrost|d07|Fan delay after defrost|fan_delay_after_defrost|0|60|0|min
+P|Defrost|d08|Fan start evaporator temperature after defrost|other|-50.0|50.0|-5.0|°C
+P|Defrost|d09|Fan during defrost (OFF/on)|fan_mode|||OFF|
+P|Defrost|d10|Defrost stop sensor (non = time, Air, dEF = S5)|other|||non|
+P|Defrost|d18|Compressor runtime to trigger defrost (0 = off)|other|0|96|0|h
+P|Defrost|d19|Defrost on demand threshold (20 = off)|other|0.0|20.0|20.0|K
+P|Defrost|d30|Defrost delay after pull-down|other|0|960|0|min
+P|Fan|F01|Fan when compressor off (FAo always on, FFC follows compressor, FPL cycling)|fan_mode|||FAo|
+P|Fan|F04|Fan stop evaporator temperature|fan_stop_temp|-50.0|50.0|50.0|°C
+P|Fan|F07|Fan ON time in cycling mode|other|0|180|2|min
+P|Fan|F08|Fan OFF time in cycling mode|other|0|180|2|min
+P|Compressor|C01|Compressor min ON time|compressor_min_on_time|0|30|0|min
+P|Compressor|C02|Compressor min OFF time|compressor_min_off_time|0|30|2|min
+P|Compressor|C04|Compressor OFF delay when door opens (900 = off)|other|0|900|900|s
+P|Compressor|C70|Zero-crossing switching|other|no|YES|YES|
+P|Others|o01|Output delay at start-up|other|0|600|10|s
+P|Others|o02|DI1 function (nC, Sdc, doo, doA, SCH, nig, rFd, EAL, dEF, Pud, Sc)|digital_input_config|||nC|
+P|Others|o03|Serial (Modbus) address|network_address|0|247|0|
+P|Others|o05|Password (0 = off)|password|0|999|0|
+P|Others|o15|Display resolution|other|0.1|1.0|0.1|°C
+P|Others|o37|DI2 function (same options as o02)|digital_input_config|||nC|
+P|Others|o38|Light control (on, dAn day/night, doo door)|other|||on|
+P|Others|o67|Save current settings as factory defaults|other|no|YES|no|
+P|Others|o91|Display during defrost (Air, FrE, -d-)|display_during_defrost|||-d-|
+P|Polarity|P73|DI1 polarity (no/nc)|other|||no|
+P|Polarity|P74|DI2 polarity (no/nc)|other|||no|
+P|Polarity|P75|Invert alarm relay|other|0|1|0|
+P|Polarity|P76|Keypad lock after 5 min idle|other|no|YES|no|
+A|E29|Sair sensor error|sensor|Check air sensor and wiring
+A|E27|Defrost (S5) sensor error|sensor|Check evaporator sensor and wiring
+A|E30|Condenser (Sc) sensor error|sensor|Check condenser sensor and wiring
+A|A01|High temperature alarm|temperature|Check load, door and refrigeration
+A|A02|Low temperature alarm|temperature|Check setpoint and control
+A|A99|High voltage alarm|other|Supply voltage too high; compressor protected
+A|AA1|Low voltage alarm|other|Supply voltage too low; compressor protected
+A|A61|Condenser alarm|other|Check condenser airflow and fan
+A|A80|Condenser block alarm|other|Compressor stopped; reset by r12 OFF/ON or power cycle
+A|A04|Door alarm|door/DI|Close the door
+A|A15|External alarm from DI|door/DI|Check the connected device
+A|A45|Standby (main switch off)|other|Set r12 to ON

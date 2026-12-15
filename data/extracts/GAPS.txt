@@ -1,0 +1,25 @@
+DAN-AKCC55: full alarm list (table 56, p. 84-85) and t01/t11 read from the manual pages; t01/t11 range and default assumed same as t02/t12.
+DAN-AKCH650: configured by menus in AK-ST 500 service tool (no parameter codes); only access + alarms added.
+DAN-EKC223: shares manual with EKC 224; parameters are the combined list, some may apply only to EKC 224.
+DAN-EKE1A/1B: shared EKE 1 manual is cut at 120k chars by the fetch tool and lacks min/max/default tables in reachable text; only access instructions added.
+DAN-AKPC551/781A/782A/AKSM800A/AKCH650: menu-based pack/system controllers without parameter codes; access + alarms only.
+DAN-AKPC781A/782A: alarm texts read from Appendix B (781A p. 130-131, 782A p. 148-149). These controllers have no keypad parameter codes (set up in AK-ST 500), so no parameter list.
+CAR-IR33/CAR-PJ32: parameter table read from the PDF pages 56-58 in a browser (visual read); time band and HACCP log entries summarised, check values against the manual.
+CAR-EASY/EASYCOMPACT: linked manual is the Russian edition; min/max/default values were not readable, codes and meanings only.
+CAR-MPXONE: parameter table pages 75-82 and alarm table page 89 read in a browser and added to the earlier list; the alarm table may continue after page 89.
+CAR-UCHILLER: parameter tables (pages 86-93) and alarm list (pages 110-111) read in a browser; read-only dashboard values and the speed drive alarm log left out.
+CAR-EVDEVOLUTIONTWIN: driver A parameter table (p. 36-41) and alarm table (p. 51-52) read from the twin manual; driver B table (p. 42-46) not copied separately (same parameters). The "Unit of measure" row at the foot of p. 38 was not legible and is left out.
+CAR-UCHILLER3: full pLD keypad parameter list (p. 23-24) and alarm table A001-A111 (p. 73-75). The longer pGD list (p. 25-40, EEV driver settings etc.) is only partly included.
+CAR-EVDICE, CAR-CPCO, CAR-PCOWEB: manuals longer than the fetch limit and/or application-dependent (cpCO programmable, pCOWeb gateway); not extracted.
+CAR-PR300, CAR-PR300T: parameter table is about 22 dense pages by screen (mask) index (pR300 manual p. 51-72); section 8 describes alarm handling but has no code table. Not extracted yet; can be read page by page in the browser if wanted.
+Carel in general: full tables need the PDF read locally (e.g. pdftotext on Kim's PC), the web fetch stops at 120k characters.
+DIX-XM670K: full parameter list (all groups) from manual 026-1218 r5.4; ranges in °C/K; trA/SOA/SdP/ASr/PbA/AMi/AMA/AMt have no default in our copy.
+DIX-IPG108: linked document is a sales leaflet, no parameter list.
+ELI-IDPLUS961: manual page covers 961/974 (971 not covered); 961 rows filtered from the shared list.
+ELI-FREEEVO: programmable controller, parameters depend on the application; not extracted.
+SIE-POL688: linked page is a document listing (data sheet, Climatix programmable); not extracted.
+COP-EC2-551 / COP-EC2-XC645CX: linked document is a French replacement guide, no parameter list.
+BIT-CM-RC-01: configured in BITZER BEST software; access text and discharge-gas alarms only.
+Eckelmann and Wurm: manuals need a login or a JS viewer; not extracted.
+CAR-EVDEVOLUTION: parameters read from PDF pages 39-42 in a browser. The driver has no parameter codes, so the code column is empty; the CAREL SVP/Modbus addresses were not copied.
+CAR-HEOS: parameter table (pages 40-52) and alarm table (pages 54-56) read in a browser. Repeated per-probe rows (type, reading, offset) and dual-temperature set B rows are summarised; the alarm table may continue after page 56.

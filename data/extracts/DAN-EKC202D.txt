@@ -1,0 +1,84 @@
+ACCESS|Hold the upper button for a few seconds to enter the parameter list. Use the upper or lower button to find a code, press the middle button to show its value, change it with upper/lower and press the middle button again to save. Access code 1 (o05) protects all settings (factory 0 = off); access code 2 (o64) allows adjustments only. Factory reset: remove power, hold upper and lower buttons while reconnecting.
+P|Normal operation||Temperature setpoint|setpoint|-50.0|50.0|2.0|°C
+P|Thermostat|r01|Differential|differential|0.0|20.0|2.0|K
+P|Thermostat|r02|Max setpoint limit|setpoint_max_limit|-49.0|50.0|50.0|°C
+P|Thermostat|r03|Min setpoint limit|setpoint_min_limit|-50.0|49.0|-50.0|°C
+P|Thermostat|r04|Display temperature offset|probe_calibration|-20.0|20.0|0.0|K
+P|Thermostat|r05|Temperature unit|display_unit|°C|°F|°C|
+P|Thermostat|r09|S4 sensor correction|probe_calibration|-10.0|10.0|0.0|K
+P|Thermostat|r10|S3 sensor correction|probe_calibration|-10.0|10.0|0.0|K
+P|Thermostat|r12|Main switch (1 start, 0 stop, -1 manual)|other|-1|1|0|
+P|Thermostat|r13|Night setback offset|other|-10.0|10.0|0.0|K
+P|Thermostat|r15|Thermostat sensor mix, S4 %|other|0|100|100|%
+P|Thermostat|r39|Reference displacement on/off|other|OFF|ON|OFF|
+P|Thermostat|r40|Reference displacement value|other|-50.0|50.0|0.0|K
+P|Alarm|A03|Temperature alarm delay|alarm_delay|0|240|30|min
+P|Alarm|A04|Door open alarm delay|door_alarm_delay|0|240|60|min
+P|Alarm|A12|Alarm delay after start or defrost|alarm_delay_after_defrost|0|240|90|min
+P|Alarm|A13|High temperature alarm limit|high_temp_alarm|-50.0|50.0|8.0|°C
+P|Alarm|A14|Low temperature alarm limit|low_temp_alarm|-50.0|50.0|-30.0|°C
+P|Alarm|A27|DI1 alarm delay|other|0|240|30|min
+P|Alarm|A28|DI2 alarm delay|other|0|240|30|min
+P|Alarm|A36|Alarm sensor mix, S4 %|other|0|100|100|%
+P|Compressor|c01|Minimum on time|compressor_min_on_time|0|30|0|min
+P|Compressor|c02|Minimum off time|compressor_min_off_time|0|30|0|min
+P|Compressor|c30|Compressor relay inverted (NC)|other|0|1|0|
+P|Compressor|c70|External contactor relay mode (EKC 302D only)|other|OFF|ON|ON|
+P|Defrost|d01|Defrost method (no, EL, GAS, bri)|defrost_type|||EL|
+P|Defrost|d02|Defrost stop temperature|defrost_end_temp|0.0|25.0|6.0|°C
+P|Defrost|d03|Defrost interval (0=off)|defrost_interval|0|48|8|h
+P|Defrost|d04|Max defrost duration|defrost_max_duration|0|180|45|min
+P|Defrost|d05|First defrost offset at start-up|defrost_at_startup|0|240|0|min
+P|Defrost|d06|Drip-off time|drip_time|0|60|0|min
+P|Defrost|d07|Fan start delay after defrost|fan_delay_after_defrost|0|60|0|min
+P|Defrost|d08|Fan start temperature (S5)|other|-15.0|0.0|-5.0|°C
+P|Defrost|d09|Fan operation during defrost|fan_mode|0|2|1|
+P|Defrost|d10|Defrost sensor (0 time, 1 S5, 2 S4)|other|0|2|0|
+P|Defrost|d16|Pump down delay|other|0|60|0|min
+P|Defrost|d18|Max refrigeration time between defrosts|other|0|48|0|h
+P|Defrost|d19|Allowed S5 variation, demand defrost|other|0.0|20.0|20.0|K
+P|Fan|F01|Fan stops when compressor cuts out|fan_mode|no|yes|no|
+P|Fan|F02|Fan stop delay after compressor cut-out|other|0|30|0|min
+P|Fan|F04|Fan stop temperature (S5)|fan_stop_temp|-50.0|50.0|50.0|°C
+P|Real time clock|t01-t06|Defrost start hours (six times)|other|0|23|0|h
+P|Real time clock|t11-t16|Defrost start minutes (six times)|other|0|59|0|min
+P|Real time clock|t07|Clock hours|other|0|23|0|h
+P|Real time clock|t08|Clock minutes|other|0|59|0|min
+P|Real time clock|t45|Clock date|other|1|31|1|
+P|Real time clock|t46|Clock month|other|1|12|1|
+P|Real time clock|t47|Clock year|other|0|99|0|
+P|Miscellaneous|o01|Output delay after start-up/power failure|other|0|600|5|s
+P|Miscellaneous|o02|DI1 function|digital_input_config|1|13|0|
+P|Miscellaneous|o03|Network address (0=off)|network_address|0|240|0|
+P|Miscellaneous|o04|Service pin (LON only)|other|OFF|ON|OFF|
+P|Miscellaneous|o05|Access code 1 (all settings)|password|0|100|0|
+P|Miscellaneous|o06|Sensor type (Pt, PTC, NTC)|other|||Pt|
+P|Miscellaneous|o15|Display step 0.5 instead of 0.1|other|no|yes|no|
+P|Miscellaneous|o16|Max hold time after coordinated defrost|other|0|60|20|min
+P|Miscellaneous|o17|Display signal mix, S4 %|other|0|100|100|%
+P|Miscellaneous|o37|DI2 function|digital_input_config|0|12|0|
+P|Miscellaneous|o38|Light relay configuration|other|1|3|1|
+P|Miscellaneous|o39|Light relay remote on/off|other|OFF|ON|OFF|
+P|Miscellaneous|o41|Rail heat on time, day|other|0|100|100|%
+P|Miscellaneous|o42|Rail heat on time, night|other|0|100|100|%
+P|Miscellaneous|o43|Rail heat cycle time|other|6|60|10|min
+P|Miscellaneous|o46|Case cleaning|other|0|2|0|
+P|Miscellaneous|o61|Application selection|other|1|3|1|
+P|Miscellaneous|o64|Access code 2 (adjustments)|password|0|100|0|
+P|Miscellaneous|o65|Save settings to programming key (EKC 202D only)|other|0|25|0|
+P|Miscellaneous|o66|Load settings from programming key (EKC 202D only)|other|0|25|0|
+P|Miscellaneous|o67|Save current settings as factory setting|other|OFF|ON|OFF|
+A|A1|High temperature alarm|temperature|Check load, door, defrost or the alarm limit
+A|A2|Low temperature alarm|temperature|Check setpoint, low limit or overcooling
+A|A4|Door open alarm|door/DI|Close the door or check the door switch
+A|A5|Max hold time expired|system/communication|Check the coordinated defrost signal
+A|A15|DI1 alarm|door/DI|Check the external contact on DI1
+A|A16|DI2 alarm|door/DI|Check the external contact on DI2
+A|A45|Standby (stopped by main switch or DI)|system/communication|Restart via r12 or the DI input
+A|A59|Case cleaning|door/DI|Normal during cleaning
+A|Max Def.Time|Defrost ended by max time|defrost|Check defrost sensor and stop temperature
+A|E1|Controller fault|system/communication|Reset or replace controller
+A|E6|Real-time clock fault|system/communication|Reset the clock (EKC 202D: also check battery)
+A|E25|S3 sensor error|sensor|Check S3 sensor and wiring
+A|E26|S4 sensor error|sensor|Check S4 sensor and wiring
+A|E27|S5 sensor error|sensor|Check S5 sensor and wiring

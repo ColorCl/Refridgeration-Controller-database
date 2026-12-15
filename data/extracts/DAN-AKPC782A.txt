@@ -1,0 +1,71 @@
+ACCESS|Settings are made with the AK-ST 500 Service Tool on a PC (USB-B connection) or from a system manager; there are no parameter codes on a keypad. Log in as SUPV (factory access code 123, change it under Configuration > Authorization). Unlock the configuration under Lock/Unlock configuration before changing the setup, and lock it again afterwards so the changes take effect. An MMIGRS2 display can be connected; hold X and Enter for 5 seconds to open its BIOS menu and set the address to 001.
+A|Low pressure P0|Minimum safety limit for suction pressure P0 exceeded|pressure|Shown as alarm text (no numeric code). Factory priority: Low
+A|High pressure P0|High alarm limit for P0 exceeded|pressure|Shown as alarm text (no numeric code). Factory priority: High
+A|High superheat suction A|Superheat in suction line too high|temperature|Shown as alarm text (no numeric code). Factory priority: Medium
+A|Low superheat section A|Superheat in suction line too low|temperature|Shown as alarm text (no numeric code). Factory priority: Medium
+A|Load Shed active|Load shedding has been activated|other|Shown as alarm text (no numeric code). Factory priority: Medium
+A|P0A sensor error|Pressure transmitter signal from P0 defective|sensor|Shown as alarm text (no numeric code). Factory priority: High
+A|Sgc sensor error|Temperature signal from gas cooler defective|sensor|Shown as alarm text (no numeric code). Factory priority: High
+A|Prec sensor error|Pressure transmitter signal from receiver defective|sensor|Shown as alarm text (no numeric code). Factory priority: High
+A|Pgc sensor error|Pressure transmitter signal from gas cooler defective|sensor|Shown as alarm text (no numeric code). Factory priority: High
+A|SsA sensor error|Temperature signal from Ss suction gas temp. defective|sensor|Shown as alarm text (no numeric code). Factory priority: Medium
+A|SdA sensor error|Temperature signal from Sd discharge gas temp. defective|sensor|Shown as alarm text (no numeric code). Factory priority: Medium
+A|Sc3 sensor error|Temperature signal from Sc3 air on condenser defective|sensor|Shown as alarm text (no numeric code). Factory priority: Medium
+A|Heat recovery sensor error|Temperature signal from Shrec heat recovery thermostat defective|sensor|Shown as alarm text (no numeric code). Factory priority: Medium
+A|Stw sensor error|Temperature signal from hot water circuit defective|sensor|Shown as alarm text (no numeric code). Factory priority: Medium
+A|Shr sensor error|Temperature signal from heat circuit defective|sensor|Shown as alarm text (no numeric code). Factory priority: Medium
+A|Saux_ sensor error|Signal from extra temp. sensor Saux_ defective|sensor|Shown as alarm text (no numeric code). Factory priority: Medium
+A|Paux_ sensor error|Signal from extra pressure sensor Paux_ defective|sensor|Shown as alarm text (no numeric code). Factory priority: Medium
+A|Common compr. Safety cutout|All compressors cut out on common safety input|other|Shown as alarm text (no numeric code). Factory priority: High
+A|Comp. x oil pressure cut out|Compressor x cut out on oil pressure safety|pressure|Shown as alarm text (no numeric code). Factory priority: Medium
+A|Comp. x over current cut out|Compressor x cut out on over current safety|other|Shown as alarm text (no numeric code). Factory priority: Medium
+A|Comp. x motor prot. cut out|Compressor x cut out on motor protection safety|other|Shown as alarm text (no numeric code). Factory priority: Medium
+A|Comp. x disch. Temp cut out|Compressor x cut out on discharge temperature safety|temperature|Shown as alarm text (no numeric code). Factory priority: Medium
+A|Comp. x disch. Press. Cut out|Compressor x cut out on discharge pressure safety|pressure|Shown as alarm text (no numeric code). Factory priority: Medium
+A|Comp. x General safety cut out|Compressor x cut out on general safety|other|Shown as alarm text (no numeric code). Factory priority: Medium
+A|Comp. x FCD safety error|Variable speed drive for compressor x cut out on safety|other|Shown as alarm text (no numeric code). Factory priority: Medium
+A|Low oil in separator x|Oil level too low in separator x|other|Shown as alarm text (no numeric code). Factory priority: Medium
+A|No oil separated sep. x|No oil in oil separator x|other|Shown as alarm text (no numeric code). Factory priority: Medium
+A|To high oil in separator x|Oil level too high in separator x|other|Shown as alarm text (no numeric code). Factory priority: Medium
+A|Remaining oil separator x|Separator x cannot be emptied of oil|other|Shown as alarm text (no numeric code). Factory priority: Medium
+A|Oil recv. high level|Oil level too high in receiver|other|Shown as alarm text (no numeric code). Factory priority: Medium
+A|Oil recv. low level|Oil level too low in receiver|other|Shown as alarm text (no numeric code). Factory priority: Medium
+A|Recv. High pressure alarm|Pressure too high in receiver|pressure|Shown as alarm text (no numeric code). Factory priority: Medium
+A|Recv. Low pressure alarm|Pressure too low in receiver|pressure|Shown as alarm text (no numeric code). Factory priority: Medium
+A|High disch. temp. SdA|Safety limit for discharge temperature exceeded|temperature|Shown as alarm text (no numeric code). Factory priority: High
+A|Low pressure Psuc-MT|Minimum safety limit for suction pressure Psuc exceeded|pressure|Shown as alarm text (no numeric code). Factory priority: Low
+A|High pressure Psuc-MT|High alarm limit for Psuc exceeded|pressure|Shown as alarm text (no numeric code). Factory priority: High
+A|Psuc sensor error|Pressure transmitter signal from Psuc defective|sensor|Shown as alarm text (no numeric code). Factory priority: High
+A|Rec. High liquid level alarm|Liquid level too high in the receiver|other|Shown as alarm text (no numeric code). Factory priority: High
+A|Rec. Low liquid level alarm|Liquid level too low in the receiver|other|Shown as alarm text (no numeric code). Factory priority: High
+A|High pressure Pc|High safety limit for condensing pressure Pc exceeded|pressure|Shown as alarm text (no numeric code). Factory priority: High
+A|PcA sensor error|Pressure transmitter signal from Pc defective|sensor|Shown as alarm text (no numeric code). Factory priority: High
+A|S7A sensor error|Temperature signal from S7 media temperature sensor defective|sensor|Shown as alarm text (no numeric code). Factory priority: High
+A|Fan Alarm 1|Fan no. x reported defective via safety input|other|Shown as alarm text (no numeric code). Factory priority: Medium
+A|Fan VSD alarm|Variable speed drive for condenser fans cut out on safety|other|Shown as alarm text (no numeric code). Factory priority: Medium
+A|Control stopped, MainSwitch=OFF|Control stopped via setting Main switch = Off or external main switch off|system/communication|Shown as alarm text (no numeric code). Factory priority: Medium
+A|Thermostat x - Low alarm|Temperature for thermostat x below low alarm limit longer than delay|temperature|Shown as alarm text (no numeric code). Factory priority: Low
+A|Thermostat x - High alarm|Temperature for thermostat x above high alarm limit longer than delay|temperature|Shown as alarm text (no numeric code). Factory priority: Low
+A|Pressostat x - Low alarm|Pressure for pressostat x below low alarm limit longer than delay|pressure|Shown as alarm text (no numeric code). Factory priority: Low
+A|Pressostat x - High alarm|Pressure for pressostat x above high alarm limit longer than delay|pressure|Shown as alarm text (no numeric code). Factory priority: Low
+A|Analogue input x - Low alarm|Voltage signal below low alarm limit longer than delay|other|Shown as alarm text (no numeric code). Factory priority: Low
+A|Analogue input x - High alarm|Voltage signal above high alarm limit longer than delay|other|Shown as alarm text (no numeric code). Factory priority: Low
+A|Custom alarm x -define text|Alarm on general alarm input DI x|door/DI|Shown as alarm text (no numeric code). Factory priority: Low
+A|Flow switch alarm|No flow in the heating circuit; check the pump|other|Shown as alarm text (no numeric code). Factory priority: High
+A|Boiling alarm|Temperature in the heat circuit too high|temperature|Shown as alarm text (no numeric code). Factory priority: High
+A|Prec...|Alarm from the receiver|pressure|Shown as alarm text (no numeric code). Factory priority: High
+A|External power loss|Supply interrupted; all other alarms stopped|system/communication|Shown as alarm text (no numeric code). Factory priority: High
+A|Stepper - Vhp, Vrec, PI, Vliq|Stepper valve: open coil, shorted output, error or power failure; check supply to the valve and stepper module|other|Shown as alarm text (no numeric code). Factory priority: High
+A|Manual comp. cap. Control A|Compressor capacity control runs in manual mode|system/communication|Shown as alarm text (no numeric code). Factory priority: Low
+A|Manual cond. cap. Control A|Condenser capacity control runs in manual mode|system/communication|Shown as alarm text (no numeric code). Factory priority: Low
+A|Time has not been set|Time has not been set|system/communication|Shown as alarm text (no numeric code). Factory priority: Medium
+A|System Critical exception|Unrecoverable critical system failure; exchange the controller|system/communication|Shown as alarm text (no numeric code). Factory priority: Medium
+A|System alarm exception|Minor system failure; power off the controller|system/communication|Shown as alarm text (no numeric code). Factory priority: Medium
+A|Alarm destination disabled|Alarm transmission to the alarm receiver deactivated (cleared when reactivated)|system/communication|Shown as alarm text (no numeric code). Factory priority: Medium
+A|Alarm route failure|Alarms cannot be sent to alarm receiver; check communication|system/communication|Shown as alarm text (no numeric code). Factory priority: Medium
+A|Alarm router full|Internal alarm buffer overrun; check communication between controller and system unit|system/communication|Shown as alarm text (no numeric code). Factory priority: High
+A|Device is restarting|Controller restarting after software flash update|system/communication|Shown as alarm text (no numeric code). Factory priority: Medium
+A|Common IO Alarm|Communication fault between controller module and extension modules|system/communication|Shown as alarm text (no numeric code). Factory priority: Medium
+A|Man set ...|Output set to manual control mode via AK-ST 500 service tool|system/communication|Shown as alarm text (no numeric code). Factory priority: Low
+A|Man control ...|Output set to manual control mode via AK-ST 500 service tool|system/communication|Shown as alarm text (no numeric code). Factory priority: Low
+A|MAN CONTROL|Function set to manual control mode via AK-ST 500 service tool|system/communication|Shown as alarm text (no numeric code). Factory priority: Low

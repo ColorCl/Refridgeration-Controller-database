@@ -1,0 +1,74 @@
+ACCESS|Press and hold SET for 3 seconds to open the parameter menu (the display shows the first group, "cFg"). If access code o05 is set, "PS" appears and the code must be entered first; factory value of o05 is 0 = no code. Step through groups and parameters with the arrow keys, press SET to show and change a value and SET again to store it. Keyboard lock (P76) locks the keys after 5 minutes idle.
+P|Configuration|r12|Main switch (-1=manual, 0=stop, 1=start)|other|-1|1|0|
+P|Configuration|o61|Application mode|other|1|4|1|
+P|Configuration|o06|Sensor type (NTC 5k, NTC 10k, Pt1000, PTC1000)|other|0|3|2|
+P|Configuration|o02|DI1 function|digital_input_config|0|10|0|
+P|Configuration|o37|DI2 function|digital_input_config|0|9|0|
+P|Configuration|o62|Quick setup preset|other|0|7|0|
+P|Configuration|o03|Modbus address|network_address|0|247|0|
+P|Thermostat|r00|Temperature setpoint|setpoint|r03|r02|2.0|°C
+P|Thermostat|r01|Differential|differential|0.1|20.0|2.0|K
+P|Thermostat|r02|Max setpoint limit|setpoint_max_limit|r03|105.0|50.0|°C
+P|Thermostat|r03|Min setpoint limit|setpoint_min_limit|-40.0|r02|-35.0|°C
+P|Thermostat|r04|Display offset correction|probe_calibration|-10.0|10.0|0.0|K
+P|Thermostat|r05|Temperature unit (0=°C, 1=°F)|display_unit|0|1|0|
+P|Thermostat|r09|Sair signal correction|probe_calibration|-20.0|20.0|0.0|K
+P|Thermostat|r13|Night setback offset|other|-50.0|50.0|0.0|K
+P|Thermostat|r40|Thermostat reference displacement|other|-50.0|20.0|0.0|K
+P|Thermostat|r96|Pull-down max duration|other|0|960|0|min
+P|Thermostat|r97|Pull-down limit temperature|other|-40.0|105.0|0.0|°C
+P|Alarm settings|A03|Temperature alarm delay|alarm_delay|0|240|30|min
+P|Alarm settings|A12|Pull-down alarm delay|alarm_delay_after_defrost|0|240|60|min
+P|Alarm settings|A13|High temperature alarm limit|high_temp_alarm|-40.0|105.0|8.0|°C
+P|Alarm settings|A14|Low temperature alarm limit|low_temp_alarm|-40.0|105.0|-30.0|°C
+P|Alarm settings|A27|DI1 alarm delay|door_alarm_delay|0|240|30|min
+P|Alarm settings|A28|DI2 alarm delay|other|0|240|30|min
+P|Alarm settings|A37|Condenser high temperature alarm limit|other|0.0|200.0|80.0|°C
+P|Alarm settings|A54|Condenser block limit (compressor stop)|other|0.0|200.0|85.0|°C
+P|Alarm settings|A72|Voltage protection enable|other|0|1|0|
+P|Alarm settings|A73|Min cut-in voltage|other|0|270|0|V
+P|Alarm settings|A74|Min cut-out voltage|other|0|270|0|V
+P|Alarm settings|A75|Max voltage cut-in limit|other|0|270|270|V
+P|Defrost|d01|Defrost method (0=none, 1=natural, 2=electric, 3=hot gas)|defrost_type|0|3|2|
+P|Defrost|d02|Defrost stop temperature|defrost_end_temp|0.0|50.0|6.0|°C
+P|Defrost|d03|Defrost interval|defrost_interval|0|240|8|h
+P|Defrost|d04|Max defrost duration|defrost_max_duration|0|480|30|min
+P|Defrost|d05|First defrost offset after start-up|defrost_at_startup|0|240|0|min
+P|Defrost|d06|Drip-off time|drip_time|0|60|0|min
+P|Defrost|d07|Fan start delay after defrost|fan_delay_after_defrost|0|60|0|min
+P|Defrost|d08|Fan start temperature after defrost|other|-40.0|50.0|-5.0|°C
+P|Defrost|d09|Fan operation during defrost|fan_mode|0|1|1|
+P|Defrost|d10|Defrost stop sensor (0=time, 1=Sair, 2=S5)|other|0|2|0|
+P|Defrost|d18|Max compressor runtime between defrosts|other|0|96|0|h
+P|Defrost|d19|Defrost on demand, allowed S5 variation|other|0.0|20.0|20.0|K
+P|Defrost|d30|Defrost delay after pull-down|other|0|960|0|min
+P|Fan|F01|Fan operation when compressor is off|fan_mode|0|2|1|
+P|Fan|F04|Fan stop temperature (S5)|fan_stop_temp|-40.0|50.0|50.0|°C
+P|Fan|F07|Fan pulsing ON time|other|0|180|2|min
+P|Fan|F08|Fan pulsing OFF time|other|0|180|2|min
+P|Compressor|c01|Compressor min ON time|compressor_min_on_time|0|30|1|min
+P|Compressor|c02|Compressor min OFF time|compressor_min_off_time|0|30|2|min
+P|Compressor|c04|Compressor stop delay when door opens|other|0|900|0|s
+P|Compressor|c70|Zero-crossing switching|other|0|1|1|
+P|Miscellaneous|o01|Output delay at start-up|other|0|600|10|s
+P|Miscellaneous|o05|Access code (0=off)|password|0|999|0|
+P|Miscellaneous|o15|Display resolution (0.1, 0.5, 1.0)|other|0|2|0|
+P|Miscellaneous|o16|Max standby after coordinated defrost|other|0|360|20|min
+P|Miscellaneous|o38|Light control mode|other|0|3|1|
+P|Miscellaneous|o39|Light via network|other|0|1|1|
+P|Miscellaneous|o67|Save settings as factory defaults|other|0|1|0|
+P|Miscellaneous|o91|Display during defrost|display_during_defrost|0|2|2|
+P|Polarity|P75|Invert alarm relay|other|0|1|0|
+P|Polarity|P76|Keyboard lock (after 5 min idle)|other|0|1|0|
+A|E29|Air (Sair) sensor error|sensor|Check or replace Sair sensor and wiring
+A|E27|Defrost (S5) sensor error|sensor|Check or replace S5 sensor and wiring
+A|E30|Condenser (Sc) sensor error|sensor|Check or replace Sc sensor and wiring
+A|A01|High temperature alarm|temperature|Check refrigeration, door use and setpoint
+A|A02|Low temperature alarm|temperature|Check setpoint and thermostat settings
+A|A99|High voltage alarm|other|Supply voltage too high; compressor stopped
+A|AA1|Low voltage alarm|other|Supply voltage too low; compressor stopped
+A|A61|Condenser alarm|temperature|Check condenser airflow, dirt and fan
+A|A80|Condenser block alarm|temperature|Compressor stopped; clean condenser, reset by main switch off/on or power cycle
+A|A04|Door alarm|door/DI|Close door, check door contact
+A|A15|DI external alarm|door/DI|Check external device
+A|A45|Standby (main switch off)|other|Set r12 to ON

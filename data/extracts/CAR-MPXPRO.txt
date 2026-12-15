@@ -1,0 +1,1 @@
+ACCESS|Frequent (F) parameters: hold Prg/mute for more than 5 seconds, no password. Configuration (C) parameters: hold Prg/mute and Set together for more than 5 seconds and enter password 22; advanced (A) parameters use the same keys with password 33. Hold Prg/mute for 5 seconds to save and exit; changes are lost if you leave any other way.

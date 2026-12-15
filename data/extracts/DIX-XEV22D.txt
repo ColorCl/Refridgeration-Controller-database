@@ -1,0 +1,73 @@
+ACCESS|Hold SET + DOWN together for about 3 seconds to enter programming mode, select a parameter and press SET to show it. Change it with UP/DOWN and press SET to store. The hidden level (Pr2) is reached by selecting "Pr2" in Pr1, pressing SET and entering the password 321 with UP/DOWN. Exit with SET + UP or wait about 30 seconds.
+P|Regulation|FtY|Refrigerant (R22, 134, 404, 407, 410, 507, CO2)|refrigerant_type|||404|
+P|Regulation|rET|Reaction time between valve adjustments (0 = auto)|other|0|100|1|s
+P|Regulation|PEo|Valve opening with probe error|other|0|100|50|%
+P|Regulation|PEd|Probe error delay before stop (On = unlimited)|other|0|239|On|s
+P|Regulation|tEU|Stepper motor type (uP unipolar, bP bipolar)|other|||bP|
+P|Regulation|tEP|Predefined valve selection (0 = manual)|other|0|14|1|
+P|Regulation|HFS|Motor step mode (HAF half, FUL full)|other|||FUL|
+P|Regulation|LSt|Min number of steps|other|0|Ust||x10 steps
+P|Regulation|Ust|Max number of steps|other|LSt|800||x10 steps
+P|Regulation|ESt|Extra closing steps|other|0|255|0|x10 steps
+P|Regulation|Sr|Step rate|other|10|600||steps/s
+P|Regulation|CPP|Phase current, bipolar valves|other|0|100||x10 mA
+P|Regulation|CHd|Holding current, bipolar valves|other|0|100||x10 mA
+P|Regulation|oPE|Opening at start and after defrost|other|0|100|45|%
+P|Regulation|SFd|Start function duration|other|0.0|42.0|00:20|min
+P|Regulation|dty|Pilot duty cycle (10 = off)|other|2|10|10|
+P|Regulation|Sti|Regulation stop interval|other|0.0|24.0||h
+P|Regulation|Std|Stop duration (valve closed against ice)|other|0|60|0|min
+P|Regulation|MnF|Max valve opening in normal regulation|other|0|100|100|%
+P|Regulation|FOP|Forced opening (nU = not used)|other|0|100|nU|%
+P|Regulation|StH|Superheat set point|superheat_setpoint|0.0|24|3|K
+P|PI|AMS|Self-adaptive superheat regulation|other|||No|
+P|PI|Atu|Search for minimum stable superheat|other|||No|
+P|PI|Pb|Proportional band|other|0.1|50.0|20.0|K
+P|PI|rS|Band offset|other|-12.0|12.0|0.0|K
+P|PI|inC|Integration time|other|0|255|185|s
+P|PI|dFC|Derivative time|other|0|255|1|s
+P|Probes|tPP|Pressure transducer type (420, 5V, LAn)|other|||5V|
+P|Probes|LPP|Send pressure on LAN|other|||n|
+P|Probes|PA4|Pressure at 4 mA / 0 V|pressure_transmitter_range|-1.0|P20|0.0|bar
+P|Probes|P20|Pressure at 20 mA / 5 V|pressure_transmitter_range|PA4|50.0||bar
+P|Probes|OPr|Pressure probe calibration|probe_calibration|-12.0|12.0|0.0|bar
+P|Probes|ttE|Temperature probe type (PtM, ntC)|other||||
+P|Probes|otE|Temperature probe calibration|probe_calibration|-12.0|12.0|0.0|K
+P|Digital inputs|i1P|DI1 polarity|other|||CL|
+P|Digital inputs|i1F|DI1 function (CCL cooling call, rL relay)|digital_input_config|||CCL|
+P|Digital inputs|d1d|DI1 activation delay|other|0|255|0|min
+P|Digital inputs|i2P|DI2 polarity|other|||CL|
+P|Digital inputs|i2F|DI2 function|digital_input_config|||CCL|
+P|Digital inputs|d2d|DI2 activation delay|other|0|255|0|min
+P|Alarms|dAo|Alarm delay after regulation restart|other|0.0|42.0|10.0|min
+P|Alarms|tdA|Alarm types on relay|other|||ALL|
+P|Alarms|bon|Buzzer enable|other|||No|
+P|Alarms|tbA|Alarm relay silencing|other|||No|
+P|Alarms|LPL|Lower pressure limit for regulation|other|PA4|P20|0.0|bar
+P|Alarms|MOP|Max operating pressure|other|PA4|P20|11.0|bar
+P|Alarms|LOP|Lowest operating pressure|other|PA4|MOP|0.0|bar
+P|Alarms|PHy|Pressure alarm hysteresis|other|0.1|5.0|1.0|bar
+P|Alarms|dML|Valve step rate during MOP/LOP|other|0|100|5|%
+P|Alarms|MSH|High superheat alarm|other|LSH|32.0||K
+P|Alarms|LSH|Low superheat alarm|other|0.0|MSH|4|K
+P|Alarms|SHy|Superheat alarm hysteresis|other|0.0|25.5|1|K
+P|Alarms|SHd|Superheat alarm delay|other|0|255|120|s
+P|Display|tdS|Pressure averaging filter|other|0|240|5|s
+P|Display|tdt|Temperature averaging filter|other|0|240|3|s
+P|Display|Lod|Local display (SH, PEr, P1, P2)|other|||SH|
+P|Display|CF|Temperature unit|display_unit||||
+P|Display|PMU|Pressure unit (bAr/PSI)|other||||
+P|Display|rES|Resolution|other|||dE|
+P|Display|PrM|Pressure mode (rEL relative, AbS absolute)|other|||rEL|
+P|Display|Adr|Modbus address|network_address|1|247|1|
+P|Display|Mod|Modbus mode (AdU XWEB, StD standard)|other|||StD|
+A|PMP|No cooling call input active, valve closed|other|Check cooling call wiring and DI settings
+A|PF|Probe error longer than PEd, regulation stopped|sensor|Check probe wiring; replace faulty probe
+A|P1|Temperature probe fault|sensor|Check wiring, replace probe
+A|P2|Pressure transducer fault|pressure|Check wiring and supply, replace transducer
+A|HSH|High superheat|other|Check charge, valve size and set point
+A|LSH|Low superheat, valve closed|other|Check for floodback and set point
+A|LPL|Suction pressure at lower regulation limit|pressure|Check suction pressure and LPL
+A|MoP|Suction pressure above MOP|pressure|Check for high suction pressure
+A|LoP|Suction pressure at LOP|pressure|Check for low charge or low load
+A|EE|Internal memory fault|system/communication|Call for service

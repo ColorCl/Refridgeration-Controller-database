@@ -1,0 +1,270 @@
+ACCESS|Hold PRG for 3 seconds on the standard display to get the password prompt (PSd). Press PRG, set the password with UP/DOWN and confirm with PRG: user (PDU), service 22 (PDS) or manufacturer 44 (PDM); the manual's quick example uses 33. Browse categories with UP/DOWN, open with PRG, change with UP/DOWN and save with PRG. Exit with ESC then PRG, or hold PRG for 3 seconds; the display returns by itself after about 1 minute without key presses.
+P|Display|/5|Unit of measure (0 = °C/barg, 1 = °F/psig)|display_unit|0|1|0|
+P|Display|/6|Display decimal point (0 = yes, 1 = no)|other|0|1|0|
+P|Display|/t|Show alarms on remote display|other|0|1|0|
+P|Display|/t1|User terminal display selection|other|0|16|9|
+P|Display|/t2|Remote display selection|other|0|16|0|
+P|Connectivity|PDM|Manufacturer password|password|0|99|44|
+P|Connectivity|PDS|Service password|password|0|99|22|
+P|Connectivity|PDU|User password|password|0|99||
+P|Connectivity|H5|Enable keypad and NFC functions|other|0|1|1|
+P|Connectivity|H8|Buzzer enable|other|0|1|1|
+P|Commissioning|In|Unit type (0 = secondary, 1 = main)|other|0|1|0|
+P|Commissioning|Sn|Number of secondary units in local network|other|0|9|0|
+P|Commissioning|H0|Serial / main-secondary network address|network_address|1|247|199|
+P|Commissioning|H3|BMS protocol (0 = CAREL, 1 = Modbus)|other|0|1|1|
+P|Probes|/P1|Probe type group 1 (S1-S3)|other|0|1|1|
+P|Probes|/P2|Probe type group 2 (S4, S5)|other|0|6|6|
+P|Probes|/P3|Probe type group 3 (S6)|other|0|6|1|
+P|Probes|/P5|Probe type group 5 (S8)|other|1|6|6|
+P|Probes|/FA|Outlet temperature probe (Sm) assignment|other|-4|8|1|
+P|Probes|/Fb|Defrost temperature probe (Sd) assignment|other|-4|8|2|
+P|Probes|/Fc|Intake temperature probe (Sr) assignment|other|-4|8|3|
+P|Probes|/Fd|Superheated gas probe (tGS) assignment|other|-4|8|0|
+P|Probes|/FE|Saturated evaporation pressure/temperature probe assignment|other|-4|8|0|
+P|Probes|/FF|Defrost probe 2 (Sd2) assignment|other|-4|8|0|
+P|Probes|/UE|Max reading of evaporation pressure probe|pressure_transmitter_range|/LE|200|9.3|barg
+P|Probes|/LE|Min reading of evaporation pressure probe|pressure_transmitter_range|-1|/UE|-1|barg
+P|Probes|/cA|Outlet probe (Sm) calibration|probe_calibration|-20|20|0|K
+P|Probes|/cb|Defrost probe (Sd) calibration|probe_calibration|-20|20|0|K
+P|Probes|/cc|Intake probe (Sr) calibration|probe_calibration|-20|20|0|K
+P|Probes|/2|Probe measurement stability|other|1|15|9|
+P|Probes|/4|Virtual probe mix (0 = outlet, 100 = intake)|other|0|100|0|%
+P|Valve|P1|Electronic valve type|other|0|6|0|
+P|Valve|PH|Refrigerant type|refrigerant_type|0|47|3|
+P|Valve|P10|Close solenoid on low superheat / low suction temperature|other|0|1|1|
+P|Valve|PM5|Close solenoid valve on MOP|other|0|1|0|
+P|Digital inputs|DIA|Immediate external alarm input|digital_input_config|-1|5|0|
+P|Digital inputs|DIb|Delayed external alarm input|digital_input_config|-1|5|0|
+P|Digital inputs|DIc|Enable defrost input|digital_input_config|-1|5|0|
+P|Digital inputs|DId|Start defrost input|digital_input_config|-1|5|0|
+P|Digital inputs|DIE|Door switch input (stops control)|digital_input_config|-1|5|0|
+P|Digital inputs|DIF|Remote ON/OFF input|digital_input_config|-1|5|0|
+P|Digital inputs|DIG|Curtain switch input|digital_input_config|-1|5|0|
+P|Digital inputs|DIL|Timed digital input|digital_input_config|-1|5|0|
+P|Digital inputs|DIM|Standby mode input|digital_input_config|-1|5|0|
+P|Digital inputs|DIn|Clean mode input|digital_input_config|-1|5|0|
+P|Digital inputs|DIo|Working parameter set change input|digital_input_config|-1|5|0|
+P|Digital inputs|DIP|Door switch input without control stop|digital_input_config|-1|5|0|
+P|Digital inputs|DIr|Start/stop defrost input|digital_input_config|-1|5|0|
+P|Digital inputs|A9|Digital input broadcast from main to secondaries|digital_input_config|-1|5|1|
+P|Digital inputs|rIA-rIr|Digital input logic (0 = direct, 1 = reverse)|other|0|1|0|
+P|Outputs|DOA|Output for solenoid/compressor|other|0|4|3|
+P|Outputs|DOb|Output for alarm|other|0|4|0|
+P|Outputs|DOc|Output for auxiliary|other|0|4|0|
+P|Outputs|DOd|Auxiliary output serving main (secondaries)|other|0|4|0|
+P|Outputs|DOE|Output for light|other|0|4|4|
+P|Outputs|DOF|Light output serving main (secondaries)|other|0|4|0|
+P|Outputs|DOG|Output for defrost|other|0|4|1|
+P|Outputs|DOH|Output for auxiliary evaporator defrost|other|0|4|0|
+P|Outputs|DOI|Output for evaporator fans|other|0|4|2|
+P|Outputs|DOo|Output for timed function|other|0|4|0|
+P|Outputs|DOP|Output for drain heater|other|0|4|0|
+P|Outputs|DOQ|Output for anti-sweat heater|other|0|4|0|
+P|Outputs|DOS|Output for generic on/off stage|other|0|4|0|
+P|Outputs|rOA-rOP|Digital output logic (0 = direct, 1 = reverse)|other|0|1|0|
+P|Outputs|/AA|Analogue output for modulating evaporator fans|other|0|2|0|
+P|Outputs|/Ab|Analogue output for modulating valve|other|0|2|0|
+P|Outputs|/Ac|Analogue output for modulating anti-sweat heaters|other|0|2|0|
+P|Outputs|/Ad|Analogue output for generic modulating function|other|0|2|0|
+P|Outputs|H9|Output switched by time bands (0 = light, 1 = AUX)|other|0|1|0|
+P|Outputs|H14|Light on-time after door closes|other|0|240|0|min
+P|Alarms|Ad|High/low temperature alarm delay|alarm_delay|0|240|120|min
+P|Alarms|Add|High temperature alarm bypass with door open|other|1|240|30|min
+P|Alarms|Tdoor|Door open alarm delay|door_alarm_delay|1|240|30|min
+P|Alarms|dIt|Timed input duration|other|0|999|0|min
+P|Alarms|CLt|Max clean mode time|other|0|999|0|min
+P|Defrost|dI|Max interval between defrosts|defrost_interval|0|240|8|h
+P|Defrost|dP1|Max defrost duration|defrost_max_duration|1|240|45|min
+P|Defrost|d5|Defrost delay at power-on|defrost_at_startup|0|240|0|min
+P|Defrost|r3|End defrost by timeout signal|other|0|1|0|
+P|Control|c0|Compressor and fan enable delay at power-on|compressor_start_delay|0|240|0|min
+P|Control|St|Set point|setpoint|r1|r2||°C
+P|Control|rd|Differential|differential|0.1|99.9|2|K
+P|Control|rC|Operating mode (0 = direct, 1 = reverse)|other|0|1|0|
+P|Control|r1|Min set point|setpoint_min_limit|-50|r2|-50|°C
+P|Control|r2|Max set point|setpoint_max_limit|r1|200|50|°C
+P|Control|r4|Automatic night set point shift|other|-50|50|0|K
+P|Control|r6|Night control probe (0 = virtual, 1 = intake)|other|0|1|0|
+P|Control|r7|Main solenoid valve (0 = local, 1 = network)|other|0|1|0|
+P|Control|Stt|Max standby time|other|0|240|0|min
+P|Time bands|tS1-8 / tE1-8|Time band start/end (day, hour, minute)|other||||
+P|Probes|/FG|Assign auxiliary temperature/pressure probe 1 (Saux1) (see /FA)||-4|8|0|
+P|Probes|/FH|Assign auxiliary temperature/pressure probe 2 (Saux2) (see /FA)||-4|8|0|
+P|Probes|/FI|Assign ambient temperature probe (SA) (see /FA)||-4|8|0|
+P|Probes|/FL|Assign ambient humidity probe (SU) (see /FA)||-4|8|0|
+P|Probes|/FM|Assign glass temperature probe (Svt) (see /FA)||-4|8|0|
+P|Probes|/Fn|Assign dew point value (SdP) (see /FA)||-4|8|0|
+P|Probes|/cd|Superheated gas temperature probe (tGS) calibration|probe_calibration|-20|20|0|°C/°F
+P|Probes|/cE|Saturated evaporation pressure probe (PEu) calibration|probe_calibration|-20|20|0|°C/°F
+P|Probes|/cF|Defrost temperature probe 2 (Sd2) calibration|probe_calibration|-20|20|0|°C/°F
+P|Probes|/cG|Auxiliary temperature/pressure probe 1 (Saux1) calibration|probe_calibration|-20|20|0|
+P|Probes|/cH|Auxiliary temperature/pressure probe 2 (Saux2) calibration|probe_calibration|-20|20|0|
+P|Probes|/cI|Ambient temperature probe (SA) calibration|probe_calibration|-20|20|0|°C/°F
+P|Probes|/cL|Ambient humidity probe (SU) calibration||-20|20|0|
+P|Probes|/cM|Glass temperature probe (Svt) calibration|probe_calibration|-20|20|0|°C/°F
+P|Probes|/cn|Dew point value (SdP) calibration||-20|20|0|°C/°F
+P|Probes|/co|Saturated evaporation temperature (tEu) calibration|probe_calibration|-20|20|0|°C/°F
+P|Probes|/UA|Maximum value for auxiliary pressure/temperature probe 1 (Saux1)||/LA|200|34.5|
+P|Probes|/UA2|Maximum value for auxiliary pressure/temperature probe 2 (Saux2)||/LA2|200|34.5|
+P|Probes|/LA|Minimum value for auxiliary pressure/temperature probe 1 (Saux1)||-1|/UA|0|
+P|Probes|/LA2|Minimum value for auxiliary pressure/temperature probe 2 (Saux2)||-1|/UA2|0|
+P|Probes|/UL|Maximum value for ambient humidity probe (SU)||/LL|100|100|%RH
+P|Probes|/LL|Minimum value for ambient humidity probe (SU)||10|/UL|10|%RH
+P|Digital inputs|DIs|Assign digital input for generic alarm function (1 = disabled, 2-6 = ID1-ID5, -1 = serial)|digital_input_config|-1|5|0|
+P|Digital inputs|DIH|Assign start/stop continuous cycle digital input (see DIA)|digital_input_config|-1|5|0|
+P|Digital inputs|rIs|Generic function alarm digital input logic (0 = direct, 1 = reverse)||0|1|0|
+P|Digital outputs|DOK|Assign second on/off compressor digital output (see DOA)||0|4|0|
+P|Digital outputs|DOAA|Assign hot gas defrost digital output (see DOA)||0|4|0|
+P|Control|ON|On/off command (0 = off, 1 = on)||0|1|0|
+P|Control|ro|Control offset with probe error||0|20|0|°C/°F
+P|Control|St2|Intake probe set point with double thermostat||r1|r2|50|°C/°F
+P|Control|rd2|Set point St2 differential with double thermostat (0.0 = function disabled)||0|99.9|0|°C/°F
+P|Control|rHS|Virtual probe composition for glass temperature probe estimate (0 = outlet probe Sm, 100 = intake probe Sr)||0|100|20|%
+P|Control|rHA|Coefficient A for glass temperature probe estimate||-20|20|2|°C/°F
+P|Control|rHb|Coefficient B for glass temperature probe estimate||0|100|22|
+P|Control|rHd|Differential for anti-sweat heater modulation||0|20|0|°C/°F
+P|Control|rHu|Manual anti-sweat heater activation percentage of period rHt (0 = function disabled)||0|100|70|%
+P|Control|rHt|Manual anti-sweat heater activation period (0 = function disabled)||0|180|5|min
+P|Control|dbS|Safety timeout for double thermostat function||0|240|0|min
+P|Control|db1|Double thermostat function logic (0 = logical AND, 1 = logical OR)||0|1|0|
+P|Defrost|d0|Type of defrost (0 = heater by temperature, 1 = hot gas by temperature, 2 = heater by time, 3 = hot gas by time, 4 = heater by time with temperature control)|defrost_type|0|4|0|
+P|Defrost|dEP|Probe used for defrost (0 = not configured, 1 = outlet Sm, 2 = defrost Sd, 3 = intake Sr ... 14 = saturated evaporation temperature tEu)||0|14|0|
+P|Defrost|dET|Temperature threshold for end defrost in advance||-99.9|99.9|50|°C
+P|Defrost|d2|End defrost synchronised by main (0 = not synchronised, 1 = synchronised)||0|1|1|
+P|Defrost|d3|Send start network defrost signal (main: 0 = yes, 1 = no; secondary ignores signal: 0 = no, 1 = yes)||0|1|0|
+P|Defrost|dt1|End defrost temperature (read by Sd)|defrost_end_temp|-50|50|8|°C/°F
+P|Defrost|dt2|End defrost temperature (read by Sd2)||-50|50|8|°C/°F
+P|Defrost|dP2|Maximum secondary evaporator defrost duration||1|240|45|min
+P|Defrost|d4|Defrost at power on (main = network defrost, secondary = local defrost)|defrost_at_startup|0|1|0|
+P|Defrost|d6|Display on terminals during defrost (0 = temperature alternating with dEF, 1 = freeze display, 2 = dEF)|display_during_defrost|0|2|1|
+P|Defrost|dd|Dripping time after defrost, fans off (0 = no dripping)|drip_time|0|15|2|min
+P|Defrost|d7|Skip defrost (0 = disabled, 1 = enabled)||0|1|0|
+P|Defrost|d8|Bypass high temperature alarm time after defrost|alarm_delay_after_defrost|1|240|30|min
+P|Defrost|d9|Defrost priority over compressor protection times (0 = protection times observed, 1 = ignored)||0|1|1|
+P|Defrost|d10|Defrost time in running time mode (0 = function disabled)||0|240|0|min
+P|Defrost|d11|Defrost temperature threshold in running time mode||-50|50|-30|°C/°F
+P|Defrost|d12|Pressure probe alarm management during defrost (0-3: probe error and supervisor update enabled/disabled)||0|3|0|
+P|Defrost|dH1|Pump down duration (0 = pump down disabled)||0|999|0|s
+P|Defrost|dS1|Compressor off time in sequential stop defrost mode (0 = function disabled)||0|45|0|min
+P|Defrost|dS2|Compressor operating time in sequential stop defrost mode||0|240|120|min
+P|Defrost|ddt|Additional end defrost temperature delta in power defrost mode||-20|20|0|°C/°F
+P|Defrost|ddP|Additional maximum defrost time delta in power defrost mode||0|60|0|min
+P|Defrost|dn|Nominal defrost duration for skip defrost||0|100|75|%
+P|Defrost|c7|Defrost priority over continuous cycle (0 = no, 1 = yes)||0|1|0|
+P|Defrost|dd1|Assign probe 1 to determine start defrost (dd1-dd2) (see FSa)||0|14|0|
+P|Defrost|dd2|Assign probe 2 to determine start defrost (dd1-dd2) (see FSa)||0|14|0|
+P|Defrost|dTd|Temperature differential threshold to start defrost||-99.9|99.9|50|°C
+P|Defrost|tdd|Threshold evaluation time to start defrost||15|240|60|min
+P|Defrost scheduling|td1-8|Defrost 1 to 8: day (0 = disabled, 1-7 = Monday-Sunday, 8 = Mon-Fri, 9 = Mon-Sat, 10 = Sat & Sun, 11 = every day), hours, minutes, enable power defrost||0|11|0|
+P|Defrost scheduling|d1S|Number of daily defrosts td1 (0 = disabled, 1 = every 24 h ... 14 = every 30 minutes)||0|14|0|
+P|Defrost scheduling|d2S|Number of daily defrosts td2 (see d1S)||0|14|0|
+P|Evaporator fans|F0|Evaporator fan management (0 = always on, 1 = based on Sa - Sb, 2 = based on Sa)|fan_mode|0|2|0|
+P|Evaporator fans|F1|Evaporator fan activation threshold (only if F0 = 1 or 2)||-50|50|-5|°C/°F
+P|Evaporator fans|F2|Evaporator fans with compressor off (0 = see F0, 1 = always off)||0|1|1|
+P|Evaporator fans|F3|Evaporator fans during defrost (0 = on, 1 = off)||0|1|1|
+P|Evaporator fans|Fd|Post-dripping time after defrost (fans off with control active)|fan_delay_after_defrost|0|15|2|min
+P|Evaporator fans|Frd|Fan activation differential (including variable speed)||0.1|20|2|°C/°F
+P|Evaporator fans|F5|Evaporator fan cut-off temperature (hysteresis 1 °C)|fan_stop_temp|F1|50|50|°C/°F
+P|Evaporator fans|F6|Maximum evaporator fan speed||F7|100|100|%
+P|Evaporator fans|F7|Minimum evaporator fan speed||0|F6|0|%
+P|Evaporator fans|F8|Evaporator fan peak time (0 = function disabled)||0|240|0|s
+P|Evaporator fans|F10|Evaporator fan time forced at maximum speed (0 = function disabled)||0|240|0|min
+P|Evaporator fans|FSa|First fan control probe (0 = not configured, 1 = outlet Sm, 2 = defrost Sd, 3 = intake Sr ... 14 = tEu)||0|14|2|
+P|Evaporator fans|FSb|Second fan control probe (see FSa)||0|14|13|
+P|Evaporator fans|Fpd|Evaporator fans during post-dripping (0 = on, 1 = off)||0|1|0|
+P|Evaporator fans|POM|Unit cooling capacity indication||0|32000|4000|W
+P|EEV|P3|Superheat set point|superheat_setpoint|0|25|10|K
+P|EEV|P4|Proportional gain||0|100|15|
+P|EEV|P5|Integral time (0 = function disabled)||0|900|150|s
+P|EEV|P6|Derivative time (0 = function disabled)||0|100|5|s
+P|EEV|P7|LowSH: low superheat threshold||-10|P3|5|K
+P|EEV|P8|LowSH: integral time (0 = function disabled)||0|240|15|s
+P|EEV|P9|LowSH: alarm delay (0 = alarm disabled)||0|999|600|s
+P|EEV|P11|LSA: low suction temperature threshold||-50|50|-50|°C/°F
+P|EEV|P12|LSA: alarm delay (0 = alarm disabled)||0|999|600|s
+P|EEV|P14|Enable valve alarm at end travel (blo) (1 = signal enabled)||0|1|1|
+P|EEV|P15|Support saturated temperature for pressure probe error||-50|50|-15|°C/°F
+P|EEV|PSb|Valve standby position||0|480|0|steps
+P|EEV|PM1|MOP: maximum saturated evaporation temperature threshold||-50|50|50|°C/°F
+P|EEV|PM2|MOP: integral time||0|800|20|s
+P|EEV|PM3|MOP: alarm delay (0 = function disabled)||0|999|600|s
+P|EEV|PM4|MOP: function activation delay when starting control||0|240|2|s
+P|EEV|PM6|MOP: maximum suction temperature threshold||-50|50|30|°C/°F
+P|EEV|PL1|LOP: minimum saturated evaporation temperature threshold||-50|50|-50|°C/°F
+P|EEV|PL2|LOP: integral time||0|800|0|s
+P|EEV|PL3|LOP: alarm delay (0 = function disabled)||0|240|0|s
+P|EEV|cP1|Initial valve position when control starts||0|100|30|%
+P|EEV|Pdd|Initial valve position maintenance time after defrost||0|30|10|min
+P|EEV|dSb|Valve position during defrost (0 = as defined by type of defrost, 1 = forced closed, 2-100 = opening %)||0|100|0|%
+P|EEV|PMP|Enable manual expansion valve positioning (0 = disabled, 1 = enabled)||0|1|0|
+P|EEV|PMu|Manual valve position||0|600||steps
+P|EEV|PSM|Smooth lines: enable function||0|1|0|
+P|EEV|PLt|Smooth lines: offset to stop control below set point||0|10|2|°C/°F
+P|EEV|PHS|Smooth lines: maximum superheat offset||0|50|15|K
+P|EEV|PSd|Derivative time (Smooth Lines)||0|100|0|s
+P|EEV|PSI|Integral time (Smooth Lines)||0|800|150|s
+P|EEV|PSP|Proportional gain (Smooth Lines)||0|100|5|
+P|EEV|EDI|EVD ice/mini: digital input configuration (1 = start/stop control, 2 = backup control)||1|2|2|
+P|EEV|PP1|EVD ice/mini: evaporation pressure probe configuration, only when P1 = 6 (1 = -1 to 4.2 barg, 3 = -1 to 9.3 barg, 4 = 0 to 17.3 barg ... 10 = 1.86 to 43.0 barg)|pressure_transmitter_range|1|11|3|
+P|Compressor|c1|Minimum time between consecutive compressor starts||0|15|0|min
+P|Compressor|c2|Minimum compressor off time|compressor_min_off_time|0|15|0|min
+P|Compressor|c3|Minimum compressor on time|compressor_min_on_time|0|15|0|min
+P|Compressor|c4|On time for duty setting operation, off time fixed 15 min (0 = always off, 100 = always on)|compressor_on_time_probe_fault|0|100|0|min
+P|Compressor|cc|Running time in continuous cycle (0 = disabled)||0|15|0|hours
+P|Compressor|c6|Low temperature alarm bypass time after continuous cycle||0|240|60|min
+P|Compressor|c11|Second compressor start delay||0|250|4|s
+P|Alarms|A0|High and low temperature alarm reset differential||0.1|20|2|°C/°F
+P|Alarms|A1|Alarm thresholds AL, AH relative to set point St or absolute ALA, AHA (0 = relative, 1 = absolute)||0|1|0|
+P|Alarms|A2|Alarm thresholds AL2, AH2 relative to set point St2 or absolute ALA2, AHA2 (0 = relative, 1 = absolute)||0|1|0|
+P|Alarms|A10|Solenoid/compressor control during external alarm, with fixed 15 min off time (0 = always off, 100 = always on)||0|100|0|min
+P|Alarms|A11|Delay time for delayed external alarm (0 = signal only)||0|240|0|min
+P|Alarms|AA|Assign probe for high (AH/AHA) and low (AL/ALA) temperature alarms (0 = not configured, 1 = outlet Sm, 2 = defrost Sd, 3 = intake Sr ... 13 = virtual probe Sv)||0|14|1|
+P|Alarms|AA2|Assign probe for high (AH2, AHA2) and low (AL2, ALA2) temperature alarms (see AA)||0|14|1|
+P|Alarms|AL|Low temperature alarm threshold (relative to set point)|low_temp_alarm|0|50|4|°C/°F
+P|Alarms|ALA|Low temperature alarm threshold (absolute)||-50|50|0|°C/°F
+P|Alarms|AH|High temperature alarm threshold (relative to set point)|high_temp_alarm|0|50|10|°C/°F
+P|Alarms|AHA|High temperature alarm threshold (absolute)||-50|200|0|°C/°F
+P|Alarms|AL2|Low temperature alarm threshold 2||0|50|0|°C/°F
+P|Alarms|ALA2|Low temperature alarm threshold 2 (absolute)||-50|50|0|°C/°F
+P|Alarms|AH2|High temperature alarm threshold 2||0|50|0|°C/°F
+P|Alarms|AHA2|High temperature alarm threshold 2 (absolute)||-50|200|0|°C/°F
+P|Alarms|Ad2|Delay time for high and low temperature alarms (AH2/AHA2, AL2/ALA2)||1|240|30|min
+P|Alarms|Ar|Signal alarms from secondary to main (0 = not enabled, 1 = enabled)||0|1|1|
+P|Alarms|Htd|HACCP alarm delay (0 = monitoring disabled)||0|240|0|min
+P|Clock|y|Date/time: year, month, day, hour, minute, day of week (RTC)||17|99||
+P|Connectivity|H1|BMS serial port configuration (0 = 1 stop bit no parity, 1 = 2 stop bits no parity, 2 = 1 stop bit even parity ... 5 = 2 stop bits odd parity)||0|5|1|
+P|Connectivity|H2|BMS serial port baud rate (0 = 1200, 1 = 2400, 2 = 4800, 3 = 9600, 4 = 19200, 5 = 38400, 6 = 57600, 7 = 115200)|baud_rate|0|8|4|
+P|Display|ONK|Unit on/off command from display||0|1|1|
+P|Display|ONS|Unit on/off command from supervisor||0|1|0|
+A|IA|Immediate external alarm from digital input|door/DI|Check the device on the DIA input
+A|rE|Control probe alarm|sensor|Check control probe wiring and assignment (/FA, /Fc)
+A|MA|Communication error with main (secondary only)|system/communication|Check RS485 wiring, terminator and addresses
+A|AH|High temperature alarm (relative)|temperature|Check temperature and cooling
+A|AHA|High temperature alarm (absolute)|temperature|Check temperature and cooling
+A|AL|Low temperature alarm (relative)|temperature|Check set point and control
+A|ALA|Low temperature alarm (absolute)|temperature|Check set point and control
+A|Ed1|Defrost ended by max time|defrost|Check heater, defrost probe and dP1
+A|dor|Door open alarm|door/DI|Close the door; check door switch input
+A|LSA|Low suction temperature (valve)|pressure|Check charge and expansion valve
+A|LowSH|Low superheat (valve)|pressure|Check expansion valve and superheat
+A|MOP|Max operating pressure (valve)|pressure|Check evaporation pressure
+A|E1|Probe 1 alarm|sensor|Check probe 1 wiring
+A|E2|Probe 2 alarm|sensor|Check probe 2 wiring
+A|E3|Probe 3 alarm|sensor|Check probe 3 wiring
+A|EE|Memory/configuration error|system/communication|Reset or reconfigure; contact service if it persists
+A|Etc|Clock error|system/communication|Reset date and time
+A|E4|Probe S4 fault|sensor|Automatic reset; control unchanged
+A|E5|Probe S5 fault|sensor|Automatic reset; control unchanged
+A|E6|Probe S6 fault|sensor|Automatic reset; control unchanged
+A|E11|Serial probe S11 not updated (E12-E14 for S12-S14)|sensor|Automatic reset; compressor in duty setting (c4)
+A|LO|Low temperature alarm|temperature|Automatic reset; alarm relay and buzzer on
+A|HI|High temperature alarm|temperature|Automatic reset; alarm relay and buzzer on
+A|LO2|Low temperature alarm 2|temperature|Automatic reset
+A|HI2|High temperature alarm 2|temperature|Automatic reset
+A|dA|Delayed alarm from external contact|door/DI|Automatic reset; duty setting (A6) if A7 is not 0
+A|LSH|Low superheat|temperature|Automatic reset; compressor off
+A|LOP|Low evaporation temperature|temperature|Automatic reset
+A|bLo|Valve blocked|other|Manual reset (disabled when P14 = 0)
+A|Edc|Communication error with stepper driver|system/communication|Automatic reset
+A|dA1|EVD ice/mini: probe S1 fault|sensor|Automatic reset

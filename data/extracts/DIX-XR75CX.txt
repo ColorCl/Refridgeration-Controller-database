@@ -1,0 +1,91 @@
+ACCESS|User level (Pr1): hold SET + DOWN for 3 seconds until the °C/°F LED blinks. Hidden level (Pr2): enter Pr1, release, then hold SET + DOWN for more than 7 seconds until "Pr2" appears. No password is listed. Press SET to show a parameter, change it with UP/DOWN and press SET to store it and move on. Exit with SET + UP or wait 15 seconds without pressing a key.
+P|Regulation|SEt|Set point|setpoint|LS|US|-5.0|°C
+P|Regulation|HY|Differential|differential|0.1|25.5|2.0|K
+P|Regulation|LS|Min set point|setpoint_min_limit|-50.0|SET|-50.0|°C
+P|Regulation|US|Max set point|setpoint_max_limit|SET|110.0|110.0|°C
+P|Regulation|ot|Thermostat probe calibration|probe_calibration|-12.0|12.0|0.0|K
+P|Regulation|P2P|Evaporator probe present (n = timed defrost)|other|||Y|
+P|Regulation|oE|Evaporator probe calibration|probe_calibration|-12.0|12.0|0.0|K
+P|Regulation|P3P|Third probe present (else digital input)|other|||n|
+P|Regulation|o3|Third probe calibration|probe_calibration|-12.0|12.0|0.0|K
+P|Regulation|P4P|Fourth probe present|other|||n|
+P|Regulation|o4|Fourth probe calibration|probe_calibration|-12.0|12.0|0.0|K
+P|Regulation|odS|Output delay at power-up|compressor_start_delay|0|255|0|min
+P|Regulation|AC|Anti-short-cycle delay|compressor_min_off_time|0|50|1|min
+P|Regulation|rtr|Regulation mix P1/P2|other|0|100|100|%
+P|Regulation|CCt|Continuous cycle duration|other|0.0|24.0|0.0|h
+P|Regulation|CCS|Set point for continuous cycle|other|-50|110|-5|°C
+P|Regulation|Con|Compressor ON time with faulty probe|compressor_on_time_probe_fault|0|255|15|min
+P|Regulation|CoF|Compressor OFF time with faulty probe|compressor_off_time_probe_fault|0|255|30|min
+P|Display|CF|Temperature unit|display_unit|||°C|
+P|Display|rES|Resolution (dE decimal, in integer)|other|||dE|
+P|Display|Lod|Probe shown on display|other|||P1|
+P|Display|rEd|Probe shown on X-REP|other|||P1|
+P|Display|dLY|Display delay for rising temperature|other|0.0|20.0|0.0|min
+P|Display|dtr|Probe mix for display|other|0|99|50|%
+P|Defrost|tdF|Defrost type (EL heater, in hot gas)|defrost_type|||EL|
+P|Defrost|dFP|Probe for defrost end|other|||P2|
+P|Defrost|dtE|Defrost end temperature|defrost_end_temp|-50|50|8|°C
+P|Defrost|idF|Interval between defrosts|defrost_interval|1|120|6|h
+P|Defrost|MdF|Max defrost duration|defrost_max_duration|0|255|30|min
+P|Defrost|dSd|Defrost start delay|other|0|99|0|min
+P|Defrost|dFd|Display during defrost|display_during_defrost|||it|
+P|Defrost|dAd|Max display hold after defrost|other|0|255|30|min
+P|Defrost|Fdt|Drip time|drip_time|0|120|0|min
+P|Defrost|dPo|Defrost at power-up|defrost_at_startup|||n|
+P|Defrost|dAF|Defrost delay after continuous cycle|other|0.0|24.0|0.0|h
+P|Fans|FnC|Fan mode (C-n, o-n, C-Y, o-Y)|fan_mode|||o-n|
+P|Fans|Fnd|Fan delay after defrost|fan_delay_after_defrost|0|255|10|min
+P|Fans|FCt|Temperature gap forcing fans on (0 = off)|other|0|59|10|K
+P|Fans|FSt|Fan stop temperature|fan_stop_temp|-50|50||°C
+P|Fans|Fon|Fan ON time with compressor off|other|0|15|0|min
+P|Fans|FoF|Fan OFF time with compressor off|other|0|15|0|min
+P|Fans|FAP|Probe for fan control|other|||P2|
+P|Aux relay|ACH|Auxiliary relay action (CL cooling, Ht heating)|other|||CL|
+P|Aux relay|SAA|Auxiliary relay set point|other|-50|110|0.0|°C
+P|Aux relay|SHY|Auxiliary relay differential|other|0.1|25.5|2.0|K
+P|Aux relay|ArP|Probe for auxiliary relay|other|||nP|
+P|Aux relay|Sdd|Auxiliary relay off during defrost|other|||n|
+P|Aux relay|oA2|Relay 1-2 function|other|||LiG|
+P|Alarms|ALP|Probe for temperature alarm|other|||P1|
+P|Alarms|ALC|Alarm reference (Ab absolute, rE relative)|other|||Ab|
+P|Alarms|ALU|High temperature alarm|high_temp_alarm|ALL|110|110|°C
+P|Alarms|ALL|Low temperature alarm|low_temp_alarm|-50|ALU|-50.0|°C
+P|Alarms|AFH|Alarm recovery differential|other|0.1|25.5|2.0|K
+P|Alarms|ALd|Temperature alarm delay|alarm_delay|0|255|15|min
+P|Alarms|dAo|Temperature alarm bypass after power-up|other|0.0|24.0|1.3|h
+P|Alarms|AP2|Probe for condenser alarm|other|||P4|
+P|Alarms|AL2|Condenser low temperature alarm|other|-50|110|-40.0|°C
+P|Alarms|AU2|Condenser high temperature alarm|other|-50|110|110|°C
+P|Alarms|AH2|Condenser alarm recovery differential|other|0.1|25.5|5|K
+P|Alarms|Ad2|Condenser alarm delay (255 = off)|other|0|254|15|min
+P|Alarms|dA2|Condenser alarm bypass after power-up|other|0.0|24.0|1.3|h
+P|Alarms|bLL|Compressor off on condenser low alarm|other|||n|
+P|Alarms|AC2|Compressor off on condenser high alarm|other|||n|
+P|Alarms|tbA|Silence alarm relay by key press|other|||Y|
+P|Alarms|AoP|Alarm relay polarity|other|||CL|
+P|Digital inputs|i1P|DI1 polarity|other|||CL|
+P|Digital inputs|i1F|DI1 function|digital_input_config|||dor|
+P|Digital inputs|i2P|DI2 polarity|other|||CL|
+P|Digital inputs|i2F|DI2 function|digital_input_config|||EAL|
+P|Digital inputs|did|Digital input alarm delay|other|0|255|15|min
+P|Digital inputs|doA|Door open alarm delay|door_alarm_delay|0|255|15|min
+P|Digital inputs|nPS|Pressure switch activations before alarm|other|0|15|15|
+P|Digital inputs|odC|Compressor and fan state with door open|other|||F-C|
+P|Digital inputs|rrd|Restart regulation with door alarm|other|||Y|
+P|Digital inputs|HES|Set point shift in energy saving|other|-30.0|30.0|0|K
+P|Other|Adr|Modbus address|network_address|1|247|1|
+P|Other|PbC|Probe type|other|||ntC|
+P|Other|onF|ON/OFF key function|other|||nU|
+A|P1|Thermostat probe failure|sensor|Check wiring; compressor runs on Con/CoF
+A|P2|Evaporator probe failure|sensor|Check probe; defrost ends on time
+A|P3|Third probe failure|sensor|Check wiring
+A|P4|Fourth probe failure|sensor|Check wiring
+A|HA|High temperature alarm|temperature|Check load and refrigeration
+A|LA|Low temperature alarm|temperature|Check set point and load
+A|HA2|Condenser high temperature|temperature|Check condenser cooling (see AC2)
+A|LA2|Condenser low temperature|temperature|See bLL
+A|dA|Door open|door/DI|Close the door
+A|EA|External alarm|door/DI|Check external device
+A|CA|Serious external alarm (bAL) or pressure switch alarm (PAL), outputs off|door/DI|Check device / pressure switch; power cycle after PAL
+A|rtF|Real-time clock board failure|system/communication|Contact service

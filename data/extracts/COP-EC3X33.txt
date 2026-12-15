@@ -1,0 +1,8 @@
+ACCESS|Hold PRG on the ECD-002 display for more than 5 seconds until a flashing "0" appears. Set the password with UP/DOWN (factory 12, parameter H5) and confirm with SEL. Choose a parameter code with UP/DOWN, press SEL to show and change the value and SEL again to confirm it temporarily. Press PRG to save and exit; after 60 seconds without a key press the menu closes without saving.
+A|E0|Pressure transmitter error|pressure|Check wiring and the 4-20 mA signal; valve closes
+A|E1|Temperature sensor error|sensor|Check wiring and sensor resistance; valve closes
+A|AΠ|Valve (EX4-EX8) connection error|system/communication|Check wiring and valve winding resistance
+A|AL|Low superheat (auto reset, uL=1)|other|Check wiring and valve; valve closes
+A|AL blinking|Low superheat (manual reset, uL=2)|other|Check wiring and valve; reset manually
+A|Ab|Battery error / not charged|other|Wait for charge; replace battery if it stays
+A|Er|Display data out of range|sensor|Check temperature and pressure sensors
