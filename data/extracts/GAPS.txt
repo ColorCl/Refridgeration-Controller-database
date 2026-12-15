@@ -6,7 +6,7 @@ DAN-AKPC551/781A/782A/AKSM800A/AKCH650: menu-based pack/system controllers witho
 DAN-AKPC781A/782A: alarm text appendix lies beyond the 120k-char fetch limit.
 CAR-IR33/CAR-PJ32: parameter table read from the PDF pages 56-58 in a browser (visual read); time band and HACCP log entries summarised, check values against the manual.
 CAR-EASY/EASYCOMPACT: linked manual is the Russian edition; min/max/default values were not readable, codes and meanings only.
-CAR-MPXONE: manual cut at 120k chars; parameter list incomplete (fan, compressor, many defrost parameters missing).
+CAR-MPXONE: parameter table pages 75-82 and alarm table page 89 read in a browser and added to the earlier list; the alarm table may continue after page 89.
 CAR-UCHILLER: parameter tables (pages 86-93) and alarm list (pages 110-111) read in a browser; read-only dashboard values and the speed drive alarm log left out.
 CAR-EVDEVOLUTIONTWIN: access text taken from the EVD evolution (single) manual; parameter and alarm tables of the twin manual not read yet.
 CAR-UCHILLER3: manual cut at 120k chars; partial parameter list, no alarm table.
