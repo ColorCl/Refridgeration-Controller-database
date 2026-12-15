@@ -1,0 +1,944 @@
+ACCESS|pRack pR300T uses the pGD1 graphic terminal (built-in pGDE or external). Press Prg to open the main menu tree; move with UP/DOWN, confirm with ENTER, Esc goes back. Branches: A Unit status (display) and On/Off, B In/Out (config, manual, test), C Compressors (incl. parallel compression), D Condensers/gas cooler, E Other functions (oil, heat recovery, HPV/RPRV valves, EVD driver ...), F Settings, G Safety, H Info, I Setup (wizard). Most branches need a password (F.d Login): three levels User, Service (maintenance) and Manufacturer. Factory passwords per the parameter table (Fd03): User 0000, Service 1234, Manufacturer 1234 - change them after commissioning. Mask index (e.g. Cab03) is shown at the top right of each screen; press ALARM to see active alarms.
+P|A. Unit On/Off|Ac02|On-off from keypad (line 1) (values: OFF/ON)|other|||OFF|
+P|A. Unit On/Off|Ac02 L2|On-off from keypad (line 2) (values: OFF/ON)|other|||OFF|
+P|A. Unit On/Off|Ac03|Enable unit On/Off from digital input (line 1) (values: NO/YES)|other|||NO|
+P|A. Unit On/Off|Ac03 From supervisor|Enable on-off from supervisor (line 1) (values: NO/YES)|other|||NO|
+P|A. Unit On/Off|Ac03 Due to black out|Enable on-off due to black out (line 1) (values: NO/YES)|other|||NO|
+P|A. Unit On/Off|Ac04|Delay unit startup after blackout (line 1)|other|0|999|0|s
+P|A. Unit On/Off|Ac06|Enable unit On/Off from digital input / supervisor / black out (line 2) (values: NO/YES)|other|||NO|
+P|A. Unit On/Off|Ac07|Unit startup delay after blackout (line 2)|other|0|999|0|s
+P|B. In/Out - Config.|Baa02 DI|Alarm 1 compressor 1 DI position (line 1); same pattern for the other compressor alarms (I/Os depend on configuration, see manual appendix A.1) (values: --, 01...18, U1...U10)|other|||03|
+P|B. In/Out - Config.|Baa02 Logic|Logic alarm 1 compressor 1 DI (line 1) (values: NC/NO)|other|||NC|
+P|B. In/Out - Config.|Baacf DI|Heat recovery from digital input DI position (line 1) (values: 01...18, U1...U10)|other||||
+P|B. In/Out - Config.|Baacf Logic|Heat recovery from digital input DI logic (line 1) (values: NC/NO)|other|||NC|
+P|B. In/Out - Config.|Bab01|Suction pressure probe position (line 1) (values: U1...U10)|other|||B1|
+P|B. In/Out - Config.|Bab01 Type|Suction pressure probe type (line 1) (values: 0-1V/0-10V/4...20mA/0-5V)|other|||4...20mA|
+P|B. In/Out - Config.|Bab01 Max limit|Suction pressure maximum value (line 1)|other|||44.8|barg
+P|B. In/Out - Config.|Bab01 Min limit|Suction pressure minimum value (line 1)|other|||0.0|barg
+P|B. In/Out - Config.|Bab01 Calibrat.|Suction pressure probe calibration (line 1)|other|||0.0|barg
+P|B. In/Out - Config.|Bab63|Common oil receiver pressure probe position (line 1) (values: U1...U10)|other||||
+P|B. In/Out - Config.|Bab63 Type|Common oil receiver pressure probe type (line 1) (values: 0-1V/0-10V/4...20mA/0-5V)|other|||4...20mA|
+P|B. In/Out - Config.|Bab63 Max limit|Maximum common oil receiver pressure value (line 1)|other|||44.8|barg
+P|B. In/Out - Config.|Bab63 Min limit|Minimum common oil receiver pressure value (line 1)|other|||0.0|barg
+P|B. In/Out - Config.|Bab63 Calibrat.|Common oil receiver pressure probe calibration (line 1)|other|||0.0|barg
+P|B. In/Out - Config.|Bab65|Common oil receiver pressure probe position and type (line 2); same as line 1 (values: U1...U10)|other|||4...20mA|
+P|B. In/Out - Config.|Bab75|Discharge pressure probe position (line 1) (values: U1...U10)|other||||
+P|B. In/Out - Config.|Bab75 Type|Discharge pressure probe type (line 1) (values: 0-1V/0-10V/4...20mA/0-5V)|other|||4...20mA|
+P|B. In/Out - Config.|Bab75 Max limit|Maximum discharge pressure value (line 1)|other|||44.8|barg
+P|B. In/Out - Config.|Bab75 Min limit|Minimum discharge pressure value (line 1)|other|||0.0|barg
+P|B. In/Out - Config.|Bab75 Calibr.|Discharge pressure probe calibration (line 1)|other|||0.0|barg
+P|B. In/Out - Config.|Bac02 Line relay DO|Compressor 1 line relay DO position (line 1)|other|01|18||
+P|B. In/Out - Config.|Bac02 Part winding/Star relay DO|Compressor 1 part winding or star DO position (line 1)|other|01|18||
+P|B. In/Out - Config.|Bac02 Delta relay DO|Compressor 1 delta DO position (line 1)|other|01|18||
+P|B. In/Out - Config.|Bac02 Logic|Logic for compressor 1 power supply DO (line 1) (values: NC/NO)|other|||NO|
+P|B. In/Out - Config.|Bac03 DO|Compressor 1 unloader 1 DO position (line 1)|other|01|18||
+P|B. In/Out - Config.|Bac03 Logic|Logic for compressor 1 unloader 1 DO (line 1) (values: NC/NO)|other|||NO|
+P|B. In/Out - Config.|Bac71 DO|Solenoid valve DO position for managing common oil differential|other|01|18||
+P|B. In/Out - Config.|Bac71 Logic|Solenoid valve DO logic for managing common oil differential (values: NC/NO)|other|||NC|
+P|B. In/Out - Config.|Bacef DO Line relay|DO position parallel compressor consent|other|01|18||
+P|B. In/Out - Config.|Bacef Logic|Logic parallel compressor consent DO (values: NC/NA)|other|||NA|
+P|B. In/Out - Config.|Bad01 AO|Compressor modulating device AO position (line 1)|other|01|06|0|
+P|B. In/Out - Manual|Bb01 Suction L1|Suction line 1 in manual mode (values: Disabled/Enabled)|other|||Disabled|
+P|B. In/Out - Manual|Bb01 Suction L2|Suction line 2 in manual mode (values: Disabled/Enabled)|other|||Disabled|
+P|B. In/Out - Manual|Bb01 Condenser L1|Condenser line 1 in manual mode (values: Disabled/Enabled)|other|||Disabled|
+P|B. In/Out - Manual|Bb01 Condenser L2|Condenser line 2 in manual mode (values: Disabled/Enabled)|other|||Disabled|
+P|B. In/Out - Manual|Bb01 Timeout|Manual mode duration after last key pressed|other|0|500|10|min
+P|B. In/Out - Manual|Bba02...Bba16|Manual stages request for compressors 1-12 (line 1) (values: OFF/ON/2 STAGES/3 STAGES/4 STAGES)|other|||OFF|
+P|B. In/Out - Manual|Bba17|Manual operation oil cooling pump 1 / pump 2 (line 1) (values: OFF/ON)|other|||OFF|
+P|B. In/Out - Manual|Bba18|Manual operation oil cooling fan 1 (line 1) (values: OFF/ON)|other|||OFF|
+P|B. In/Out - Manual|Bba20...|Manual stages request for compressors (line 2) (values: OFF/ON/2 STAGES/3 STAGES/4 STAGES)|other|||OFF|
+P|B. In/Out - Manual|Bba35...Bba37|Manual operation oil cooling pumps 1/2 and oil cooling fan (line 2) (values: OFF/ON)|other|||OFF|
+P|B. In/Out - Manual|Bba38...Bba53|Manual operation status for fans 1-16 (line 1) (values: OFF/ON)|other|||OFF|
+P|B. In/Out - Manual|Bba54|Manual operation heat recovery pump (line 1) (values: OFF/ON)|other|||OFF|
+P|B. In/Out - Manual|Bba55|Manual operation ChillBooster (line 1) (values: OFF/ON)|other|||OFF|
+P|B. In/Out - Manual|Bba57...Bba72|Manual operation status for fans 1-16 (line 2) (values: OFF/ON)|other|||OFF|
+P|B. In/Out - Manual|Bba73|Manual operation heat recovery pump (line 2) (values: OFF/ON)|other|||OFF|
+P|B. In/Out - Manual|Bba74|Manual operation ChillBooster (line 2) (values: OFF/ON)|other|||OFF|
+P|B. In/Out - Manual|Bbb05|Manual request for continuous capacity for compressor 1 (line 1)|other|0.0|100.0|0.0|%
+P|B. In/Out - Manual|Bbb06|Manual request for oil cooling pump (line 1)|other|0.0|100.0|0.0|%
+P|B. In/Out - Manual|Bbb07|Manual request for continuous capacity for compressor 1 (line 2)|other|0.0|100.0|0.0|%
+P|B. In/Out - Manual|Bbb08|Manual request for oil cooling pump (line 2)|other|0.0|100.0|0.0|%
+P|B. In/Out - Manual|Bbb09|Manual request for continuous capacity for fan 1 (line 1)|other|0.0|100.0|0.0|%
+P|B. In/Out - Manual|Bbb10|Manual request for heat recovery pump (line 1)|other|0.0|100.0|0.0|%
+P|B. In/Out - Manual|Bbb11|Manual request for continuous capacity for fan 1 (line 2)|other|0.0|100.0|0.0|%
+P|B. In/Out - Manual|Bbb12|Manual request for heat recovery pump (line 2)|other|0.0|100.0|0.0|%
+P|B. In/Out - Config.|Bbb75|Discharge pressure probe position, type and limits (line 2); same as line 1 (Bab75) (values: U1...U10)|other|||4...20mA|
+P|B. In/Out - Test|Bc01 Test DO|Enable DO test mode (values: NO/YES)|other|||NO|
+P|B. In/Out - Test|Bc01 Timeout|Duration of DO test mode after last key pressed|other|0|500|10|min
+P|B. In/Out - Test|Bc02 Test AO|Enable AO test mode (values: NO/YES)|other|||NO|
+P|B. In/Out - Test|Bc02 Timeout|Duration of AO test mode after last key pressed|other|0|500|10|min
+P|B. In/Out - Test|Bca10...Bca26|DO1...DO29 test logic and test value (values: NO/NC; OFF/ON)|other|||NO / OFF|
+P|B. In/Out - Test|Bcb10...Bcb12|AO1...AO6 test value|other|0.0|100.0|0.0|
+P|C. Compressors - I/O|Caa01 DI|Alarm 1 compressor 1 DI position (line 1); same pattern for the other compressor alarms (values: 01...18, U1...U10)|other|||03|
+P|C. Compressors - I/O|Caa01 Logic|Logic alarm 1 compressor 1 DI (line 1) (values: NC/NO)|other|||NC|
+P|C. Compressors - I/O|Caa08 Line relay DO|Compressor 1 line DO position (line 1)|other|01|18||
+P|C. Compressors - I/O|Caa08 Part winding/Star relay DO|Compressor 1 part winding/star DO position (line 1)|other|01|18||
+P|C. Compressors - I/O|Caa08 Delta relay DO|Compressor 1 delta DO position (line 1)|other|01|18||
+P|C. Compressors - I/O|Caa08 Logic|Logic for compressor 1 power supply DO (line 1) (values: NC/NO)|other|||NC|
+P|C. Compressors - I/O|Caa09 DO|Compressor 1 unloader 1 DO position (line 1)|other|01|18||
+P|C. Compressors - I/O|Caa09 Logic|Logic for compressor 1 unloader 1 DO (line 1) (values: NC/NO)|other|||NC|
+P|C. Compressors - I/O|Caa14 AO|Compressor modulating device AO position (line 1)|other|01|06|0|
+P|C. Compressors - I/O|Caaal|Suction pressure probe position (line 1) (values: U1...U10)|other|||B1|
+P|C. Compressors - I/O|Caaal Type|Suction pressure probe type (line 1) (values: 0-1V/0-10V/4...20 mA/0-5V)|other|||4...20 mA|
+P|C. Compressors - I/O|Caaal Max limit|Suction pressure maximum value (line 1)|other|||44.8|barg
+P|C. Compressors - I/O|Caaal Min limit|Suction pressure minimum value (line 1)|other|||0.0|barg
+P|C. Compressors - I/O|Caaal Calibrat.|Suction pressure probe calibration (line 1)|other|||0.0|barg
+P|C. Compressors - Regulation|Cab01 Regulation|Compressor control by temperature or pressure (line 1) (values: pressure/temperature)|other|||pressure|
+P|C. Compressors - Regulation|Cab01 Reg. Type|Compressor regulation type (line 1) (values: proportional band/dead zone)|other|||dead zone|
+P|C. Compressors - Regulation|Cab02 Minimum|Compressor setpoint lower limit (line 1)|other|||0.0|barg
+P|C. Compressors - Regulation|Cab02 Maximum|Compressor setpoint upper limit (line 1)|other|||40.0|barg
+P|C. Compressors - Regulation|Cab03 Setpoint|Compressor setpoint (line 1)|setpoint|||26.0|barg
+P|C. Compressors - Regulation|Cab04 Reg. Type|Proportional regulation type (line 1) (values: proportional/proport.+int.)|other|||proporz.|
+P|C. Compressors - Regulation|Cab04 Integral time|Integral time for proportional regulation (line 1)|other|0|999|300|s
+P|C. Compressors - Regulation|Cab05 Differential|Differential for proportional regulation (line 1)|other|||0.5|barg
+P|C. Compressors - Regulation|Cab08 NZ diff.|Dead zone regulation differential (line 1)|other|||0.5|barg
+P|C. Compressors - Regulation|Cab08 Activ.diff.|Dead zone regulation differential for device activation (line 1)|other|||0.7|barg
+P|C. Compressors - Regulation|Cab08 Deact.diff.|Dead zone regulation differential for device deactivation (line 1)|other|||0.7|barg
+P|C. Compressors - Regulation|Cab09 En.force off|Enable capacity immediate decreasing to 0 (line 1) (values: NO/YES)|other|||NO|
+P|C. Compressors - Regulation|Cab09 Setp.force off|Threshold for capacity decreasing to 0 (line 1)|other|||0.0|barg
+P|C. Compressors - Regulation|Cab12 Power to 100% min time|Minimum time to increase capacity request to 100%, dead zone regulation (suction line 1)|other|0|9999|15|s
+P|C. Compressors - Regulation|Cab12 Power to 100% max time|Maximum time to increase capacity request to 100%, dead zone regulation (suction line 1)|other|0|9999|90|s
+P|C. Compressors - Regulation|Cab13 Power reduction to 0% min time|Minimum time to decrease capacity request to 0%, dead zone regulation (suction line 1)|other|0|9999|30|s
+P|C. Compressors - Regulation|Cab13 Power reduction to 0% max time|Maximum time to decrease capacity request to 0%, dead zone regulation (suction line 1)|other|0|9999|180|s
+P|C. Compressors - Maintenance|Cac01...Cac11|Compressor 1-12 operating hours and remaining hours to maintenance (line 1)|other|0|999999||h
+P|C. Compressors - Maintenance|Cac13|Compressor maintenance threshold hours (line 1)|other|0|999999|88000|h
+P|C. Compressors - Maintenance|Cac14|Reset compressor operating hours (line 1) (values: N/S)|other|||N|
+P|C. Compressors - Set point|Cad01|Enable suction setpoint compensation (suction line 1) (values: NO/YES)|other|||NO|
+P|C. Compressors - Set point|Cad02 Winter offset|Offset applied for the winter period|other|-999.9|999.9|0.0|
+P|C. Compressors - Set point|Cad02 Closing offset|Offset applied for closing period|other|-999.9|999.9|0.0|
+P|C. Compressors - Set point|Cad03|Enable scheduler setpoint compensation (suction line 1) (values: NO/YES)|other|||NO|
+P|C. Compressors - Set point|Cad04|Scheduler time bands TB1...TB4 per day: start/end hour and minute (suction line 1); change action and copy to other days|other||||
+P|C. Compressors - Set point|Cad05|Enable setpoint compensation by digital input (suction/condenser line 1) (values: NO/YES)|other|||NO|
+P|C. Compressors - Set point|Cad08|Enable floating suction setpoint (line 1) (values: NO/YES)|other|||NO|
+P|C. Compressors - Set point|Cad09 Maximum|Maximum settable floating setpoint (line 1)|other||||
+P|C. Compressors - Set point|Cad09 Minimum|Minimum settable floating setpoint (line 1)|other||||
+P|C. Compressors - Set point|Cad10 Max variation|Maximum setpoint variation allowed for floating setpoint (suction line 1)|other||||
+P|C. Compressors - Set point|Cad10 Offline decreasing time|Reduction time when supervisor is offline for floating setpoint (suction line 1)|other|0|999|0|min
+P|C. Compressors - Alarms|Cae01|Number of alarms for each compressor (line 1) (values: 0...4/7)|other|||1/4|
+P|C. Compressors - Alarms|Cae02|Alarm 1 description selection: Generic, Overload, High pressure, Low pressure, Oil (line 1) (values: Not available/Not selected/Selected)|other||||
+P|C. Compressors - Alarms|Cae03|Alarm 1 description selection: Rotation, Oil warning (line 1) (values: Not available/Not selected/Selected)|other||||
+P|C. Compressors - Alarms|Cae04 Activ. delay|Activation delay for compressor alarm 1 during operation (line 1)|other|0|999|0|s
+P|C. Compressors - Alarms|Cae04 Startup delay|Activation delay for compressor alarm 1 at startup (line 1)|other|0|999|0|s
+P|C. Compressors - Alarms|Cae04 Reset|Type of reset for compressor alarm 1 (line 1) (values: automatic/manual)|other|||automatic|
+P|C. Compressors - Alarms|Cae04 Priority|Type of priority for compressor alarm 1 (line 1) (values: Normal/Serious)|other|||serious|
+P|C. Compressors - Alarms|Cae24|Type of high suction pressure/temperature alarm threshold (values: absolute/relative)|other|||absolute|
+P|C. Compressors - Alarms|Cae24 Threshold|High suction pressure/temperature alarm threshold|other||||
+P|C. Compressors - Alarms|Cae25 Differen.|High suction pressure/temperature alarm differential|other||||
+P|C. Compressors - Alarms|Cae25 Delay|High suction pressure/temperature alarm delay|other|0|999|120|s
+P|C. Compressors - Alarms|Cae26|Type of low suction pressure/temperature alarm threshold (values: absolute/relative)|other|||absolute|
+P|C. Compressors - Alarms|Cae26 Threshold|Low suction pressure/temperature alarm threshold|other||||
+P|C. Compressors - Alarms|Cae27 Differen.|Low suction pressure/temperature alarm differential|other||||
+P|C. Compressors - Alarms|Cae27 Delay|Low suction pressure/temperature alarm delay|other|0|999|30|s
+P|C. Compressors - Alarms|Cae28 Oil temp|Enable Digital Scroll oil temperature alarm (line 1) (values: NO/YES)|other|||NO|
+P|C. Compressors - Alarms|Cae28 Discharge temp|Enable Digital Scroll discharge temperature alarm (line 1) (values: NO/YES)|other|||NO|
+P|C. Compressors - Alarms|Cae29 Threshold|Threshold for low superheat alarm (line 1)|other|0.0|99.9|3.0|K
+P|C. Compressors - Alarms|Cae29 Differen.|Low superheat alarm differential (line 1)|other|0.0|9.9|1.0|K
+P|C. Compressors - Alarms|Cae29 Switch OFF comp.|Enable compressor shutdown for low superheat alarm (line 1) (values: NO/YES)|other|||NO|
+P|C. Compressors - Alarms|Cae29 Reset|Type of alarm reset for low superheat alarm (line 1) (values: manual/automatic)|other|||manual|
+P|C. Compressors - Alarms|Cae29 Alarm delay|Low superheat alarm delay (line 1)|other|0|999|30|s
+P|C. Compressors - Alarms|Cae31 Alarm setpoint|Discharge temperature alarm threshold|other||||
+P|C. Compressors - Alarms|Cae31 Differential|Discharge temperature alarm differential|other||||
+P|C. Compressors - Alarms|Cae31 Switch off compressor|Enable shutdown of compressors with discharge temperature alarm (values: Disabled/Enabled)|other|||disabled|
+P|C. Compressors - Alarms|Cae40 Comp 1 off|Enable shutdown of compressor 1 for compressor warning inverter (line 1) (values: NO/YES)|other|||NO|
+P|C. Compressors - Alarms|Cae40 Reset|Type of reset for compressor warning inverter (line 1) (values: manual/automatic)|other|||manual|
+P|C. Compressors - Alarms|Cae40 Alarm delay|Delay for compressor warning inverter (line 1)|other|0|999|0|s
+P|C. Compressors - Configuration|Caf02 Compressor type|Type of compressors (line 1) (values: Reciprocating/scroll)|other|||Reciproc.|
+P|C. Compressors - Configuration|Caf02 Number|Number of compressors (line 1) (values: 1...6/12)|other|||2/3|
+P|C. Compressors - Configuration|Caf03|Enable compressors Cmp1... (line 1) (values: Disabled/Enabled)|other|||Enabled|
+P|C. Compressors - Configuration|Caf04 Refrigerant type|Type of refrigerant (suction line 1) (values: R22/R134a/R404A/R407C/R410A/R507A/R290/R600/R600a/R717/R744/R728/R1270/R417A/R422D/R413A/R422A/R423A/R407A/R427A/R245Fa/R407F/R32)|refrigerant_type|||R744|
+P|C. Compressors - Configuration|Caf05 Min.time on|Minimum compressor on time (line 1)|other|0|999|30|s
+P|C. Compressors - Configuration|Caf05 Min.time off|Minimum compressor off time (line 1)|other|0|999|120|s
+P|C. Compressors - Configuration|Caf05 Min. time to start same comp.|Minimum time between starts of same compressor (line 1)|other|0|999|360|s
+P|C. Compressors - Configuration|Caf06 Startup|Type of compressor startup (values: Direct/Part winding/Star delta)|other|||direct|
+P|C. Compressors - Configuration|Caf07 Star time|Star relay run time|other|0|9999|0|ms
+P|C. Compressors - Configuration|Caf07 Star delay/line|Delay between star and line relay|other|0|9999|0|ms
+P|C. Compressors - Configuration|Caf07 Star delta delay|Delay between star and delta relay|other|0|9999|0|ms
+P|C. Compressors - Configuration|Caf08|Part winding delay|other|0|9999|0|ms
+P|C. Compressors - Configuration|Caf09 Equalization|Enable compressor equalization at startup (values: NO/YES)|other|||NO|
+P|C. Compressors - Configuration|Caf09 Equal. time|Equalization duration|other|0|999|0|s
+P|C. Compressors - Configuration|Caf10|Device rotation type (values: FIFO/LIFO/TIME/CUSTOM)|other|||FIFO|
+P|C. Compressors - Configuration|Caf11|Unloader sequence in relation to compressor activation (C=compressor, P=unloader) (values: CCpppppp/CpppCppp)|other|||CpppCppp|
+P|C. Compressors - Configuration|Caf12 Load up time|Delay between different compressor starts|other|0|999|10|s
+P|C. Compressors - Configuration|Caf12 Shutdown time|Delay between different compressor shutdowns|other|0|999|0|s
+P|C. Compressors - Configuration|Caf12 Unloader delay|Delay between stages|other|0|999|0|s
+P|C. Compressors - Configuration|Caf13|Order of startup for compressor custom rotation|other|1|16|1|
+P|C. Compressors - Configuration|Caf14|Order of shutdown for compressor custom rotation|other|1|16|1|
+P|C. Compressors - Configuration|Caf15|Compressor modulating device type (line 1) (values: None/Inverter/Digital scroll)|other|||None|
+P|C. Compressors - Configuration|Caf16 Min frequency|Minimum inverter frequency|other|0|150|30|Hz
+P|C. Compressors - Configuration|Caf16 Max frequency|Maximum inverter frequency|other|0|150|60|Hz
+P|C. Compressors - Configuration|Caf17 Min.time on|Minimum time compressor controlled by inverter on (line 1)|other|0|999|30|s
+P|C. Compressors - Configuration|Caf17 Min.time off|Minimum time compressor controlled by inverter off (line 1)|other|0|999|60|s
+P|C. Compressors - Configuration|Caf17 Min. time to start same comp.|Minimum time compressor controlled by inverter startup (line 1)|other|0|999|180|s
+P|C. Compressors - Digital Scroll|Caf18|Digital Scroll compressor valve control type (line 1) (values: Optimized regulat./Variable cycle time/Fixed cycle time)|other|||Optimized regulation|
+P|C. Compressors - Digital Scroll|Caf18 Cycle time|Cycle time (line 1)|other|12|20|13|s
+P|C. Compressors - Digital Scroll|Caf19 Oil dilution|Enable Digital Scroll oil temperature alarm (line 1) (values: disable/enable)|other|||enable|
+P|C. Compressors - Digital Scroll|Caf19 Discharge temp|Enable Digital Scroll discharge temperature alarm (line 1) (values: disable/enable)|other|||enable|
+P|C. Compressors - Configuration|Caf90 Different sizes|Enable compressors of different sizes (line 1) (values: NO/YES)|other|||NO|
+P|C. Compressors - Configuration|Caf90 Different number of valves|Enable compressor partialization (line 1) (values: NO/YES)|other|||NO|
+P|C. Compressors - Configuration|Caf91|Enable size and size for compressor groups S1...S4 (line 1)|other|0.0|500.0|S1 YES 10.0|kW
+P|C. Compressors - Configuration|Caf92|Enable stages for compressor groups S1...S4 (line 1) (values: 100; 50/100; 50/75/100; 25/50/75/100; 33/66/100)|other|||S1 YES 100|%
+P|C. Compressors - Configuration|Caf93|Size group for compressors C01...C12 (line 1) or presence of inverter (values: S1...S4/INV)|other|||S1|
+P|C. Compressors - Digital Scroll|Caf95 Min.time on|Minimum time on for Digital Scroll compressor (line 1)|other|0|999|60|s
+P|C. Compressors - Digital Scroll|Caf95 Min.time off|Minimum time off for Digital Scroll compressor (line 1)|other|0|999|180|s
+P|C. Compressors - Digital Scroll|Caf95 Min. time to start same comp.|Minimum time between startups for Digital Scroll compressor (line 1)|other|0|999|360|s
+P|C. Compressors - Digital Scroll|Caf95 Reactivate startup procedure after|Time for reactivation of startup procedure for Digital Scroll compressor (line 1)|other|0|9999|480|min
+P|C. Compressors - Advanced|Cag01 Minimum voltage|Voltage corresponding to the minimum capacity of the inverter (line 1)|other|0.0|10.0|0.0|V
+P|C. Compressors - Advanced|Cag01 Maximum voltage|Voltage corresponding to the maximum capacity of the inverter (line 1)|other|0.0|10.0|10.0|V
+P|C. Compressors - Advanced|Cag01 Nominal freq.|Nominal frequency (frequency at nominal capacity) (line 1)|other|0|150|50|Hz
+P|C. Compressors - Advanced|Cag01 Nominal power|Nominal capacity for compressor managed by inverter at nominal frequency (line 1)|other|0.0|500.0|10.0|kW
+P|C. Compressors - Advanced|Cag02 Rising time|Time to pass from minimum to maximum capacity for modulating device (line 1)|other|0|600|90|s
+P|C. Compressors - Advanced|Cag02 Falling time|Time to pass from maximum to minimum capacity for modulating device (line 1)|other|0|600|30|s
+P|C. Compressors - Advanced|Cag03|Enable compressor 1 modulation inside dead zone (line 1) (values: Disabled/Enabled)|other|||AB|
+P|C. Compressors - Advanced|Cag04|Enable screens for the configuration of the suction pressure backup probe (line 1) (values: NO/YES)|other|||NO|
+P|C. Compressors - Advanced|Cag05|Compressor forcing value in case of suction probe fault (line 1)|other|0.0|100.0|50.0|%
+P|C. Compressors - Advanced|Cag05 Pumpdown|Enable pumpdown function (line 1) (values: disabled/enabled)|other|||Disabled|
+P|C. Compressors - Advanced|Cag05 Threshold|Pumpdown end threshold (line 1)|other|||1.5|barg
+P|C. Compressors - Advanced|Cag06|Enable liquid non return function (line 1) (values: NO/YES)|other|||NO|
+P|C. Compressors - Advanced|Cag06 Delay|Delay liquid non return function (line 1)|other|0|15|0|min
+P|C. Compressors - Line 2|Cba01...Cbg01|Line 2 compressor parameters (I/O, regulation, maintenance, setpoint, alarms, configuration, inverter): same as line 1 with mask Cb..; line 2 number of compressors 1...12, alarms per compressor 0...4|other||||
+P|C. Compressors - Parallel compression|Cca02 RPRV opening|Flash gas valve opening percentage to enable parallel line activation|other|0|100|30|%
+P|C. Compressors - Parallel compression|Cca02 Delay|Evaluation time for activation of parallel line from when reaching the set flash valve opening|other|||10|s
+P|C. Compressors - Parallel compression|Cca02 Min g.c. temp|Activation threshold relative to gas cooler outlet temperature|other|||25|°C/°F
+P|C. Compressors - Parallel compression|Cca02 Tgc off thr|Parallel compressor line deactivation threshold relative to gas cooler outlet temperature|other|||15|°C/°F
+P|C. Compressors - Parallel compression|Cca03 RPRV offset|Offset applied to receiver pressure setpoint when at least one parallel compressor is active|other|||2.0|barg/psig
+P|C. Compressors - Parallel compression|Cca03 ON rising time|Time needed to add the offset to the receiver pressure setpoint|other|||0|s
+P|C. Compressors - Parallel compression|Cca03 OFF falling time|Time needed to subtract the offset from the receiver pressure setpoint|other|||20|s
+P|C. Compressors - Parallel compression|Cca04 Setpoint|Setpoint for proportional control of integrated parallel compressor on the main board|other|||35|barg/psig
+P|C. Compressors - Parallel compression|Cca04 Prop gain|Proportional gain for integrated parallel compressor control|other|0|100|10|%
+P|C. Compressors - Parallel compression|Cca04 Ti|Integral time for integrated parallel compressor control|other|||30|s
+P|C. Compressors - Parallel compression|Cca04 Td|Derivative time for integrated parallel compressor control|other|||0|s
+P|C. Compressors - Parallel compression|Cca05 Min.time on|Minimum integrated parallel compressor ON time|other|0|999|30|s
+P|C. Compressors - Parallel compression|Cca05 Min.time off|Minimum integrated parallel compressor OFF time|other|0|999|120|s
+P|C. Compressors - Parallel compression|Cca05 Min. time on same compr.|Minimum time between starts of same integrated parallel compressor|other|0|999|360|s
+P|C. Compressors - Parallel compression|Cca06 Minimum voltage|Voltage corresponding to minimum power of the integrated parallel compressor inverter|other|0.0|10.0|0.0|V
+P|C. Compressors - Parallel compression|Cca06 Maximum voltage|Voltage corresponding to maximum power of the integrated parallel compressor inverter|other|0.0|10.0|10.0|V
+P|C. Compressors - Parallel compression|Cca06 Nominal freq.|Minimum integrated parallel compressor inverter frequency|other|0|150|30|Hz
+P|C. Compressors - Parallel compression|Cca06 Nominal power|Maximum integrated parallel compressor inverter frequency|other|0|150|60|Hz
+P|C. Compressors - Parallel compression|Cca07 Nominal freq.|Nominal frequency (at nominal power) of the integrated parallel compressor|other|0|150|50|Hz
+P|C. Compressors - Parallel compression|Cca07 Rising time|Time to move integrated parallel compressor modulating device from minimum to maximum power|other|0|600|20|s
+P|C. Compressors - Parallel compression|Cca07 Falling time|Time to move integrated parallel compressor modulating device from maximum to minimum power|other|0|600|20|s
+P|C. Compressors - Parallel compression|Cca11 Delay|Integrated parallel compressor generic alarm activation delay|other|0|999|0|s
+P|C. Compressors - Parallel compression|Cca11 Delay at start|Integrated parallel compressor generic alarm activation delay at start-up|other|0|999|0|s
+P|C. Compressors - Parallel compression|Cca11 Reset|Type of integrated parallel compressor generic alarm reset (values: automatic/manual)|other|||automatic|
+P|C. Compressors - Parallel compression|Cca11 Priority|Integrated parallel compressor generic alarm priority (values: light/serious)|other|||light|
+P|C. Compressors - Parallel compression|Cca12 DI|Integrated parallel compressor generic alarm DI input position (values: 01...18, U1...U10)|other||||
+P|C. Compressors - Parallel compression|Cca12 Logic|Integrated parallel compressor generic alarm DI logic (values: NC/NO)|other|||NC|
+P|C. Compressors - Parallel compression|Eia14|Integrated parallel compressor discharge temperature probe position (values: U1...U10)|other||||
+P|C. Compressors - Parallel compression|Cca08 Threshold|High discharge temperature alarm activation threshold for the integrated parallel compressor|other|||120|°C/°F
+P|C. Compressors - Parallel compression|Cca08 Different.|High discharge temperature alarm activation differential for the integrated parallel compressor|other|||5|°C/°F
+P|C. Compressors - Parallel compression|Cca08 Delay|High discharge temperature alarm activation delay for the integrated parallel compressor|other|||5|s
+P|C. Compressors - Parallel compression|Cca13 DO relay line|DO position for integrated parallel compressor (values: DO1...DO18)|other||||
+P|C. Compressors - Parallel compression|Cca13 Logic|DO logic of integrated parallel compressor power supply (values: NC/NO)|other|||NC|
+P|C. Compressors - Parallel compression|Cca14 AO|Integrated parallel compressor modulating device AO position|other|01|06||
+P|D. Condensers - I/O|Daa01 DI|Fan 1 overload DI position (line 1) (values: 01...18, U1...U10)|other||||
+P|D. Condensers - I/O|Daa01 Logic|Fan 1 overload DI logic (line 1) (values: NC/NO)|other|||NC|
+P|D. Condensers - I/O|Daa18|Gas cooler backup probe position (line 1) (values: U1...U10)|other|||B1|
+P|D. Condensers - I/O|Daa18 Type|Gas cooler backup probe type (line 1) (values: 0-1V/0-10V/4...20 mA/0-5V)|other|||4...20 mA|
+P|D. Condensers - I/O|Daa18 Max limit|Gas cooler backup maximum pressure value (line 1)|other|||30.0|barg
+P|D. Condensers - I/O|Daa18 Min limit|Gas cooler backup pressure minimum value (line 1)|other|||0.0|barg
+P|D. Condensers - I/O|Daa18 Calibration|Gas cooler backup pressure probe calibration (line 1)|probe_calibration|||0.0|barg
+P|D. Condensers - I/O|Daa21 DO|Fan 1 DO position (line 1)|other|01|18|03|
+P|D. Condensers - I/O|Daa21 Logic|Logic of fan 1 DO (line 1) (values: NC/NO)|other|||NC|
+P|D. Condensers - I/O|Daa38 AO|Inverter fan AO position (line 1)|other|01|06|0|
+P|D. Condensers - Regulation|Dab01 Regulation|Condenser regulation by temperature or pressure (line 1); with HPV valve management only temperature regulation is enabled (values: pressure/temperature)|other|||temperat.|
+P|D. Condensers - Regulation|Dab01 Regulation type|Condenser regulation type (line 1) (values: Proportional band/dead zone)|other|||proport. band|
+P|D. Condensers - Regulation|Dab02 Minimum|Condenser setpoint lower limit (line 1)|other||||
+P|D. Condensers - Regulation|Dab02 Maximum|Condenser setpoint upper limit (line 1)|other||||
+P|D. Condensers - Regulation|Dab03 Setpoint|Condenser setpoint (line 1)|other||||
+P|D. Condensers - Regulation|Dab04|Enable fan operation linked to compressor operation (fans work if at least one compressor works) (values: NO/YES)|other|||NO|
+P|D. Condensers - Regulation|Dab05 Cut-off enable|Enable fan cut-off (values: NO/YES)|other|||NO|
+P|D. Condensers - Regulation|Dab05 Cut-off request|Cut-off value|other|0.0|100.0|0.0|%
+P|D. Condensers - Regulation|Dab05 Setpoint|Setpoint cut-off|other||||
+P|D. Condensers - Regulation|Dab05 Diff.|Differential cut-off|other||||
+P|D. Condensers - Regulation|Dab05 Hysteresis|Hysteresis cut-off|other||||
+P|D. Condensers - Regulation|Dab06 Reg. Type|Proportional regulation type (condensing line 1) (values: proportional/proport.+integral)|other|||proportional|
+P|D. Condensers - Regulation|Dab06 Integral time|Integral time for proportional regulation (cond. line 1)|other|0|999|300|s
+P|D. Condensers - Regulation|Dab07 Differential|Differential for proportional regulation (cond. line 1)|other||||
+P|D. Condensers - Regulation|Dab10 DZ diff.|Dead zone regulation differential (line 1)|other||||
+P|D. Condensers - Regulation|Dab10 Activ.diff.|Dead zone regulation differential for device activation (line 1)|other||||
+P|D. Condensers - Regulation|Dab10 Deact.diff.|Dead zone regulation differential for device deactivation (line 1)|other||||
+P|D. Condensers - Regulation|Dab12 En.force off|Enable capacity immediate decreasing to 0 (line 1) (values: NO/YES)|other|||NO|
+P|D. Condensers - Regulation|Dab12 Setp. force off|Threshold for capacity decreasing to 0 (line 1)|other||||
+P|D. Condensers - Regulation|Dab14 Power to 100% min time|Minimum time to increase capacity request to 100%, dead zone regulation (condensing line 1)|other|0|9999|15|s
+P|D. Condensers - Regulation|Dab14 Power to 100% max time|Maximum time to increase capacity request to 100%, dead zone regulation (condensing line 1)|other|0|9999|90|s
+P|D. Condensers - Regulation|Dab15 Power reduction to 0% min time|Minimum time to decrease capacity request to 0%, dead zone regulation (condensing line 1)|other|0|9999|30|s
+P|D. Condensers - Regulation|Dab15 Power reduction to 0% max time|Maximum time to decrease capacity request to 0%, dead zone regulation (condensing line 1)|other|0|9999|180|s
+P|D. Condensers - Set point|Dad01|Enable setpoint compensation (condensing line 1) (values: NO/YES)|other|||NO|
+P|D. Condensers - Set point|Dad02 Winter offset|Offset applied for the winter period|other|-999.9|999.9|0.0|
+P|D. Condensers - Set point|Dad02 Closing offset|Offset applied for closing period|other|-999.9|999.9|0.0|
+P|D. Condensers - Set point|Dad03|Enable scheduler setpoint compensation (condensing line 1) (values: NO/YES)|other|||NO|
+P|D. Condensers - Set point|Dad04|Scheduler time bands TB1...TB4: start/end hour and minute (condensing line 1); change action and copy to other days|other||||
+P|D. Condensers - Set point|Dad05|Enable floating gas cooler setpoint (condensing line 1) (values: NO/YES)|other|||NO|
+P|D. Condensers - Set point|Dad06 Offset for external temp.|Setpoint variation for floating gas cooler setpoint (condensing line 1)|other|-9.9|9.9|0.0|
+P|D. Condensers - Set point|Dad06 Controlled by DI|Enable floating gas cooler setpoint by digital input (values: NO/YES)|other|||NO|
+P|D. Condensers - Set point|Dad07|Enable setpoint compensation by digital input (suction/condenser line 1) (values: NO/YES)|other|||NO|
+P|D. Condensers - Alarms|Dae01|Type of gas cooler high pressure alarm threshold (line 1) (values: absolute/relative)|other|||absolute|
+P|D. Condensers - Alarms|Dae01 Delay|Gas cooler high pressure alarm delay (line 1)|other|0|999|60|s
+P|D. Condensers - Alarms|Dae02|Gas cooler high pressure alarm threshold (line 1)|other|||24.0|barg
+P|D. Condensers - Alarms|Dae02 Differen.|Gas cooler high pressure alarm differential (line 1)|other|||1.0|barg
+P|D. Condensers - Alarms|Dae03|Type of gas cooler low pressure alarm threshold (line 1) (values: absolute/relative)|other|||absolute|
+P|D. Condensers - Alarms|Dae03 Delay|Gas cooler low pressure alarm delay (line 1)|other|0|999|30|s
+P|D. Condensers - Alarms|Dae04|Gas cooler low pressure alarm threshold (line 1)|other|||7.0|barg
+P|D. Condensers - Alarms|Dae04 Differen.|Gas cooler low pressure alarm differential (line 1)|other|||1.0|barg
+P|D. Condensers - Alarms|Dae05|Enable common fan overload (line 1) (values: NO/YES)|other|||YES|
+P|D. Condensers - Alarms|Dae05 Delay|Common fan alarm delay|other|0|500|0|s
+P|D. Condensers - Alarms|Dae05 Reset|Common fan alarm reset type (values: automatic/manual)|other|||automatic|
+P|D. Condensers - Configuration|Daf01|Number of fans (line 1)|other|0|16|3|
+P|D. Condensers - Configuration|Daf02|Enable fans 1...12 (line 1) (values: Disabled/Enabled)|other|||Enabled|
+P|D. Condensers - Configuration|Daf03|Enable fans 13...16 (line 1) (values: Disabled/Enabled)|other|||Enabled|
+P|D. Condensers - Configuration|Daf04 Refrigerant type|Type of refrigerant (condensing line 1) (values: R22/R134a/R404A/R407C/R410A/R507A/R290/R600/R600a/R717/R744/R728/R1270/R417A/R422D/R413A/R422A/R423A/R407A/R427A/R245Fa/R407F/R32)|refrigerant_type|||R744|
+P|D. Condensers - Configuration|Daf05|Type of rotation devices (condensing line 1) (values: FIFO/LIFO/TEMPO/CUSTOM)|other|||FIFO|
+P|D. Condensers - Configuration|Daf07|Custom rotation on order (condensing line 1)|other|1|16|1|
+P|D. Condensers - Configuration|Daf09|Custom rotation off order (condensing line 1)|other|1|16|1|
+P|D. Condensers - Advanced|Dag01|Modulating condenser device type (line 1) (values: None/Inverter/Phase cut-off control)|other|||None|
+P|D. Condensers - Advanced|Dag02 Standby zone reg.|Fan modulation even in dead zone (line 1) (values: NO/YES)|other|||NO|
+P|D. Condensers - Advanced|Dag02 Min out value|Minimum voltage for fan inverter (line 1)|other|0.0|9.9|0.0|V
+P|D. Condensers - Advanced|Dag02 Max out value|Maximum voltage for fan inverter (line 1)|other|0.0|99.9|10.0|V
+P|D. Condensers - Advanced|Dag02 Min. power ref.|Minimum capacity of fan modulating device (line 1)|other|0|100|60|%
+P|D. Condensers - Advanced|Dag02 Max. power ref.|Maximum capacity of fan modulating device (line 1)|other|0|999|100|%
+P|D. Condensers - Advanced|Dag03 Rising time|Time to pass from minimum to maximum capacity for fan modulating device (line 1)|other|0|32000|1200|s
+P|D. Condensers - Advanced|Dag03 Falling time|Time to pass from maximum to minimum capacity for fan modulating device (line 1)|other|0|32000|1200|s
+P|D. Condensers - Advanced|Dag03 Num. control. fans|Number of fans under inverter (only for alarm enabling)|other|0|16|1|
+P|D. Condensers - Advanced|Dag04 Split condenser|Enable split condenser (line 1) (values: NO/YES)|other|||NO|
+P|D. Condensers - Advanced|Dag04 Controlled by|Split condenser controlled by digital input / external temperature / scheduler (line 1) (values: NO/YES)|other|||NO|
+P|D. Condensers - Advanced|Dag05 Ext.Temp.Set.|Split condenser setpoint by external temperature (line 1)|other|-99.9|99.9|10.0|°C
+P|D. Condensers - Advanced|Dag05 Ext.Temp.Diff.|Split condenser differential by external temperature (line 1)|other|-99.9|99.9|2.5|°C
+P|D. Condensers - Advanced|Dag06 Type|Fans enabled with split condenser (line 1) (values: Custom/Odd/Even/Greater than/Less than)|other|||custom|
+P|D. Condensers - Advanced|Dag06 Number|Number of fans to consider when GREATER THAN or LESS THAN is selected (line 1)|other|0|16|0|
+P|D. Condensers - Advanced|Dag09|Disable split condenser when high condensing pressure prevent occurs (line 1) (values: NO/YES)|other|||NO|
+P|D. Condensers - Advanced|Dag09 For|Duration of split condenser deactivation for high pressure prevent (line 1)|other|0|24|0|h
+P|D. Condensers - Advanced|Dag10 Silencer|Enable silencer (line 1) (values: Disabled/Enabled)|other|||Disabled|
+P|D. Condensers - Advanced|Dag10 Max output|Maximum possible request when silencer is active (line 1)|other|0.0|100.0|75.0|%
+P|D. Condensers - Advanced|Dag10 Controlled by|Silencer controlled by digital input / scheduler (condensing line 1) (values: NO/YES)|other|||NO|
+P|D. Condensers - Advanced|Dag12|Silencer time bands TB1...TB4 per day (condensing line 1); change action and copy to other days|other||||
+P|D. Condensers - Advanced|Dag13 Speed Up|Enable speed up (condensing line 1) (values: NO/YES)|other|||YES|
+P|D. Condensers - Advanced|Dag13 Speed up time|Speed up time (condensing line 1)|other|0|60|5|s
+P|D. Condensers - Advanced|Dag13 Ext.Temp.Mgmt|Enable speed up management by external temperature (condensing line 1) (values: Disabled/Enabled)|other|||Disabled|
+P|D. Condensers - Advanced|Dag13 Ext.Temp.Set.|Speed up management by external temperature threshold (condensing line 1)|other|-99.9|99.9|25.0|°C
+P|D. Condensers - Advanced|Dag13 Diff.Ext.Temp|Speed up management by external temperature differential (condensing line 1)|other|-99.9|99.9|2.5|°C
+P|D. Condensers - Advanced|Dag14|Enable screens for the configuration of the gas cooler pressure backup probe (condensing line 1) (values: NO/YES)|other|||NO|
+P|D. Condensers - Advanced|Dag15|Value of fan forcing in case of gas cooler probe error (line 1)|other|0.0|100.0|50.0|%
+P|D. Condensers - Line 2|Dba01...Dbe01|Line 2 condenser parameters (I/O, regulation, setpoint, alarms): same as line 1 with mask Db..|other||||
+P|D. Condensers - I/O|Dba39|Intercooler pressure probe position (downstream) (values: U1...U10)|other||||
+P|D. Condensers - I/O|Dba39 Type|Intercooler pressure probe type (downstream) (values: 0-1V/0-10V/4...20mA/0-5V)|other|||4...20mA|
+P|D. Condensers - I/O|Dba39 Max limit|Maximum intercooler pressure value (downstream)|other|||44.8|barg
+P|D. Condensers - I/O|Dba39 Min limit|Minimum intercooler pressure value (downstream)|other|||0.0|barg
+P|D. Condensers - I/O|Dba39 Calibrat.|Intercooler pressure probe calibration (downstream)|other|||0.0|barg
+P|E. Other functions - Oil|Eaaa04|Oil temperature probe position (line 1) (values: U1...U10)|other|||B1|
+P|E. Other functions - Oil|Eaaa04 Type|Oil temperature probe type (line 1) (values: NTC/PT1000/0-1V/0-10V/4...20 mA/0-5V/HT NTC)|other|||4...20 mA|
+P|E. Other functions - Oil|Eaaa04 Max limit|Maximum oil temperature value (line 1)|other|||30.0|barg
+P|E. Other functions - Oil|Eaaa04 Min limit|Minimum oil temperature value (line 1)|other|||0.0|barg
+P|E. Other functions - Oil|Eaaa04 Calibration|Oil temperature probe calibration (line 1)|probe_calibration|||0.0|barg
+P|E. Other functions - Oil|Eaaa45 DO|Oil level valve compressor 6 DO position (line 1); same pattern for compressors 1-5|other|01|18|03|
+P|E. Other functions - Oil|Eaaa45 Logic|Oil level valve compressor 6 DO logic (line 1) (values: NC/NO)|other|||NC|
+P|E. Other functions - Oil|Eaab04 Enable com.cool.|Enable common oil cooling (line 1) (values: NO/YES)|other|||YES|
+P|E. Other functions - Oil|Eaab04 Number of oil pumps|Number of oil pumps for common oil cooler (line 1) (values: 0...1 (analog output)/0...2 (digital output))|other|||0|
+P|E. Other functions - Oil|Eaab04 Enable pump out.|Enable AO of common oil cooler pump (line 1) (values: NO (digital output)/YES (analog output))|other|||YES|
+P|E. Other functions - Oil|Eaab15 Enable cool.|Enable oil cooling compressors (line 1) (values: NO/YES)|other|||NO|
+P|E. Other functions - Oil|Eaab15 Oil cool. off with comp. off|Oil cooling functioning only when compressor functioning (values: NO/YES)|other|||NO|
+P|E. Other functions - Oil|Eaab05 Setpoint|Common oil cooling setpoint (line 1)|other|||0.0|°C
+P|E. Other functions - Oil|Eaab05 Differential|Common oil cooling differential (line 1)|other|-9.9|9.9|0.0|°C
+P|E. Other functions - Oil|Eaab06|Pump 2 start delay after pump 1 startup (line 1)|other|0|999|0|s
+P|E. Other functions - Oil|Eaab07|Oil pump output configuration (values: not configurable/analogic/digital)|other|||non conf.|
+P|E. Other functions - Oil|Eaab08 Setpoint|Oil temperature setpoint (line 1)|other|||0.0|°C/°F
+P|E. Other functions - Oil|Eaab08 Differential|Oil temperature differential (line 1)|other|||0.0|°C/°F
+P|E. Other functions - Oil|Eaab08 Duty on time|Fan startup time in case of oil probe error (line 1)|other|0|9999|0|s
+P|E. Other functions - Oil|Eaab08 Duty off time|Fan shutdown time in case of oil probe error (line 1)|other|0|9999|0|s
+P|E. Other functions - Oil|Eaab09 Threshold|Common oil high temperature alarm threshold (line 1)|other|||100.0|°C/°F
+P|E. Other functions - Oil|Eaab09 Differential|Common oil high temperature alarm differential (line 1)|other|||10.0|°C/°F
+P|E. Other functions - Oil|Eaab09 Delay|Common oil high temperature alarm delay (line 1)|other|0|32767|0|s
+P|E. Other functions - Oil|Eaab10 Enable oil lev.|Enable oil level management (line 1) (values: NO/YES)|other|||NO|
+P|E. Other functions - Oil|Eaab10 Num. oil level alarms|Number of compressor alarms associated with the oil level (line 1) (values: 0...4/7)|other|||0|
+P|E. Other functions - Oil|Eaab11 Open time|Oil level valve opening time (line 1)|other|0|999|0|s
+P|E. Other functions - Oil|Eaab11 Closing time|Oil level valve closing time (line 1)|other|0|999|0|s
+P|E. Other functions - Oil|Eaab11 Puls. start delay|Delay for oil level valve pulsation at startup (line 1)|other|0|999|0|s
+P|E. Other functions - Oil|Eaab11 Max. puls. time|Maximum pulsing time of the oil level valve (line 1)|other|0|999|0|s
+P|E. Other functions - Oil|Eaab12|Type of oil level separator control: minimum level only, minimum and maximum level, with compressor status (line 1) (values: liv.min./liv.min.&max/comp. status)|other|||min. level|
+P|E. Other functions - Oil|Eaab12 Min.off valve|Minimum separator valve closing time (line 1)|other|0|999|0|s
+P|E. Other functions - Oil|Eaab12 Min.lev. delay|Minimum oil level detection delay (line 1)|other|0|999|0|s
+P|E. Other functions - Oil|Eaab13 Ton Activ.|Valve opening time during oil level reset (line 1)|other|0|999|10|s
+P|E. Other functions - Oil|Eaab13 Toff Activ.|Valve closing time during oil level reset (line 1)|other|0|999|0|s
+P|E. Other functions - Oil|Eaab13 Ton Deact.|Valve opening time with correct oil level (line 1)|other|0|999|0|s
+P|E. Other functions - Oil|Eaab13 Toff Deact.|Valve closing time with correct oil level (line 1)|other|0|999|10|min
+P|E. Other functions - Oil|Eaab14 Threshold|Oil separator differential pressure threshold (line 1)|other|||1.0|barg
+P|E. Other functions - Oil|Eaab14 Differential|Oil separator differential pressure (line 1)|other|||0.5|barg
+P|E. Other functions - Oil|Eaab14 Delay|Oil separator differential pressure delay (line 1)|other|0|99|0|s
+P|E. Other functions - Oil|Eaab16 Threshold|Oil cooler high temperature alarm threshold (line 1)|other|||100.0|°C/°F
+P|E. Other functions - Oil|Eaab16 Differential|Oil cooler high temperature alarm differential (line 1)|other|||10.0|°C/°F
+P|E. Other functions - Oil|Eaab16 Delay|Oil cooler high temperature alarm delay (line 1)|other|0|9999|0|s
+P|E. Other functions - Oil|Eaab20 Threshold|Oil cooler low temperature alarm threshold (line 1)|other|||100.0|°C/°F
+P|E. Other functions - Oil|Eaab20 Differential|Oil cooler low temperature alarm differential (line 1)|other|||10.0|°C/°F
+P|E. Other functions - Oil|Eaab20 Delay|Oil cooler low temperature alarm delay (line 1)|other|0|9999|0|s
+P|E. Other functions - Subcooling|Ebaa01 DO|Subcooling DO valve position (line 1)|other|01|18||
+P|E. Other functions - Subcooling|Ebaa01 Logic|Subcooling DO valve logic (line 1) (values: NC/NO)|other|||NO|
+P|E. Other functions - Subcooling|Ebab01 Subcooling contr.|Enable subcooling function (line 1) (values: NO/YES)|other|||NO|
+P|E. Other functions - Subcooling|Ebab01 Type|Subcooling control type (line 1) (values: Temp. Cond&Liquid/Only Liquid Temp)|other|||temp. Cond&Liquid|
+P|E. Other functions - Subcooling|Ebab01 Threshold|Threshold for subcooling activation (line 1)|other|-9999.9|9999.9|0.0|°C
+P|E. Other functions - Oil|Eeaab25 Enable Oil Pres.diff|Enable common differential oil management (values: YES/NO)|other|||NO|
+P|E. Other functions - Oil|Eeaab25 Manage oil press. with dedicated settings|With dedicated parallel compression board, use the same settings as the main board (values: YES/NO)|other|||NO|
+P|E. Other functions - Oil|Eeaab25 Manage oil press. with dedicated I/O|With dedicated parallel compression board, use the same inputs and outputs as the main board (values: YES/NO)|other|||NO|
+P|E. Other functions - Oil|Eeaa1a|Common oil receiver pressure probe position (values: U1...U10)|other||||
+P|E. Other functions - Oil|Eeaa1a Type|Common oil receiver pressure probe type (values: 0-1V/0-10V/4...20mA/0-5V)|other|||4...20mA|
+P|E. Other functions - Oil|Eeaa1a Max limit|Maximum common oil receiver pressure value (line 1)|other|||44.8|barg
+P|E. Other functions - Oil|Eeaa1a Min limit|Minimum common oil receiver pressure value (line 1)|other|||0.0|barg
+P|E. Other functions - Oil|Eeaa1a Calibrat.|Common oil receiver pressure probe calibration (line 1)|other|||0.0|barg
+P|E. Other functions - Discharge temp.|Ecaa01|Discharge temperature probe position, compressor 1 (line 1) (values: U1...U10)|other|||B1|
+P|E. Other functions - Discharge temp.|Ecaa01 Type|Discharge temperature probe type, compressor 1 (line 1) (values: NTC/PT1000/0-1V/0-10V/4...20 mA/0-5V/HTNTC)|other|||4...20mA|
+P|E. Other functions - Discharge temp.|Ecaa01 Max limit|Maximum discharge temperature value, compressor 1 (line 1)|other|||30.0|barg
+P|E. Other functions - Discharge temp.|Ecaa01 Min limit|Minimum discharge temperature value, compressor 1 (line 1)|other|||0.0|barg
+P|E. Other functions - Discharge temp.|Ecaa01 Calibrat.|Discharge temperature probe calibration, compressor 1 (line 1)|other|||0.0|barg
+P|E. Other functions - Economizer|Ecaa12 DO|Compressor 6 economizer valve DO position (line 1); same pattern for compressors 1-5|other|01|18||
+P|E. Other functions - Economizer|Ecaa12 Logic|Compressor 6 economizer valve DO logic (line 1) (values: NC/NO)|other|||NO|
+P|E. Other functions - Economizer|Ecab04 Economizer|Enable economizer function (line 1) (values: NO/YES)|other|||NO|
+P|E. Other functions - Economizer|Ecab04 Comp.Power Thresh.|Capacity percentage threshold for economizer activation (line 1)|other|0|100|0|%
+P|E. Other functions - Economizer|Ecab04 Cond.Temp.Thresh.|Condensing temperature threshold for economizer activation (line 1)|other|-999.9|999.9|0.0|°C
+P|E. Other functions - Economizer|Ecab04 Discharge Temp.Thresh.|Discharge temperature threshold for economizer activation (line 1)|other|-999.9|999.9|0.0|°C
+P|E. Other functions - Liquid injection|Edaa01|Discharge temperature probe position, compressor 1 (line 1), liquid injection (values: U1...U10)|other|||B1|
+P|E. Other functions - Liquid injection|Edaa01 Type|Discharge temperature probe type, compressor 1 (line 1) (values: NTC/PT1000/0-1V/0-10V/4...20 mA/0-5V/HTNTC)|other|||4...20mA|
+P|E. Other functions - Liquid injection|Edaa01 Max limit|Discharge temperature maximum value, compressor 1 (line 1)|other|||30.0|barg
+P|E. Other functions - Liquid injection|Edaa01 Min limit|Discharge temperature minimum value, compressor 1 (line 1)|other|||0.0|barg
+P|E. Other functions - Liquid injection|Edaa01 Calibration|Discharge temperature probe calibration, compressor 1 (line 1)|probe_calibration|||0.0|barg
+P|E. Other functions - Liquid injection|Edaa12 DO|Compressor 6 liquid injection valve DO position (line 1); same pattern for compressors 1-5|other|01|18||
+P|E. Other functions - Liquid injection|Edaa12 Logic|Compressor 6 injection valve DO logic (line 1) (values: NC/NO)|other|||NO|
+P|E. Other functions - Liquid injection|Edab01 Liquid inj.|Enable liquid injection function (line 1) (values: Disabled/Enabled)|other|||Disabled|
+P|E. Other functions - Liquid injection|Edab01 Threshold|Liquid injection setpoint (line 1)|other|||70.0|°C
+P|E. Other functions - Liquid injection|Edab01 Differential|Liquid injection differential (line 1)|other|||5.0|
+P|E. Other functions - Heat recovery|Eeaa02 DI|Digital input to activate heat reclaim (values: 01...18, U1...U10)|other||||
+P|E. Other functions - Heat recovery|Eeaa02 Logic|Logic HR DI (values: NC/NO)|other|||NO|
+P|E. Other functions - Heat recovery|Eeaa05 AI|AI HR external signal (HR request) position (values: U1...U10)|other||||
+P|E. Other functions - Heat recovery|Eeaa05 Probe Type|HR external signal probe type (values: 0-1V/0-10V/4-20mA/0-5V)|other|||0-10V|
+P|E. Other functions - Heat recovery|Eeaa05 Upper value|Upper value HR external signal|other|0.0|100.0|100|%
+P|E. Other functions - Heat recovery|Eeaa05 Lower value|Lower value HR external signal|other|0.0|100.0|0|%
+P|E. Other functions - Heat recovery|Eeaa05 Calibration|Calibration HR external signal|probe_calibration|0.0|100.0|0|%
+P|E. Other functions - Heat recovery|Eeaa06 DO|DO heat reclaim out position|other|01|18||
+P|E. Other functions - Heat recovery|Eeaa06 Logic|Logic HR DO (values: NC/NO)|other|||NO|
+P|E. Other functions - Heat recovery|Eeaa09 AO|AO heat reclaim water pump position|other|01|06|0|
+P|E. Other functions - Heat recovery|Eeab01 HR1|Enable heat reclaim 1 (values: YES/NO)|other|||No|
+P|E. Other functions - Heat recovery|Eeab01 HR2|Enable heat reclaim 2 (values: YES/NO)|other|||No|
+P|E. Other functions - Heat recovery|Eeab01 Contribution|Composition of total heat reclaim request (values: None/Solo RC1/Solo RC2/RC1+RC2)|other|||HR1 only|
+P|E. Other functions - Heat recovery|Eeab02 Gas cooler pressure lower limit|Gas cooler lower limit admitted to activate heat reclaim|other|||40.0|barg
+P|E. Other functions - Heat recovery|Eeab02 Min toff HR1|Minimum time off between 2 activations heat reclaim 1|other|||30|min
+P|E. Other functions - Heat recovery|Eeab02 Min toff HR2|Minimum time off between 2 activations heat reclaim 2|other|||30|min
+P|E. Other functions - Heat recovery|Eeab04|Disable floating condensing by heat reclaim (values: YES/NO)|other|||No|
+P|E. Other functions - Heat recovery|Eeab05 By scheduler|Enable heat reclaim activation by scheduler (values: YES/NO)|other|||No|
+P|E. Other functions - Heat recovery|Eeab05 Independent from closing|Heat reclaim activation independent from the closing period (values: YES/NO)|other|||No|
+P|E. Other functions - Heat recovery|Eeab07 HR1 Regulation type|Type of regulation of first heat reclaim (values: External Signal/Temperature/Digital Input)|other|||Temperat.|
+P|E. Other functions - Heat recovery|Eeab07 Setpoint|Setpoint if HR1 is regulated by temperature|other|||55|°C/°F
+P|E. Other functions - Heat recovery|Eeab07 Kp|Kp if HR1 is regulated by temperature|other|||1|%/°C
+P|E. Other functions - Heat recovery|Eeab07 Integral time|Integral time if HR1 is regulated by temperature|other|||200|s
+P|E. Other functions - Heat recovery|Eeab08 HR1 Valve type|Type of valve of first heat reclaim (values: ON/OFF; 0-10V)|other|||ON/OFF|
+P|E. Other functions - Heat recovery|Eeab08 Activation thr.|Threshold to activate valve output HR1|other|||10.0|%
+P|E. Other functions - Heat recovery|Eeab08 De-activat thr.|Threshold to de-activate valve output HR1|other|||5.0|%
+P|E. Other functions - Heat recovery|Eeab08 Activation delay|Delay to activate valve output HR1|other|||30|s
+P|E. Other functions - Heat recovery|Eeab09 En. Pump|Enable pump of first heat reclaim (values: YES/NO)|other|||No|
+P|E. Other functions - Heat recovery|Eeab09 Pump type|Selection of pump type of first heat reclaim (values: Modulating/ON-OFF)|other||||
+P|E. Other functions - Heat recovery|Eeab09 Pump delay off|Delay to switch off pump HR1|other|||0|s
+P|E. Other functions - Heat recovery|Eeab10|Pump regulation type of first heat reclaim (values: HR request/Diff temperature)|other|||HR request|
+P|E. Other functions - Heat recovery|Eeab10 On threshold|Threshold to activate pump output HR1|other|||5.0|%
+P|E. Other functions - Heat recovery|Eeab10 Off threshold|Threshold to deactivate pump output HR1|other|||0.0|%
+P|E. Other functions - Heat recovery|Eeab11 Setpoint|Setpoint if HR1 pump is regulated by temperature|other|||55|°C/°F
+P|E. Other functions - Heat recovery|Eeab11 Kp|Kp if HR1 pump is regulated by temperature|other|||1|%/°C
+P|E. Other functions - Heat recovery|Eeab11 Integral time|Integral time if HR1 pump is regulated by temperature|other|||120|s
+P|E. Other functions - Heat recovery|Eeab13|HR1 enable multiple measurements of temperature probe (filter) (values: YES/NO)|other|||No|
+P|E. Other functions - Heat recovery|Eeab13 Number of samples|Number of samples|other|1|200||
+P|E. Other functions - Heat recovery|Eeab14 Max water temp.|Maximum water temperature alarm threshold|other|||85|°C/°F
+P|E. Other functions - Heat recovery|Eeab14 Differential|Differential for maximum water temperature alarm threshold|other|||5|°C/°F
+P|E. Other functions - Heat recovery|Eeab15...Eeab21|HR2 regulation (setpoint 40 °C, Kp 1, integral 200 s), valve type and thresholds, pump (setpoint 55 °C), probe filter and max water temperature alarm (85 °C): same layout as HR1|other||||
+P|E. Other functions - Heat recovery|Eeab25|Actions on HPV valve and gas cooler fan setpoints during heat reclaim: type of HPV setpoint increment (values: Simultaneous/Sequential mode with Threshold)|other|||Simultan. Mode|
+P|E. Other functions - Heat recovery|Eeab25 Wait time to act|Delay to start HPV setpoint increment|other|||120|s
+P|E. Other functions - Heat recovery|Eeab26 En. GasCool.bypass|Enable gas cooler bypass (values: YES/NO)|other|||No|
+P|E. Other functions - Heat recovery|Eeab26 Bypass valve type|Gas cooler bypass 3-way valve type (values: 0-10/ON-OFF)|other|||0/10|V
+P|E. Other functions - Heat recovery|Eeab26 Valve mode|Bypass valve mode (values: Modulating/ON-OFF)|other|||ON/OFF|
+P|E. Other functions - Heat recovery|Eeab26 Eval. time to byp.|Evaluation time to start gas cooler bypass|other|||30|s
+P|E. Other functions - Heat recovery|Eeab26 Max receiver press.|Max receiver pressure to allow bypass|other|||60.0|barg
+P|E. Other functions - Heat recovery|Eeab28 HPV setp. min%|Min. HPV setpoint with heat reclaim total request at upper set threshold|other|||75.0|barg
+P|E. Other functions - Heat recovery|Eeab28 HPV setp. 100%|Max. HPV setpoint with heat reclaim total request equal to 100%|other|||85.0|barg
+P|E. Other functions - Heat recovery|Eeab28 Time to min setp.|Time to reach minimum setpoint|other|||60|s
+P|E. Other functions - Heat recovery|Eeab28 Incr. step|Value of incremental step between setpoint min% and setpoint 100%|other|||0.5|barg
+P|E. Other functions - Heat recovery|Eeab28 Wait time|Time each step|other|||60|s
+P|E. Other functions - Heat recovery|Eeab29 GC fans incr. step|Value of gas cooler incremental step|other|||1.0|°C/°F
+P|E. Other functions - Heat recovery|Eeab29 GC fans wait time|Time each step|other|||60|s
+P|E. Other functions - Heat recovery|Eeab29 GC fans max offset|Gas cooler maximum offset|other|||5.0|°C/°F
+P|E. Other functions - Heat recovery|Eeab29 GC fans min HR request|Minimum HR total request to start gas cooler action|other|||30.0|%
+P|E. Other functions - Heat recovery|Eeab29 GC fans diff OFF|Differential to decrease gas cooler action|other|||5.0|%
+P|E. Other functions - Heat recovery|Eeab30 HPV offset decrease|Time to decrease total HPV offset|other|||240|s
+P|E. Other functions - Heat recovery|Eeab30 GC offset decrease|Time to decrease total gas cooler offset|other|||120|s
+P|E. Other functions - Heat recovery|Eeab30 Max t.close byp.|Time to close bypass valve|other|||120|s
+P|E. Other functions - Heat recovery|Efa05 Min HR request|Minimum heat reclaim request (heat reclaim with generic stage function)|other|||30.0|%
+P|E. Other functions - Heat recovery|Efa05 Diff OFF|Heat reclaim request differential OFF|other|||5.0|%
+P|E. Other functions - Generic functions|Efa05|Enable generic stage functions 1...5 (values: disable/enable)|other|||disable|
+P|E. Other functions - Generic functions|Efa06|Regulation variable and mode (direct/reverse) for stage 1 generic function (values: direct/reverse)|other|||direct|
+P|E. Other functions - Generic functions|Efa07|Enabling variable and description for stage 1 generic function (values: skip/change)|other|||skip|
+P|E. Other functions - Generic functions|Efa08 Setpoint|Setpoint stage 1 generic function|other|||0.0|°C
+P|E. Other functions - Generic functions|Efa08 Differential|Stage 1 generic function differential|other|||0.0|°C
+P|E. Other functions - Generic functions|Efa09 High alarm|High alarm enable, threshold (0.0 °C), delay (0 s, 0...9999) and type (Normal/Serious) for stage 1 generic function (values: disable/enable)|other|||disable|
+P|E. Other functions - Generic functions|Efa09 Low alarm|Low alarm enable, threshold (0.0 °C), delay (0 s, 0...9999) and type (Normal/Serious) for stage 1 generic function (values: disable/enable)|other|||disable|
+P|E. Other functions - Generic functions|Efb05|Enable generic modulating functions 1 and 2 (values: disable/enable)|other|||disable|
+P|E. Other functions - Generic functions|Efb06|Regulation variable and mode (direct/reverse) for generic modulating function 1 (values: Direct/Reverse)|other|||direct|
+P|E. Other functions - Generic functions|Efb08 Setpoint|Setpoint for generic modulating function 1|other|||0.0|°C
+P|E. Other functions - Generic functions|Efb08 Differential|Differential for generic modulating function 1|other|||0.0|°C
+P|E. Other functions - Generic functions|Efb09|High alarm enable, threshold, delay and type for generic modulating function 1 (values: disable/enable)|other|||disable|
+P|E. Other functions - Generic functions|Efb20|Low alarm enable, threshold, delay and type for generic modulating function 1 (values: disable/enable)|other|||disable|
+P|E. Other functions - Generic functions|Efb10 Out upper limit|Output upper limit for generic modulating function 1|other|0|100|100.0|%
+P|E. Other functions - Generic functions|Efb10 Out lower limit|Output lower limit for generic modulating function 1|other|0|100|0.0|%
+P|E. Other functions - Generic functions|Efb10 Cut-off enable|Enable cut-off function for generic modulating function 1 (differential and hysteresis 0.0 °C) (values: NO/YES)|other|||NO|
+P|E. Other functions - Generic functions|Efb15|Output limits and cut-off for generic modulating function 2 (same as function 1)|other||||
+P|E. Other functions - Generic functions|Efc05|Enable generic alarm functions 1 and 2 (values: disable/Enable)|other|||disable|
+P|E. Other functions - Generic functions|Efc06|Monitored variable, enabling variable and description for generic alarm function 1 (values: Skip/Change)|other|||Skip|
+P|E. Other functions - Generic functions|Efc07|Priority type for generic alarm function 1 (values: Normal/Serious)|other|||Normal|
+P|E. Other functions - Generic functions|Efc07 Delay|Delay for generic alarm function 1|other|0|9999|0|s
+P|E. Other functions - Generic functions|Efd05|Enable generic scheduler function (values: disable/enable)|other|||disable|
+P|E. Other functions - Generic functions|Efd05 Connected to common scheduler|Generic scheduler with the same days and special periods (values: NO/YES)|other|||NO|
+P|E. Other functions - Generic functions|Efd07|Generic scheduler time bands TB1...TB4 per day; change action and copy to other days|other||||
+P|E. Other functions - Generic I/O|Efe05|Generic analog input A unit of measure selection (values: °C/°F/barg/psig/%/ppm)|other|||°C|
+P|E. Other functions - Generic I/O|Efe06|Generic probe A position (values: U1...U10)|other|||B1|
+P|E. Other functions - Generic I/O|Efe06 Type|Generic probe A type|other|||4...20 mA|
+P|E. Other functions - Generic I/O|Efe06 Max limit|Generic probe A maximum limit|other|||30.0|barg
+P|E. Other functions - Generic I/O|Efe06 Min limit|Generic probe A minimum limit|other|||0.0|barg
+P|E. Other functions - Generic I/O|Efe06 Calibration|Generic probe A calibration|probe_calibration|||0.0|barg
+P|E. Other functions - Generic I/O|Efe21 DO|Generic stage 1 DO position|other|01|18||
+P|E. Other functions - Generic I/O|Efe21 Logic|Logic of generic stage 1 DO (values: NC/NO)|other|||NO|
+P|E. Other functions - Generic I/O|Efe29|Generic modulating 1 AO position|other|01|06|0|
+P|E. Other functions - ChillBooster|Egaa01 DI|ChillBooster fault DI position (line 1) (values: 01...18, U1...U10)|other||||
+P|E. Other functions - ChillBooster|Egaa01 Logic|ChillBooster fault DI logic (line 1) (values: NC/NO)|other|||NC|
+P|E. Other functions - ChillBooster|Egaa02 DO|ChillBooster DO position (line 1)|other|01|18||
+P|E. Other functions - ChillBooster|Egaa02 Logic|ChillBooster DO logic (line 1) (values: NC/NO)|other|||NO|
+P|E. Other functions - ChillBooster|Egab01 Device present|Enable ChillBooster function (line 1) (values: NO/YES)|other|||NO|
+P|E. Other functions - ChillBooster|Egab01 Deactivation|Fan capacity under which the ChillBooster is deactivated (line 1)|other|0|100|95|%
+P|E. Other functions - ChillBooster|Egab02 Before activ.|Minimum time for fans at maximum capacity before ChillBooster activation (line 1)|other|0|300|5|min
+P|E. Other functions - ChillBooster|Egab02 Ext.temp thresh|External temperature threshold for ChillBooster activation (line 1)|other|||30.0|°C
+P|E. Other functions - ChillBooster|Egab03 Sanitary proc.|Enable sanitary procedure (line 1) (values: disable/Enable)|other|||Disable|
+P|E. Other functions - ChillBooster|Egab03 Start|Sanitary procedure starting time (line 1)|other|||00:00|
+P|E. Other functions - ChillBooster|Egab03 Duration|Sanitary procedure duration (line 1)|other|0|30|0|min
+P|E. Other functions - ChillBooster|Egab03 Ext.temp thresh|External temperature threshold for sanitary procedure activation (line 1)|other|||5.0|°C
+P|E. Other functions - ChillBooster|Egab04 Maint. req. after|ChillBooster maximum operating time before maintenance request (line 1)|other|0|999|200|h
+P|E. Other functions - ChillBooster|Egab04 Maint time reset|Reset ChillBooster operating time (line 1) (values: NO/YES)|other|||NO|
+P|E. Other functions - Line synchronisation|Ehb01|Avoid simultaneous compressor start pulses between lines (values: NO/YES)|other|||NO|
+P|E. Other functions - Line synchronisation|Ehb01 Delay|Delay between compressor starts on different lines|other|0|999|0|s
+P|E. Other functions - Line synchronisation|Ehb03|Force line 2 compressors OFF on line 1 compressor fault (values: NO/YES)|other|||NO|
+P|E. Other functions - Line synchronisation|Ehb03 Delay|Delay forcing OFF line 2 compressors on line 1 fault|other|0|999|0|s
+P|E. Other functions - Line synchronisation|Ehb04|Activate line 1 compressors when line 2 compressors switch on (values: NO/YES)|other|||NO|
+P|E. Other functions - Line synchronisation|Ehb04 Delay|Delay forcing ON line 1 compressors when line 2 compressors switch on|other|0|999|30|s
+P|E. Other functions - Line synchronisation|Ehb04 Force off L2 comps for L1 off|Force line 2 compressors OFF when line 1 is off (values: NO/YES)|other|||NO|
+P|E. Other functions - Line synchronisation|Ehb05|Enable line 1 activation for DSS only when suction pressure is greater than a minimum threshold (values: NO/YES)|other|||NO|
+P|E. Other functions - Line synchronisation|Ehb05 Threshold|Minimum threshold for line 1 activation for DSS|other||||
+P|E. Other functions - Line synchronisation|Ehb06|Enable pump down with at least one LT compressor active (values: NO/YES)|other|||NO|
+P|E. Other functions - Line synchronisation|Ehb06 Threshold|Pump down threshold|other|||1.5|barg
+P|E. Other functions - HPV/RPRV valves|Eia01|RPRV tank (receiver) pressure probe position (values: U1...U10)|other||||
+P|E. Other functions - HPV/RPRV valves|Eia01 Type|RPRV tank pressure probe type|other|||4...20 mA|
+P|E. Other functions - HPV/RPRV valves|Eia01 Max limit|RPRV tank pressure probe maximum value|other|||60.0|barg
+P|E. Other functions - HPV/RPRV valves|Eia01 Min limit|RPRV tank pressure minimum value|other|||0.0|barg
+P|E. Other functions - HPV/RPRV valves|Eia01 Calibration|RPRV tank pressure probe calibration|probe_calibration|||0.0|barg
+P|E. Other functions - HPV/RPRV valves|Eia04 DI|HPV alarm digital input position (values: 01...18, U1...U10)|other||||
+P|E. Other functions - HPV/RPRV valves|Eia04 Logic|HPV alarm digital input logic (values: NC/NO)|other|||NC|
+P|E. Other functions - HPV/RPRV valves|Eia06|HPV valve analog output position|other|01|06|0|
+P|E. Other functions - HPV/RPRV valves|Eia08 DO Line relay|DO position parallel compressor|other|01|18||
+P|E. Other functions - HPV/RPRV valves|Eia08 Logic|Logic parallel compressor DO (values: NC/NA)|other|||NA|
+P|E. Other functions - HPV/RPRV valves|Eia15 DI|Digital input on/off parallel compressor (values: 01...18, U1...U10)|other||||
+P|E. Other functions - HPV/RPRV valves|Eia15 Logic|Logic parallel compressor DI (values: NC/NA)|other|||NA|
+P|E. Other functions - HPV/RPRV valves|Eib01|Enable HPV valve management (transcritical operation mode) (values: NO/YES)|other|||NO|
+P|E. Other functions - HPV/RPRV valves|Eib01 Algorithm selection|Algorithm type to apply to the calculation of the pressure setpoint (values: optimiz./custom)|other|||optimiz.|
+P|E. Other functions - HPV/RPRV valves|Eib02 When OFF|Minimum opening of the HPV valve with the unit OFF|other|0.0|100.0|0|%
+P|E. Other functions - HPV/RPRV valves|Eib02 During ON|Minimum opening of the HPV valve with the unit ON|other|0.0|100.0|0|%
+P|E. Other functions - HPV/RPRV valves|Eib02 Max HPV valve opening|Maximum opening of the HPV valve|other|0.0|100.0|0|%
+P|E. Other functions - HPV/RPRV valves|Eib02 Max delta|Maximum variation per second allowed for the HPV valve output|other|0.0|100.0|0|%
+P|E. Other functions - HPV/RPRV valves|Eib03 Pre-positioning|Opening of the HPV valve at start-up during pre-positioning|other|0.0|100.0|0|%
+P|E. Other functions - HPV/RPRV valves|Eib03 Prepos. time|Pre-positioning duration|other|0|9999|0|s
+P|E. Other functions - HPV/RPRV valves|Eib05 P100%|Upper pressure limit (HPV setpoint graph, see mask Eib04)|other|||109.0|barg
+P|E. Other functions - HPV/RPRV valves|Eib05 Pmax|Pressure for defining the upper proportional zone|other|||104.0|barg
+P|E. Other functions - HPV/RPRV valves|Eib05 Pcritic|Optimal pressure calculated at the passage temperature between the intermediate zone and transcritical zone|other|||76.8|barg
+P|E. Other functions - HPV/RPRV valves|Eib05 T12|Limit temperature between the transcritical zone and intermediate zone|other|||31.0|°C
+P|E. Other functions - HPV/RPRV valves|Eib05 T23|Temperature limit between the intermediate zone and subcritical zone|other|||20.0|°C
+P|E. Other functions - HPV/RPRV valves|Eib05 Tmin|Temperature for defining the lower proportional zone|other|||6.0|°C
+P|E. Other functions - HPV/RPRV valves|Eib06 T100%|Temperature for defining the complete opening zone of the valve|other|||-10.0|°C
+P|E. Other functions - HPV/RPRV valves|Eib06 Delta|Subcooling for optimized regulation|other|||3.0|°C
+P|E. Other functions - HPV/RPRV valves|Eib06 Coeff.1|Coefficient for determining the customized line|other|-999.9|999.9|2.5|
+P|E. Other functions - HPV/RPRV valves|Eib07 P1|Proportional gain for the PI regulation of the HPV valve|other|0|100|5|%/barg
+P|E. Other functions - HPV/RPRV valves|Eib07 I1|Integral time for the PI regulation of the HPV valve|other|0|9999|60|s
+P|E. Other functions - HPV/RPRV valves|Eib07 PHR|Proportional gain for the PI regulation of the HPV valve with heat recovery|other|0|100|5|%/barg
+P|E. Other functions - HPV/RPRV valves|Eib07 IHR|Integral time for the PI regulation of the HPV valve with heat recovery|other|0|9999|60|s
+P|E. Other functions - HPV/RPRV valves|Eib08|Enable filter action on the HPV setpoint (values: NO/YES)|other|||NO|
+P|E. Other functions - HPV/RPRV valves|Eib08 Number of samples|Number of samples|other|0|99|5|
+P|E. Other functions - HPV/RPRV valves|Eib09|Enable management of the HPV valve during heat recovery activation (values: NO/YES)|other|||NO|
+P|E. Other functions - HPV/RPRV valves|Eib09 HR setp.|Setpoint regulation of the HPV valve during heat recovery|other|||90.0|barg
+P|E. Other functions - HPV/RPRV valves|Eib09 Post HR Dt|Time scale for the setpoint reset procedure after heat recovery|other|0|999|0.1|s
+P|E. Other functions - HPV/RPRV valves|Eib09 Post HR DP|Pressure scale for the setpoint reset procedure after heat recovery|other|||1.0|barg
+P|E. Other functions - HPV/RPRV valves|Eib10|HPV valve safety position|other|0.0|100.0|50.0|%
+P|E. Other functions - HPV/RPRV valves|Eib11|Offset applied to the external temperature in the event of gas cooler pressure probe error|other|||0.0|°C
+P|E. Other functions - HPV/RPRV valves|Eib12|Enable HPV valve safety procedure from tank (receiver) pressure (values: NO/YES)|other|||NO|
+P|E. Other functions - HPV/RPRV valves|Eib13 High tank pressure threshold|High tank pressure threshold|other|||40.0|barg
+P|E. Other functions - HPV/RPRV valves|Eib13 Max tank pressure|Maximum tank pressure allowed|other|||45.0|barg
+P|E. Other functions - HPV/RPRV valves|Eib13 HPV set.incr.|Maximum offset added to the HPV setpoint when tank pressure exceeds the high threshold|other|||10.0|barg
+P|E. Other functions - HPV/RPRV valves|Eib14 Low tank pressure threshold|Low tank pressure threshold|other|||32.0|barg
+P|E. Other functions - HPV/RPRV valves|Eib14 Min tank pressure|Minimum tank pressure allowed|other|||27.0|barg
+P|E. Other functions - HPV/RPRV valves|Eib14 HPV set.decr.|Maximum offset subtracted from the HPV setpoint when tank pressure goes below the low threshold|other|||10.0|barg
+P|E. Other functions - HPV/RPRV valves|Eib15 Force close with comp OFF|Enable HPV valve closure when all compressors on line 1 are off (values: NO/YES)|other|||NO|
+P|E. Other functions - HPV/RPRV valves|Eib15 Delay|HPV valve closure delay when all compressors on line 1 are off|other|0|999|10|s
+P|E. Other functions - HPV/RPRV valves|Eib16|Enable regulation of the gas cooler in the subcritical zone (values: NO/YES)|other|||NO|
+P|E. Other functions - HPV/RPRV valves|Eib17 Enable|Enable warning when gas cooler pressure is too far from the setpoint for the set time (values: NO/YES)|other|||NO|
+P|E. Other functions - HPV/RPRV valves|Eib17 Delta|Difference between gas cooler pressure and setpoint that generates the warning|other|||30.0|barg
+P|E. Other functions - HPV/RPRV valves|Eib17 Delay|Delay time before generating the warning|other|0|999|30|s
+P|E. Other functions - HPV/RPRV valves|Eib18|Enable RPRV valve management (values: NO/YES)|other|||NO|
+P|E. Other functions - HPV/RPRV valves|Eib19 When ON|Minimum opening of the RPRV valve with the unit ON|other|0.0|100.0|10.0|%
+P|E. Other functions - HPV/RPRV valves|Eib19 During OFF|Minimum opening of the RPRV valve with the unit OFF|other|0.0|100.0|10.0|%
+P|E. Other functions - HPV/RPRV valves|Eib20 Pre-positioning|Opening of the RPRV valve at start-up during pre-positioning|other|0.0|100.0|50.0|%
+P|E. Other functions - HPV/RPRV valves|Eib20 Prepos. time|RPRV pre-positioning duration|other|0|9999|5|s
+P|E. Other functions - HPV/RPRV valves|Eib21 Max RPRV valve opening|Maximum opening of the RPRV valve|other|0.0|100.0|100.0|%
+P|E. Other functions - HPV/RPRV valves|Eib21 Max delta|Maximum variation allowed for the RPRV valve output|other|0.0|100.0|10.0|%
+P|E. Other functions - HPV/RPRV valves|Eib22 CO2 rec. pressure setpoint|Regulation setpoint for the pressure of the CO2 receiver|other|||35.0|barg
+P|E. Other functions - HPV/RPRV valves|Eib22 Gain|Proportional gain for the PI regulation of the RPRV valve|other|0|100|20|%/barg
+P|E. Other functions - HPV/RPRV valves|Eib22 Int time|Integral time for the PI regulation of the RPRV valve|other|0|9999|50|s
+P|E. Other functions - HPV/RPRV valves|Eib23|RPRV valve safety position|other|0.0|100.0|50.0|%
+P|E. Other functions - HPV/RPRV valves|Eib24 Force close with comp OFF|Enable RPRV valve closure when all compressors on line 1 are off (values: NO/YES)|other|||NO|
+P|E. Other functions - HPV/RPRV valves|Eib24 Delay|RPRV valve closure delay when all compressors on line 1 are off|other|0|999|10|s
+P|E. Other functions - HPV/RPRV valves|Eib25 Threshold|Receiver high pressure alarm threshold|other|||45.0|barg
+P|E. Other functions - HPV/RPRV valves|Eib25 Diff.|Receiver high pressure alarm differential|other|||5.0|barg
+P|E. Other functions - HPV/RPRV valves|Eib25 Delay|Receiver high pressure alarm delay|other|0|9999|30|s
+P|E. Other functions - HPV/RPRV valves|Eib25 Reset|Receiver high pressure alarm reset type (values: manual/auto)|other|||manual|
+P|E. Other functions - HPV/RPRV valves|Eib25 Switch-off comp.|Enable compressor shutdown when high pressure receiver alarm occurs (values: NO/YES)|other|||NO|
+P|E. Other functions - HPV/RPRV valves|Eib27|Enable parallel compressor (values: YES/NO)|other|||NO|
+P|E. Other functions - HPV/RPRV valves|Eib28 RPRV opening|RPRV opening to allow parallel compressor|other|||30|%
+P|E. Other functions - HPV/RPRV valves|Eib28 Delay|Delay on parallel compressor activation|other|0|999|10|s
+P|E. Other functions - HPV/RPRV valves|Eib28 Min g.c.temp.|Minimum gas cooler temperature to allow parallel compressor|other|||15|°C/°F
+P|E. Other functions - HPV/RPRV valves|Eib31|Receiver pressure threshold for the gas cooler when heat reclaim is ON; time and allowed variation|other||||
+P|E. Other functions - HPV/RPRV valves|Eib32 Max. HPV valve opening|HPV valve maximum opening percentage|other|0.0|100.0|0|%
+P|E. Other functions - HPV/RPRV valves|Eib32 Max. delta|HPV valve maximum variation per second|other|0.0|100.0|0|%
+P|E. Other functions - HPV/RPRV valves|Eib35 Min on time|Parallel compressor by inverter: minimum ON time|other|||30|s
+P|E. Other functions - HPV/RPRV valves|Eib35 Min off time|Parallel compressor by inverter: minimum OFF time|other|||30|s
+P|E. Other functions - HPV/RPRV valves|Eib35 Min time to start same compressor|Parallel compressor by inverter: minimum time to start same compressor|other|||60|s
+P|E. Other functions - HPV/RPRV valves|Eib40 RPRV offset|Increment of RPRV setpoint during parallel compressor regulation|other|||2|barg
+P|E. Other functions - HPV/RPRV valves|Eib40 ON rising time|Rising time of RPRV setpoint|other|||0|s
+P|E. Other functions - HPV/RPRV valves|Eib40 OFF falling time|Falling time of RPRV setpoint|other|||20|s
+P|E. Other functions - EVD driver|Eic01 HPV Valve|Enable EVD management of HPV valve (values: enable/disable)|other|||enable|
+P|E. Other functions - EVD driver|Eic01 RPRV Valve|Enable EVD management of RPRV valve (values: enable/disable)|other|||enable|
+P|E. Other functions - EVD driver|Eic01 EVD address|Driver address managed in FBUS from pRack|other|0|207|198|
+P|E. Other functions - EVD driver|Eic01 Valves routing|Valve type driver association (values: Single A->HPV/Single A->RPRV/Twin A->RPRV B->HPV/Twin A->HPV B->RPRV)|other||||
+P|E. Other functions - EVD driver|Eic02 HPV valve type|HPV valve type (values: CAREL EXV/CUSTOM/Danfoss CCMT/Danfoss ICMTS (0-10V))|other|||CAREL EXV|
+P|E. Other functions - EVD driver|Eic02 RPRV valve type|RPRV valve type (values: CAREL EXV/CUSTOM/Danfoss ETS 400, 250, 100B, 50B, 12.5-25B/...)|other|||CAREL EXV|
+P|E. Other functions - EVD driver|Eic03 Min. steps|HPV valve minimum step number|other|0|9999|50|step
+P|E. Other functions - EVD driver|Eic03 Max. steps|HPV valve maximum step number|other|0|9999|480|step
+P|E. Other functions - EVD driver|Eic03 Closing steps|HPV valve closing steps|other|0|9999|500|step
+P|E. Other functions - EVD driver|Eic03 Nom. step rate|HPV valve nominal speed|other|1|2000|50|step/s
+P|E. Other functions - EVD driver|Eic03 Move current|HPV valve nominal current|other|0|800|450|mA
+P|E. Other functions - EVD driver|Eic03 Holding current|HPV valve holding current|other|0|250|100|mA
+P|E. Other functions - EVD driver|Eic04 Duty cycle|HPV valve duty cycle|other|0|100|30|%
+P|E. Other functions - EVD driver|Eic04 Opening synchro|HPV opening position synchronization (values: YES/NO)|other|||YES|
+P|E. Other functions - EVD driver|Eic04 Closing synchro|HPV closing position synchronization (values: YES/NO)|other|||YES|
+P|E. Other functions - EVD driver|Eic04 Em. closing speed|HPV valve emergency closing speed|other|1|2000|150|step/s
+P|E. Other functions - EVD driver|Eic05...Eic06|RPRV valve stepper settings (min 50, max 480, closing 500 steps, 50 step/s, 450/100 mA, duty 30 %, synchronization YES, emergency closing 150 step/s): same layout as HPV valve|other||||
+P|E. Other functions - Line 2|Eaba04...Egbb01|Line 2 other functions (oil, subcooling, discharge temperature, economizer, liquid injection, heat recovery DI, ChillBooster): same parameters and defaults as line 1|other||||
+P|F. Settings|Faaa01 Summer/Winter|Enable summer/winter management (values: NO/YES)|other|||NO|
+P|F. Settings|Faaa01 Special days|Enable special days management (values: NO/YES)|other|||NO|
+P|F. Settings|Faaa01 Closing per.|Enable closing period management (values: NO/YES)|other|||NO|
+P|F. Settings|Faaa02|Summer start / end date (values: 01 JAN...31 DEC)|other||||
+P|F. Settings|Faaa03...Faaa04|Special day 1...10 dates (values: 01 JAN...31 DEC)|other||||
+P|F. Settings|Faaa05|Closing periods P1...P5 start / end dates (values: 01 JAN...31 DEC)|other||||
+P|F. Settings|Faab01|Date format (values: DD/MM/YY / MM/DD/YY / YY/MM/DD)|other|||DD/MM/YY|
+P|F. Settings|Faab05|Enable daylight savings time (values: disable/enable)|other|||disable|
+P|F. Settings|Faab05 Transition time|Daylight savings offset time|other|0|240|60|min
+P|F. Settings|Fb01|Current language|other|||english|
+P|F. Settings|Fb02|Disable the change language screen at startup (values: NO/YES)|other|||YES|
+P|F. Settings|Fb02 Countdown|Starting value for countdown, change language screen active|other|0|60|60|s
+P|F. Settings|Fb03|Main screen selection (values: Line 1/Line 2/Double suction/Double cond.)|other|||Line 1|
+P|F. Settings|Fb04 Probes configuration|Enable main screen configuration of probes and values displayed (values: configure/don't configure)|other|||don't configure|
+P|F. Settings|Fb04 Info configuration|Enable main screen configuration of icons displayed (values: configure/don't configure)|other|||don't configure|
+P|F. Settings|Fb05|Main screen values (L1 suction, L2 suction, gas cooler outlet temperature, gas cooler pressure) for double lines and GC configuration at start-up (values: main probes available)|other||||
+P|F. Settings|Fb09...Fb10|Main screen activation status values (L1 compressors, L2 compressors, L1 fans, HPV) (values: main status available)|other||||
+P|F. Settings|Fca01 Address|Address of the supervisory system (line 1)|network_address|0|207|196|
+P|F. Settings|Fca01 Protocol|Supervisor communication protocol (line 1) (values: CAREL SLAVE LOCAL/CAREL SLAVE REMOTE/MODBUS SLAVE/pRACK MANAGER/CAREL SLAVE GSM)|other|||Carel slave local|
+P|F. Settings|Fca01 Baudrate|Supervisor communication baud rate (line 1)|baud_rate|1200|19200|19200|
+P|F. Settings|Fd01|Insert password|password|0|9999|0000|
+P|F. Settings|Fd02|Logout (values: NO/YES)|other|||NO|
+P|F. Settings|Fd03 User|User password|password|0|9999|0000|
+P|F. Settings|Fd03 Service|Service password|password|0|9999|1234|
+P|F. Settings|Fd03 Manufacturer|Manufacturer password|password|0|9999|1234|
+P|F. Settings|Fda01 Enable CpCOe|Enable expansion card (c.pCOe) (values: YES/NO)|other|||NO|
+P|F. Settings|Fda01 Offline pattern|Enable output configuration when expansion card offline (values: Enabled/Disabled)|other|||Disabled|
+P|F. Settings|Fda01 Digital output pattern|Digital output 1...6 status when expansion card offline (values: ON/OFF)|other|||OFF|
+P|F. Settings|Fda02|Universal input/output UI01...UI10 analogue output status when expansion card offline|other|0|100|0|%
+P|F. Settings|Fcb01|Line 2 supervisor address (196), protocol (pRack manager) and baud rate (19200)|other|0|207|196|
+P|G. Safety|Gba01|Enable high pressure condensing prevent (line 1) (values: NO/YES)|other|||NO|
+P|G. Safety|Gba02 Setpoint|High pressure condensing prevent threshold (line 1)|other|||0.0|barg
+P|G. Safety|Gba02 Differential|High pressure condensing prevent differential (line 1)|other|0.0|99.9|0.0|barg
+P|G. Safety|Gba02 Decrease compressor power time|Decreasing compressor capacity time (line 1)|other|0|999|0|s
+P|G. Safety|Gba03|Enable heat recovery as first stage for condensing HP prevent (line 1) (values: NO/YES)|other|||NO|
+P|G. Safety|Gba03 Offset HeatRecov|Offset between heat recovery and prevent setpoint (line 1)|other|0.0|99.9|0.0|barg
+P|G. Safety|Gba04|Enable ChillBooster as first stage for condensing HP prevent (line 1) (values: NO/YES)|other|||NO|
+P|G. Safety|Gba04 Chill. offset|Offset between ChillBooster and prevent setpoint (line 1)|other|0.0|99.9|0.0|barg
+P|G. Safety|Gba05 Max. num prevent|Maximum number of prevent before locking compressors (line 1)|other|1|5|3|
+P|G. Safety|Gba05 Evaluation time|Prevent max number evaluation time|other|0|999|60|h
+P|G. Safety|Gba05 Reset|Reset maximum number of prevent (line 1) (values: NO/YES)|other|||NO|
+P|G. Safety|Gca01 Common HP type|Type of reset for common HP alarm (line 1) (values: AUTO/MAN)|other|||AUTO|
+P|G. Safety|Gca01 Common HP delay|Common high pressure delay (line 1)|other|0|999|10|s
+P|G. Safety|Gca02 Common LP start delay|Common low pressure delay at start up (line 1)|other|0|999|60|s
+P|G. Safety|Gca02 Common LP delay|Common low pressure delay during operation (line 1)|other|0|999|20|s
+P|G. Safety|Gca03 Semi-automatic alarm evaluation time|Number of LP interventions evaluation time (line 1)|other|0|999|120|min
+P|G. Safety|Gca03 Retries before manual|Number of LP interventions in the period after which the alarm becomes a manual reset (line 1)|other|0|999|5|
+P|G. Safety|Gca04 Liquid alarm delay|Liquid level alarm delay (line 1)|other|0|999|0|s
+P|G. Safety|Gca04 Oil alarm delay|Common oil alarm delay (line 1)|other|0|999|0|s
+P|G. Safety|Gca05|Output relay alarm activation with active alarms or alarms not reset (values: alarms active/alarms no reset)|other|||alarms active|
+P|G. Safety|Gbb01...Gcb01|Line 2 safety parameters (HP prevent, common HP alarm reset AUTO and delay 10 s): same as line 1|other||||
+P|I. Setup|Ib01|Type of system (values: Suction/Condenser/Suction + Condenser)|other|||Suction + Condenser|
+P|I. Setup|Ib02|Units of measure (values: °C barg/°F psig)|display_unit|||°C/barg|
+P|I. Setup|Ib03 Compressor type|Type of compressors (line 1) (values: Reciprocating/Scroll)|other|||Reciproc.|
+P|I. Setup|Ib03 Number of compressors|Number of compressors (line 1) (values: 1...6/12)|other|||2/3|
+P|I. Setup|Ib04|Number of alarms for each compressor (line 1) (values: 0...4/7)|other|||1|
+P|I. Setup|Ib05|Modulating device for first compressor (line 1) (values: None/Inverter/Digital scroll/Continuous)|other|||None|
+P|I. Setup|Ib30|Compressor sizes (line 1) (values: Same size & same partial./Same size & different partial./Define sizes)|other|||Same size & same partial.|
+P|I. Setup|Ib34...Ib36|Size groups S1...S4 (size in kW, stages) and size group per compressor C01...C12 (line 1); same as Caf91...Caf93|other|0.0|500.0|S1 YES 10.0|kW
+P|I. Setup|Ib11...Ib22|Compressor sizes and size groups for other compressor types (line 1) (values: Same size/Define sizes)|other|||Same size|
+P|I. Setup|Ib40 Regulation|Compressor control by temperature or pressure (line 1) (values: Pressure/Temper.)|other|||Pressure|
+P|I. Setup|Ib40 Refrigerant|Type of refrigerant (suction line 1) (values: R22/R134a/R404A/R407C/R410A/R507A/R290/R600/R600a/R717/R744/R728/R1270/R417A/R422D/R413A/R422A/R423A/R407A/R427A/R245Fa/R407F/R32)|refrigerant_type|||R744|
+P|I. Setup|Ib41 Regulation type|Compressor regulation type (line 1) (values: proportion. band/Dead zone)|other|||Dead zone|
+P|I. Setup|Ib41 Enable integral time action|Enable integral time for proportional regulation of suction line (line 1) (values: NO/YES)|other|||NO|
+P|I. Setup|Ib42 Setpoint|Setpoint without compensation (suction line 1)|other|||3.5|barg
+P|I. Setup|Ib42 Differential|Differential (suction line 1)|other|||0.3|barg
+P|I. Setup|Ib43|Second suction line configuration (values: NO/YES)|other|||NO|
+P|I. Setup|Ib45|Dedicated pRack board for suction line (suction lines in different boards) (values: NO/YES)|other|||NO|
+P|I. Setup|Ib50 Compressor type|Type of compressors (line 2) (values: Reciprocating/Scroll)|other|||Reciproc.|
+P|I. Setup|Ib50 Number of compressors|Number of compressors (line 2)|other|1|12|3|
+P|I. Setup|Ib51|Number of alarms for each compressor (line 2)|other|0|4|1|
+P|I. Setup|Ib52|Modulating device for first compressor (line 2) (values: None/Inverter/Digital scroll)|other|||None|
+P|I. Setup|Ib70...Ib76|Line 2 compressor sizes, size groups and stages: same options as line 1|other||||
+P|I. Setup|Ib60...Ib82|Line 2 suction: compressor sizes, regulation (pressure), refrigerant (R744), regulation type (dead zone), setpoint 3.5 barg and differential 0.3 barg: same options as line 1|other||||
+P|I. Setup|Ib90|Suction and condensing lines on different boards (condensing line on dedicated board) (values: NO/YES)|other|||NO|
+P|I. Setup|Ib91|Number of fans (line 1)|other|0|16|3|
+P|I. Setup|Ib54|Fan modulating device (line 1) (values: None/Inverter/Phase cut control)|other|||None|
+P|I. Setup|Ib93 Regulation|Fan regulation by pressure or temperature (line 1) (values: Pressure/Temperature)|other|||Pressure|
+P|I. Setup|Ib93 Refrigerant|Type of refrigerant (condensing line 1) (values: R22/R134a/R404A/R407C/R410A/R507A/R290/R600/R600a/R717/R744/R728/R1270/R417A/R422D/R413A/R422A/R423A/R407A/R427A/R245Fa/R407F/R32)|refrigerant_type|||R744|
+P|I. Setup|Ib94 Regulation type|Fan regulation type (line 1) (values: Proportional band/Dead zone)|other|||Proportional band|
+P|I. Setup|Ib94 Enable integral time action|Enable integral time for proportional regulation (values: NO/YES)|other|||NO|
+P|I. Setup|Ib95 Setpoint|Setpoint without compensation (condensing line 1)|other|||12.0|barg
+P|I. Setup|Ib95 Differential|Differential (condensing line 1)|other|||2.0|barg
+P|I. Setup|Ib96|Configuration of a second condensing line (values: NO/YES)|other|||NO|
+P|I. Setup|Ib1a...Ib1e|Line 2 condensing: number of fans (3), regulation, differential 2.0 barg; same options as line 1|other||||
+P|I. Setup|Ic01|Type of system (manual configuration) (values: Suction/Condenser/Suction + Condenser)|other|||Suction + Condenser|
+P|I. Setup|Ic02|Unit of measure (values: °C/barg / °F/psig)|display_unit|||°C/barg|
+P|I. Setup|Ic03|Number of suction lines|other|0|2|1|
+P|I. Setup|Ic04|Suction line in separate boards (values: NO/YES)|other|||NO|
+P|I. Setup|Ic05 Compressor type|Type of compressors (line 1) (values: Reciprocating/Scroll)|other|||Reciproc.|
+P|I. Setup|Ic05 Number of compressors|Number of compressors (line 1) (values: 1...6/12)|other|||4|
+P|I. Setup|Ic06 Compressor type|Type of compressors (line 2) (values: Reciprocating/Scroll)|other|||Reciproc.|
+P|I. Setup|Ic06 Number of compressors|Number of compressors (line 2)|other|1|6|0|
+P|I. Setup|Ic07|System condensing line number|other|0|2|1|
+P|I. Setup|Ic08 Line 1|Number of fans (line 1)|other|0|16|4|
+P|I. Setup|Ic08 Line 2|Number of fans (line 2)|other|0|16|0|
+P|I. Setup|Ic09|Condensing lines in separate boards (values: NO/YES)|other|||NO|
+P|I. Setup|Id01 Save configuration|Save manufacturer configuration (values: NO/YES)|other|||NO|
+P|I. Setup|Id01 Load configuration|Install manufacturer configuration (values: NO/YES)|other|||NO|
+P|I. Setup|Id02|Reset (install) Carel default configuration (values: NO/YES)|other|||NO|
+A|ALA**|C.pCOe offline no. 001 Offline (pCOe expansion offline)|system/communication|Reset: Automatic; delay: 0 s; relay/priority: R1. Action: Outputs blocked in current status or according to pattern
+A|ALA01|Discharge temperature probe malfunction|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA02|Gas cooler pressure probe malfunction|sensor|Reset: Automatic; delay: 60 s; relay/priority: R1. Action: Related functions disabled
+A|ALA03|Outside temperature probe error|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA04|Generic probe A malfunction, PLB1|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA05|Generic probe B malfunction, PLB1|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA06|Generic probe C malfunction, PLB1|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA07|Generic probe D malfunction, PLB1|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA08|Generic probe E malfunction, PLB1|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA09|Generic probe A malfunction, PLB2|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA10|Generic probe B malfunction, PLB2|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA11|Generic probe C malfunction, PLB2|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA12|Generic probe D malfunction, PLB2|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA13|Generic probe E malfunction, PLB2|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA14|Generic probe A malfunction, PLB3|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA15|Generic probe B malfunction, PLB3|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA16|Generic probe C malfunction, PLB3|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA17|Generic probe D malfunction, PLB3|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA18|Generic probe E malfunction, PLB3|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA19|Generic probe A malfunction, PLB4|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA20|Generic probe B malfunction, PLB4|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA21|Generic probe C malfunction, PLB4|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA22|Generic probe D malfunction, PLB4|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA23|Generic probe E malfunction, PLB4|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA24|Suction pressure probe malfunction|sensor|Reset: Automatic; delay: 60 s; relay/priority: R1. Action: Related functions disabled
+A|ALA25|Suction temperature probe malfunction|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA26|Room temperature probe malfunction|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA27|Condensing pressure probe malfunction, line 2|sensor|Reset: Automatic; delay: 60 s; relay/priority: R1. Action: Related functions disabled
+A|ALA28|Discharge temperature probe malfunction, line 2|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA29|Suction pressure probe malfunction, line 2|sensor|Reset: Automatic; delay: 60 s; relay/priority: R1. Action: Related functions disabled
+A|ALA30|Suction temperature probe malfunction, line 2|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA31|Gas cooler pressure backup probe malfunction|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA32|Condensing pressure backup probe malfunction, line 2|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA33|Suction pressure backup probe malfunction|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA34|Suction pressure backup probe malfunction, line 2|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA35|Common oil temperature probe malfunction|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA36|Common oil temperature probe malfunction, line 2|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA39|Discharge temperature probe malfunction, compressor 1-6|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA40|Discharge temperature probe malfunction, compressor 1-6, line 2|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA41|Oil temperature probe malfunction, compressor 1-6, line 1|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA42|Compressor 1 oil temperature probe malfunction, line 2|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA43|Gas cooler outlet temperature probe malfunction|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA44|CO2 receiver pressure probe malfunction|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA45|Gas cooler outlet temperature backup probe malfunction|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA55|Discharge probe malfunction, line 1|sensor|Reset: Automatic; delay: 60 s; relay/priority: 
+A|ALA56|Discharge probe malfunction, line 2|sensor|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALA57|High/low discharge pressure, line 1|pressure|Reset: Automatic; delay: Settable; relay/priority: R1. Action: Low pressure: fans stopped, compressors remain on. High pressure: fans on at 100%, compressor shutdown
+A|ALA58|High/low discharge pressure, line 2|pressure|Reset: Automatic; delay: Settable; relay/priority: R1
+A|ALB01|Low suction pressure from pressure switch|pressure|Reset: Semi-auto; delay: Config.; relay/priority: R1. Action: Compressor shutdown
+A|ALB02|High condensing pressure from pressure switch|pressure|Reset: Man/Auto; delay: Config.; relay/priority: R1. Action: Compressor shutdown
+A|ALB03|Low gas cooler outlet temperature from probe|temperature|Reset: Automatic; delay: Settable; relay/priority: R1. Action: Fans forced to 0%
+A|ALB04|High gas cooler outlet temperature from probe|temperature|Reset: Automatic; delay: Settable; relay/priority: R1. Action: Fans forced to 100% and compressor shutdown
+A|ALB05|Liquid level|other|Reset: Automatic; delay: Config.; relay/priority: R2
+A|ALB06|Common oil differential|other|Reset: Automatic; delay: Config.; relay/priority: R2
+A|ALB07|Common fan thermal protector|other|Reset: Automatic; delay: Config.; relay/priority: Config.
+A|ALB08|Low suction pressure from pressure switch, line 2|pressure|Reset: Semi-auto; delay: Config.; relay/priority: R1. Action: Compressor shutdown, line 2
+A|ALB09|High condensing pressure from pressure switch, line 2|pressure|Reset: Man/Auto; delay: Config.; relay/priority: R1. Action: Compressor shutdown, line 2
+A|ALB10|Low condensing pressure from probe, line 2|pressure|Reset: Automatic; delay: Config.; relay/priority: R1
+A|ALB11|High condensing pressure from probe, line 2|pressure|Reset: Automatic; delay: Config.; relay/priority: R1
+A|ALB12|Liquid level, line 2|other|Reset: Automatic; delay: Config.; relay/priority: R2
+A|ALB13|Common oil differential, line 2|other|Reset: Automatic; delay: Config.; relay/priority: R2
+A|ALB14|Common fan thermal protector, line 2|other|Reset: Automatic; delay: Config.; relay/priority: Config.
+A|ALB15|High suction pressure from probe|pressure|Reset: Automatic; delay: Config.; relay/priority: R1
+A|ALB16|Low suction pressure from probe|pressure|Reset: Automatic; delay: Config.; relay/priority: R1
+A|ALB17|High suction pressure from probe, line 2|pressure|Reset: Automatic; delay: Config.; relay/priority: R1
+A|ALB18|Low suction pressure from probe, line 2|pressure|Reset: Automatic; delay: Config.; relay/priority: R1
+A|ALC91|L1 - Compressor overload alarm|other|Reset: Man/Auto; delay: Config.; relay/priority: Config.. Action: Compressor shutdown due to alarm
+A|ALC92|L1 - Compressor high pressure|pressure|Reset: Man/Auto; delay: Config.; relay/priority: Config.. Action: Compressor shutdown due to alarm
+A|ALC93|L1 - Compressor low pressure|pressure|Reset: Man/Auto; delay: Config.; relay/priority: Config.. Action: Compressor shutdown due to alarm
+A|ALC94|L1 - Compressor oil alarm|other|Reset: Man/Auto; delay: Config.; relay/priority: Config.. Action: Compressor shutdown due to alarm
+A|ALC96|L2 - Compressor generic alarm|other|Reset: Man/Auto; delay: Config.; relay/priority: Config.. Action: Compressor shutdown due to alarm
+A|ALC97|L2 - Compressor overload alarm|other|Reset: Man/Auto; delay: Config.; relay/priority: Config.. Action: Compressor shutdown due to alarm
+A|ALC98|L2 - Compressor high pressure|pressure|Reset: Man/Auto; delay: Config.; relay/priority: Config.. Action: Compressor shutdown due to alarm
+A|ALC99|L2 - Compressor low pressure|pressure|Reset: Man/Auto; delay: ; relay/priority: . Action: Compressor shutdown due to alarm
+A|ALC9a|L2 - Compressor oil alarm|other|Reset: Man/Auto; delay: Config.; relay/priority: Config.. Action: Compressor shutdown due to alarm
+A|ALCad|Digital Scroll oil sump high temperature|temperature|Reset: Man/Auto; delay: Config.; relay/priority: R2. Action: Compressor shutdown
+A|ALCae|Digital Scroll high discharge temperature|temperature|Reset: Man/Auto; delay: Config.; relay/priority: R2. Action: Compressor shutdown
+A|ALCaf|Digital Scroll high oil dilution|other|Reset: Man/Auto; delay: Config.; relay/priority: R2. Action: Compressor shutdown
+A|ALCag|Digital Scroll oil sump high temperature, line 2|temperature|Reset: Man/Auto; delay: Config.; relay/priority: R2. Action: Compressor shutdown
+A|ALCah|Digital Scroll high discharge temperature, line 2|temperature|Reset: Man/Auto; delay: Config.; relay/priority: R2. Action: Compressor shutdown
+A|ALCai|Digital Scroll high oil dilution, line 2|other|Reset: Man/Auto; delay: Config.; relay/priority: R2. Action: Compressor shutdown
+A|ALCal|High discharge temperature, compressor 1-6|temperature|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALCam|High discharge temperature, compressor 1-6, line 2|temperature|Reset: Automatic; delay: 60 s; relay/priority: R2. Action: Related functions disabled
+A|ALCan|Compressor envelope|pressure|Reset: Manual; delay: Config.; relay/priority: R1. Action: Compressor shutdown
+A|ALCao|High compressor oil temperature, line 1|temperature|Reset: Automatic; delay: Config.; relay/priority: R2
+A|ALCap|High compressor oil temperature, line 2|temperature|Reset: Automatic; delay: Config.; relay/priority: R2
+A|ALCaq|High oil temperature, compressor 1 to 6|temperature|Reset: Automatic; delay: ; relay/priority: R2. Action: Related functions disabled
+A|ALCar|Low oil temperature, compressor 1 to 6|temperature|Reset: Automatic; delay: ; relay/priority: R2. Action: Related functions disabled
+A|ALF01|Fan thermal protector|other|Reset: Man/Auto; delay: Config.; relay/priority: R2. Action: Fans off
+A|ALF02|Fan thermal protector, line 2|other|Reset: Man/Auto; delay: Config.; relay/priority: R2. Action: Fans off
+A|ALG01|Clock error|system/communication|Reset: Automatic; delay: ; relay/priority: R2. Action: Related functions disabled
+A|ALG02|Extended memory error|system/communication|Reset: Automatic; delay: ; relay/priority: R2. Action: Related functions disabled
+A|ALG11|High alarms generic thermostat 1-5, PLB1|other|Reset: Man/Auto; delay: Config.; relay/priority: Config.
+A|ALG12|High alarms generic thermostat 1-5, PLB2|other|Reset: Man/Auto; delay: Config.; relay/priority: Config.
+A|ALG13|High alarms generic thermostat 1-5, PLB3|other|Reset: Man/Auto; delay: Config.; relay/priority: Config.
+A|ALG14|High alarms generic thermostat 1-5, PLB4|other|Reset: Man/Auto; delay: Config.; relay/priority: Config.
+A|ALG15|Low alarms generic thermostat 1-5, PLB1|other|Reset: Man/Auto; delay: Config.; relay/priority: Config.
+A|ALG16|Low alarms generic thermostat 1-5, PLB2|other|Reset: Man/Auto; delay: Config.; relay/priority: Config.
+A|ALG17|Low alarms generic thermostat 1-5, PLB3|other|Reset: Man/Auto; delay: Config.; relay/priority: Config.
+A|ALG18|Low alarms generic thermostat 1-5, PLB4|other|Reset: Man/Auto; delay: Config.; relay/priority: Config.
+A|ALG19|High alarms generic modulating 6 and 7, PLB1|other|Reset: Man/Auto; delay: Config.; relay/priority: Config.
+A|ALG20|High alarms generic modulating 6 and 7, PLB2|other|Reset: Man/Auto; delay: Config.; relay/priority: Config.
+A|ALG21|High alarms generic modulating 6 and 7, PLB3|other|Reset: Man/Auto; delay: Config.; relay/priority: Config.
+A|ALG22|High alarms generic modulating 6 and 7, PLB4|other|Reset: Man/Auto; delay: Config.; relay/priority: Config.
+A|ALG23|Low alarms generic modulating 6 and 7, PLB1|other|Reset: Man/Auto; delay: Config.; relay/priority: Config.
+A|ALG24|Low alarms generic modulating 6 and 7, PLB2|other|Reset: Man/Auto; delay: Config.; relay/priority: Config.
+A|ALG25|Low alarms generic modulating 6 and 7, PLB3|other|Reset: Man/Auto; delay: Config.; relay/priority: Config.
+A|ALG26|Low alarms generic modulating 6 and 7, PLB4|other|Reset: Man/Auto; delay: Config.; relay/priority: Config.
+A|ALG27|Normal alarm generic functions 1/2, PLB1|other|Reset: Man/Auto; delay: Config.; relay/priority: Config.
+A|ALG28|Serious alarm generic functions 8/9, PLB1|other|Reset: Man/Auto; delay: Config.; relay/priority: Config.
+A|ALG29|Normal alarm generic functions 8/9, PLB2|other|Reset: Man/Auto; delay: Config.; relay/priority: Config.
+A|ALG30|Serious alarm generic functions 8/9, PLB2|other|Reset: Man/Auto; delay: Config.; relay/priority: Config.
+A|ALG31|Normal alarm generic functions 8/9, PLB3|other|Reset: Man/Auto; delay: Config.; relay/priority: Config.
+A|ALG32|Serious alarm generic functions 8/9, PLB3|other|Reset: Man/Auto; delay: Config.; relay/priority: Config.
+A|ALG33|Normal alarm generic functions 8/9, PLB4|other|Reset: Man/Auto; delay: Config.; relay/priority: Config.
+A|ALG34|Serious alarm generic functions 8/9, PLB4|other|Reset: Man/Auto; delay: Config.; relay/priority: Config.
+A|ALH01|ChillBooster fault|other|Reset: Automatic; delay: Config.; relay/priority: R2. Action: ChillBooster disabled
+A|ALH02|ChillBooster fault, line 2|other|Reset: Automatic; delay: Config.; relay/priority: R2. Action: ChillBooster disabled
+A|ALO02|pLAN malfunction|system/communication|Reset: Automatic; delay: 60 s; relay/priority: R1. Action: Unit shutdown
+A|ALT01|Compressor maintenance request|other|Reset: Manual; delay: ; relay/priority: Not present
+A|ALT02|Compressor maintenance request, line 2|other|Reset: Manual; delay: ; relay/priority: Not present
+A|ALT03|ChillBooster maintenance request|other|Reset: Manual; delay: 0 s; relay/priority: Not present
+A|ALT04|ChillBooster maintenance request, line 2|other|Reset: Manual; delay: 0 s; relay/priority: Not present
+A|ALT07|HPV valve alarm|other|Reset: Automatic; delay: ; relay/priority: R2. Action: Safety procedures activated
+A|ALT08|RPRV valve alarm|other|Reset: Automatic; delay: ; relay/priority: R2. Action: Safety procedures activated
+A|ALT09|Compressor 1 oil alarm|other|Reset: Automatic; delay: Settable; relay/priority: Not featured. Action: Related functions disabled
+A|ALT10|Compressor 2 oil alarm|other|Reset: Automatic; delay: Settable; relay/priority: Not featured. Action: Related functions disabled
+A|ALT11|Compressor 3 oil alarm|other|Reset: Automatic; delay: Settable; relay/priority: Not featured. Action: Related functions disabled
+A|ALT12|Compressor 4 oil alarm|other|Reset: Automatic; delay: Settable; relay/priority: Not featured. Action: Related functions disabled
+A|ALT13|Compressor 5 oil alarm|other|Reset: Automatic; delay: Settable; relay/priority: Not featured. Action: Related functions disabled
+A|ALT14|Compressor 6 oil alarm|other|Reset: Automatic; delay: Settable; relay/priority: Not featured. Action: Related functions disabled
+A|ALT15|Low superheat alarm|temperature|Reset: Settable; delay: Settable; relay/priority: R1. Action: Compressor shutdown, line 1
+A|ALT16|Low superheat alarm, line 2|temperature|Reset: Settable; delay: Settable; relay/priority: R1. Action: Compressor shutdown, line 2
+A|ALT17|HPV valve opening different from set point warning|other|Reset: Automatic; delay: ; relay/priority: Not featured
+A|ALT18|High receiver pressure|pressure|Reset: Settable; delay: Settable; relay/priority: R1. Action: Compressor shutdown, line 1 (can be enabled)
+A|ALU01|Configuration not allowed|system/communication|Reset: Automatic; delay: Not present; relay/priority: Not present. Action: Unit shutdown
+A|ALU02|Control probes absent|sensor|Reset: Automatic; delay: Not present; relay/priority: Not present. Action: Unit shutdown
+A|ALW01|High pressure prevent warning|pressure|Reset: Automatic; delay: Config.; relay/priority: Not present. Action: Compressors shutdown, except for minimum capacity step
+A|ALW02|High pressure prevent warning, line 2|pressure|Reset: Automatic; delay: Config.; relay/priority: Not present. Action: Compressors shutdown, except for minimum capacity step, line 2
+A|ALW03|Compressor inverter warning|other|Reset: Automatic; delay: Not present; relay/priority: Not present
+A|ALW04|Compressor inverter warning, line 2|other|Reset: Automatic; delay: Not present; relay/priority: Not present
+A|ALW05|Fan inverter warning|other|Reset: Automatic; delay: Not present; relay/priority: Not present
+A|ALW06|Fan inverter warning, line 2|other|Reset: Automatic; delay: Not present; relay/priority: Not present
+A|ALW07|Envelope warning: refrigerant not compatible with compressor series|system/communication|Reset: Automatic; delay: Not present; relay/priority: Not present
+A|ALW08|Envelope warning: custom envelope not configured|system/communication|Reset: Automatic; delay: Not present; relay/priority: Not present
+A|ALW09|Envelope warning: suction or condensing probes not configured|sensor|Reset: Automatic; delay: Not present; relay/priority: Not present
+A|ALW10|Low superheat warning|temperature|Reset: Automatic; delay: Not present; relay/priority: Not present
+A|ALW11|Low superheat warning, line 2|temperature|Reset: Automatic; delay: Not present; relay/priority: Not present
+A|ALW12|ChillBooster working without outside probe warning|sensor|Reset: Automatic; delay: 0 s; relay/priority: Not present
+A|ALW13|ChillBooster working without outside probe warning, line 2|sensor|Reset: Automatic; delay: 0 s; relay/priority: Not present
+A|ALW14|Probe type configured not allowed warning|sensor|Reset: Automatic; delay: Not present; relay/priority: Not present
+A|ALW15|Error during auto-configuration warning|system/communication|Reset: Automatic; delay: Not present; relay/priority: Not present
+A|ALW16|Oil receiver levels not configured correctly warning, line 1|other|Reset: Automatic; delay: ; relay/priority: R2
+A|ALW17|Oil receiver levels not configured correctly warning, line 2|other|Reset: Automatic; delay: ; relay/priority: R2
+A|ALW18|Probe SX fault (EEV driver)|sensor|Reset: Automatic; delay: Not present; relay/priority: Not present. Action: Depends on "Probe SX alarm management" parameter
+A|ALW19|EEPROM damaged (EEV driver)|system/communication|Reset: Replace driver / contact service; delay: Not present; relay/priority: Not present. Action: Total shutdown
+A|ALW20|Valve motor error (EEV driver)|other|Reset: Automatic; delay: Not present; relay/priority: Not present. Action: Interruption
+A|ALW21|Driver OFFLINE (EEV driver)|system/communication|Reset: Manual; delay: 5 s; relay/priority: Not present. Action: Unit shutdown
+A|ALB21|High pressure prevention|pressure|Reset: Manual; delay: Config.; relay/priority: R1. Action: Compressor shutdown
+A|ALB22|High pressure prevention, line 2|pressure|Reset: Manual; delay: Config.; relay/priority: R1/Config.. Action: Compressor shutdown, line 2
+A|ALC90|L1 - Generic compressor alarm|other|Reset: Man/Auto; delay: Config.; relay/priority: . Action: Compressor shutdown due to alarm
+A|ALW22|Battery discharged (EEV driver)|system/communication|Reset: Replace the battery; delay: Not present; relay/priority: Not present. Action: No effect
+A|ALA66|Receiver outlet temperature probe broken or disconnected|sensor|Reset: Automatic; delay: 10 s; relay/priority: Normal. Action: Related function disabled
+A|ALA49|Heat recovery temperature probe broken or disconnected|sensor|Reset: Automatic; delay: 10 s; relay/priority: Normal
+A|ALA50|Heat recovery temperature probe 2 broken or disconnected|sensor|Reset: Automatic; delay: 10 s; relay/priority: Normal. Action: Related function disabled
+A|ALA48|Parallel compressor Shp low temperature probe|sensor|Reset: Automatic; delay: 10 s; relay/priority: Normal
+A|ALA46|Parallel compressor discharge pressure probe broken or disconnected|sensor|Reset: Automatic; delay: 10 s; relay/priority: Normal
+A|ALA47|Parallel compressor discharge temperature probe broken or disconnected|sensor|Reset: Automatic; delay: Settable; relay/priority: Normal
+A|ALW32|Heat recovery discharge temperature probe 2 broken or disconnected|sensor|Reset: Automatic; delay: 10 s; relay/priority: Normal
+A|ALB32|SERIOUS common alarm from digital input|door/DI|Reset: Automatic; delay: Not present; relay/priority: Serious
+A|ALC51|CO2 level alarm|other|Reset: Automatic; delay: Settable; relay/priority: Normal
+A|ALC52|Leakage detector alarm|other|Reset: Automatic; delay: Settable; relay/priority: Normal
+A|ALC95|Rotation - L1|other|Reset: Automatic; delay: Settable; relay/priority: 
+A|ALC9b|Rotation - L2|other|Reset: Automatic; delay: Settable; relay/priority: 
+A|ALT05|HPV valve opening too different from feedback|other|Reset: Automatic; delay: Settable; relay/priority: Normal
+A|ALT06|RPRV valve opening too different from feedback|other|Reset: Automatic; delay: Settable; relay/priority: Normal
+A|ALT25|Parallel compressor oil solenoid management alarm|other|Reset: Automatic; delay: Settable; relay/priority: Normal
+A|ALT19|Compressor 1 oil solenoid management alarm L2|other|Reset: Manual; delay: Settable; relay/priority: 
+A|ALT20|Compressor 2 oil solenoid management alarm L2|other|Reset: Manual; delay: Settable; relay/priority: 
+A|ALT21|Compressor 3 oil solenoid management alarm L2|other|Reset: Manual; delay: Settable; relay/priority: 
+A|ALT22|Compressor 4 oil solenoid management alarm L2|other|Reset: Manual; delay: Settable; relay/priority: 
+A|ALT23|Compressor 5 oil solenoid management alarm L2|other|Reset: Manual; delay: Settable; relay/priority: 
+A|ALT24|Compressor 6 oil solenoid management alarm L2|other|Reset: Manual; delay: Settable; relay/priority: 
+A|ALW23|High temperature prevent warning|temperature|Reset: Automatic; delay: Settable; relay/priority: Normal
+A|ALW24|High temperature prevent warning, line 2|temperature|Reset: Automatic; delay: Settable; relay/priority: Normal
+A|ALW30|Alarm: heat recovery 1|other|Reset: Automatic; delay: Settable; relay/priority: Normal
+A|ALW31|Alarm: heat recovery 2|other|Reset: Automatic; delay: Settable; relay/priority: Normal
+A|ALW34|Heat recovery 1 water inlet temperature probe broken|sensor|Reset: Automatic; delay: 10 s; relay/priority: Normal
+A|ALW35|Heat recovery 2 water inlet temperature probe broken|sensor|Reset: Automatic; delay: 10 s; relay/priority: Normal
+A|ALW36|Heat recovery 1, external 0-10 V signal fault|sensor|Reset: Automatic; delay: 10 s; relay/priority: Normal
+A|ALW37|Heat recovery 2, external 0-10 V signal fault|sensor|Reset: Automatic; delay: 10 s; relay/priority: Normal
+A|ALO04|Expansion board alarm|system/communication|Reset: Automatic; delay: Not present; relay/priority: Serious
+A|ALO05|Expansion board not compatible|system/communication|Reset: Automatic; delay: Not present; relay/priority: Serious
+A|ALA60|Intercooler temperature probe broken or disconnected|sensor|Reset: Automatic; delay: 10 s; relay/priority: Normal
+A|ALA59|L1 - Oil reserve probe broken or disconnected|sensor|Reset: Automatic; delay: 10 s; relay/priority: Normal
+A|ALA61|Parallel compressor alarm from DI|door/DI|Reset: Automatic; delay: Settable; relay/priority: 
+A|ALA65|Parallel compressor pLAN alarm|system/communication|Reset: Automatic; delay: Not present; relay/priority: Serious
+A|ALA91|HPV, RPRV valve custom setting absent|system/communication|Reset: Manual; delay: Not present; relay/priority: 
+A|ALAa2|High / low chiller water outlet temperature|temperature|Reset: Automatic; delay: Settable; relay/priority: Normal
+A|ALAa3|High / low chiller water inlet temperature|temperature|Reset: Automatic; delay: Settable; relay/priority: Normal
+A|ALA93|Heat recovery low differential temperature|temperature|Reset: Automatic; delay: Settable; relay/priority: Normal. Action: Related function disabled
+A|ALA94|Heat recovery temperature differential control disabled, probe absent|sensor|Reset: Automatic; delay: 10 s; relay/priority: Normal. Action: Related function disabled
+A|ALA95|Flow switch alarm in the chilled water line|door/DI|Reset: Manual; delay: Settable; relay/priority: Serious. Action: Unit shutdown
+A|ALA96|Chiller frost protection alarm|temperature|Reset: Manual; delay: Settable, depends on the control water temperature; relay/priority: Serious. Action: Unit shutdown
+A|ALA97|Chiller frost protection prevention alarm|temperature|Reset: Semi-automatic; delay: Settable; relay/priority: Normal. Action: See paragraph on chiller frost protection
+A|ALA98|Chiller water outlet probe malfunction|sensor|Reset: Automatic; delay: 10 s; relay/priority: Normal. Action: See the paragraph on the chiller probe
+A|ALA99|Chiller water inlet probe malfunction|sensor|Reset: Automatic; delay: 10 s; relay/priority: Normal. Action: See the paragraph on the chiller probe
+A|ALAa0|Flow switch warning: pump off, but flow detected|door/DI|Reset: Automatic; delay: Settable; relay/priority: Normal
+A|ALAa1|High water inlet-outlet temperature delta (chiller)|temperature|Reset: Automatic; delay: Settable; relay/priority: Normal
+A|ALAa4|Chiller frost protection probe malfunction|sensor|Reset: Automatic; delay: 10 s; relay/priority: Normal. Action: See paragraph on chiller frost protection
+A|ALAa5|Max capacity probe L1: not configured, broken or disconnected|sensor|Reset: Automatic; delay: 10 s; relay/priority: Normal. Action: See paragraph on maximum capacity limit
+A|ALAa6|Max capacity probe L2: not configured, broken or disconnected|sensor|Reset: Automatic; delay: 10 s; relay/priority: Normal
+A|ALAa7|Backup function active: valve failure HPV / RPRV|other|Reset: Automatic; delay: See the paragraph on the backup function; relay/priority: 
+A|ALAa8|Configuration backup I/O absent: RPRV-HPV|system/communication|Reset: Automatic; delay: ; relay/priority: 
+A|ALAa9|Maximum number of supplementary function activations reached for HPV valve / RPRV valve|other|Reset: Automatic; delay: ; relay/priority: 
