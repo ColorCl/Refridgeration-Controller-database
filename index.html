@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Controller catalogue · Rosmo Digital</title>
+<meta name="description" content="Refrigeration controller catalogue for service technicians: manuals, parameter lists, alarm codes and side-by-side compare. By Rosmo Digital.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%226%22 fill=%22%23c8371e%22/%3E%3Ctext x=%2216%22 y=%2222%22 font-family=%22sans-serif%22 font-weight=%22700%22 font-size=%2216%22 fill=%22white%22 text-anchor=%22middle%22%3ERD%3C/text%3E%3C/svg%3E">
+<meta name="claude:search" content="A searchable catalogue of refrigeration controllers from makers such as Danfoss, Carel, Dixell, Eliwell and Wurm, for service technicians. Filter by maker, application, refrigerant and protocol, open a controller to see its manual links, parameter list and alarm codes, and compare several controllers side by side. Laid out as a ruled reference table, like a parts catalogue or datasheet index.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--ink:light-dark(#141210,#ece8e2);--mut:light-dark(#5d5750,#a39c93);--pan:light-dark(#fff,#221f1c);--rule:light-dark(#d6d1ca,#3a3531);--acc:#c8371e;--accink:light-dark(#b02f18,#ff7a5f);--warn:light-dark(#fff1d6,#3b2b12);--warnink:light-dark(#8a5300,#f3b75a);--ok:light-dark(#1f6b45,#72c79a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}html{scroll-padding-top:72px}
+a{color:var(--accink)}
+header{background:#141210;color:#f4f1ec;border-bottom:4px solid var(--acc)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;padding-block:14px}
+header a.brand{color:inherit;text-decoration:none;font-weight:700;font-size:19px;margin-inline-end:auto}
+header nav{display:flex;gap:6px}
+header nav a{color:#f4f1ec;text-decoration:none;padding:10px 14px;border-radius:6px;font-weight:500}
+header nav a[aria-current]{background:var(--acc)}
+header nav b{background:#f4f1ec;color:#141210;border-radius:10px;padding:0 7px;font-size:13px;margin-inline-start:6px}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.05;margin:28px 0 8px;font-weight:700}
+h2{font-size:24px;line-height:1.15;margin:32px 0 10px}
+.lede{color:var(--mut);max-width:70ch;margin:0 0 20px}
+.panel{background:var(--pan);border:1px solid var(--rule);border-radius:8px}
+.filters{display:grid;grid-template-columns:2fr repeat(4,minmax(0,1fr));gap:10px;padding:14px}
+@media(max-width:900px){.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.filters .q{grid-column:1/-1}}
+label.f{display:flex;flex-direction:column;font-size:13px;color:var(--mut);gap:4px}
+input,select,button{font:inherit;font-size:16px;color:var(--ink)}
+input[type=search],select{min-height:44px;padding:8px 10px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);width:100%}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+button,.btn{min-height:44px;padding:8px 14px;border-radius:6px;border:1px solid var(--ink);background:transparent;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px;color:var(--ink)}
+button.pri,.btn.pri{background:var(--acc);border-color:var(--acc);color:#fff}
+.bar{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin:14px 0}
+.bar .n{font-weight:700}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-size:13px;color:var(--mut);font-weight:500;background:var(--pan);position:sticky;top:0}
+td.m a{font-weight:700;text-decoration:none;color:var(--ink)}
+td.m a:hover{color:var(--accink)}
+.sub{color:var(--mut);font-size:14px}
+.tag{display:inline-block;font-size:13px;padding:1px 7px;border-radius:4px;border:1px solid var(--rule);margin:1px 3px 1px 0;white-space:nowrap}
+.unv{background:var(--warn);color:var(--warnink);border-color:transparent;font-weight:500}
+.okt{color:var(--ok);border-color:currentColor}
+tr.u td{background:var(--warn)}
+tr.u td:first-child{box-shadow:inset 4px 0 0 #e39a1a}
+.chk{width:22px;height:22px;accent-color:var(--acc)}
+.grid2{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px;align-items:start}
+@media(max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
+dl.spec{display:grid;grid-template-columns:11em minmax(0,1fr);margin:0}
+dl.spec dt,dl.spec dd{padding:8px 12px;border-bottom:1px solid var(--rule);margin:0}
+dl.spec dt{color:var(--mut);font-size:14px}
+@media(max-width:600px){dl.spec{grid-template-columns:minmax(0,1fr)}dl.spec dt{border:0;padding-bottom:0}}
+.links{padding:14px;display:flex;flex-direction:column;gap:10px}
+.links .btn{justify-content:space-between}
+.notice{overflow-wrap:anywhere;background:var(--warn);color:var(--warnink);padding:12px 14px;border-radius:8px;margin:12px 0;font-size:15px}
+.hits{padding:4px 14px 12px 34px;margin:0}
+.hits li{padding:4px 0}
+.cmp th:first-child,.cmp td:first-child{position:sticky;left:0;background:var(--pan);z-index:1;min-width:10em}
+.cmp td{min-width:11em}
+.cmp tr.sec td{background:var(--bg);font-weight:700;font-size:14px}
+.cmp .diff{color:var(--accink);font-weight:700}
+.empty{padding:28px;text-align:center;color:var(--mut)}
+footer{margin-top:48px;border-top:1px solid var(--rule);padding:20px 0 40px;color:var(--mut);font-size:14px}
+.hide{display:none}
+header .rd{display:inline-block;background:var(--acc);color:#fff;font-size:13px;letter-spacing:.04em;text-transform:uppercase;padding:2px 8px;border-radius:4px;margin-inline-end:8px;vertical-align:2px}
+.auth{max-width:440px;padding:22px;margin-top:8px;display:flex;flex-direction:column;gap:14px}
+.auth input{min-height:44px;padding:8px 10px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);width:100%}
+.auth .msg{margin:0;padding:10px 12px;border-radius:6px;background:var(--warn);color:var(--warnink)}
+.auth .msg.good{background:transparent;color:var(--ok);border:1px solid currentColor}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}.stack tr{border-bottom:1px solid var(--rule);padding-inline:10px}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="#catalogue"><span class="rd">Rosmo Digital</span> Controller catalogue</a>
+<nav><a href="#catalogue" id="nav-cat">Catalogue</a><a href="#compare" id="nav-cmp">Compare<b id="cmpn">0</b></a><a href="#login" id="nav-acc">Sign in</a></nav>
+</div></header>
+<main class="wrap" id="app"><p class="lede" style="margin-top:28px" id="loading">Loading catalogue…</p></main>
+<footer class="wrap">
+<p><b>Controller catalogue by Rosmo Digital.</b> Links go only to manufacturer and distributor documents; manuals are not copied here. Rows marked <span class="tag unv">Unverified</span> were not checked against an official manual (for example, taken from a third-party copy) and should be confirmed before use on site.</p>
+<p id="built"></p>
+<p>© <span id="yr"></span> Rosmo Digital</p>
+</footer>
+<script src="config.js"></script>
+<script src="vendor/supabase-js-2.120.0.js"></script>
+<script type="module" src="auth.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>v==null?'':String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LS={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+let D,byId={},P={},A={};
+let st=Object.assign({q:'',maker:'',app:'',ref:'',proto:'',data:''},LS.get('cc-filters',{}));
+let cmp=LS.get('cc-compare',[]);
+const FN_LABEL=f=>f.replace(/_/g,' ').replace(/^./,c=>c.toUpperCase());
+const FIELD={order_codes:'Order codes',supply_voltage:'Supply',inputs:'Inputs',outputs:'Outputs',eev_support:'EEV support',refrigerants:'Refrigerants',protocols:'Protocols',mounting:'Mounting',display:'Display',ip_rating:'IP rating',manual_title:'Manual',manual_doc_id:'Doc ID',manual_version_date:'Manual date',status:'Status',product_page_url:'Product page',manual_url:'Manual link'};
+
+function app(h){$('#app').innerHTML=h}
+function uniq(a){return [...new Set(a)].filter(Boolean).sort((x,y)=>x.localeCompare(y))}
+function opts(list,cur,all){return `<option value="">${all}</option>`+list.map(v=>`<option${v===cur?' selected':''}>${esc(v)}</option>`).join('')}
+function unvTag(c,f){return c.unverified_fields.includes(f)?' <span class="tag unv">Unverified</span>':''}
+function saveCmp(){LS.set('cc-compare',cmp);$('#cmpn').textContent=cmp.length}
+
+function filtered(){
+  const q=st.q.trim().toLowerCase();
+  return D.controllers.filter(c=>{
+    if(st.maker&&c.maker!==st.maker)return false;
+    if(st.app&&!c.application.includes(st.app))return false;
+    if(st.ref&&!c.refrigerant_tags.includes(st.ref))return false;
+    if(st.proto&&!c.protocols.includes(st.proto))return false;
+    if(st.data==='params'&&!P[c.id])return false;
+    if(st.data==='manual'&&!c.official_manual)return false;
+    if(!q)return true;
+    return [c.model,c.series,c.maker,c.brand,c.function,c.order_codes,c.id].join(' ').toLowerCase().includes(q);
+  });
+}
+
+function codeHits(){
+  const q=st.q.trim().toLowerCase(); if(q.length<2)return [];
+  const out=[];
+  for(const a of D.alarms) if(String(a.code).toLowerCase()===q) out.push({c:a.c,kind:'Alarm',code:a.code,desc:a.desc,ok:a.ok});
+  for(const p of D.parameters) if(String(p.code).toLowerCase()===q) out.push({c:p.c,kind:'Parameter',code:p.code,desc:p.desc,ok:p.ok});
+  return out.slice(0,40);
+}
+
+function viewCatalogue(){
+  const C=D.controllers;
+  app(`<h1>Find a controller, its manual, parameters and alarms</h1>
+  <p class="lede">${C.length} controllers from ${uniq(C.map(c=>c.maker)).length} makers. ${Object.keys(P).length} have a full parameter list (${D.parameters.length} parameters) and ${Object.keys(A).length} have alarm codes (${D.alarms.length} codes). Search a model, or type an alarm or parameter code such as E01 or r01.</p>
+  <div class="panel filters">
+   <label class="f q">Search<input type="search" id="q" value="${esc(st.q)}" placeholder="Model, series, order code, alarm or parameter code" autocomplete="off"></label>
+   <label class="f">Maker<select id="maker">${opts(uniq(C.map(c=>c.maker)),st.maker,'All makers')}</select></label>
+   <label class="f">Application<select id="f-app">${opts(uniq(C.flatMap(c=>c.application)),st.app,'All applications')}</select></label>
+   <label class="f">Refrigerant<select id="ref">${opts(uniq(C.flatMap(c=>c.refrigerant_tags)),st.ref,'All refrigerants')}</select></label>
+   <label class="f">Protocol<select id="proto">${opts(uniq(C.flatMap(c=>c.protocols)),st.proto,'All protocols')}</select></label>
+  </div>
+  <div class="bar"><span id="count" class="n"></span>
+   <label class="f" style="flex-direction:row;align-items:center"><select id="data" style="width:auto"><option value="">All entries</option><option value="params"${st.data==='params'?' selected':''}>Has parameter list</option><option value="manual"${st.data==='manual'?' selected':''}>Has official manual link</option></select></label>
+   <button id="reset">Clear filters</button></div>
+  <div id="hits"></div>
+  <div class="panel"><table class="stack"><thead><tr><th>Model</th><th>Application</th><th>Protocols</th><th>Data</th><th>Manual</th><th>Compare</th></tr></thead><tbody id="rows"></tbody></table><div id="none" class="empty hide">No controllers match. Clear a filter or try a shorter search.</div></div>`);
+  for(const k of ['maker','app','ref','proto','data'])$(k==="app"?"#f-app":"#"+k).addEventListener('change',e=>{st[k]=e.target.value;LS.set('cc-filters',st);renderRows()});
+  $('#q').addEventListener('input',e=>{st.q=e.target.value;LS.set('cc-filters',st);renderRows()});
+  $('#reset').addEventListener('click',()=>{st={q:'',maker:'',app:'',ref:'',proto:'',data:''};LS.set('cc-filters',st);viewCatalogue()});
+  $('#rows').addEventListener('change',e=>{if(e.target.dataset.id)toggleCmp(e.target.dataset.id,e.target.checked)});
+  renderRows();
+}
+function renderRows(){
+  const L=filtered();
+  $('#count').textContent=`${L.length} of ${D.controllers.length} controllers`;
+  $('#none').classList.toggle('hide',L.length>0);$('#none').textContent=codeHits().length?'No controller names match. See the code matches above.':'No controllers match. Clear a filter or try a shorter search.';
+  $('#rows').innerHTML=L.map(c=>`<tr><td class="m"><a href="#${esc(c.id)}">${esc(c.model)}</a><div class="sub">${esc(c.maker)}${c.brand&&c.brand!==c.maker?' · '+esc(c.brand):''} · ${esc(c.function||'')}</div></td>
+   <td>${c.application.map(a=>`<span class="tag">${esc(a)}</span>`).join('')}</td>
+   <td>${c.protocols.map(a=>`<span class="tag">${esc(a)}</span>`).join('')||'<span class="sub">–</span>'}</td>
+   <td>${P[c.id]?`<span class="tag okt">${P[c.id].length} params</span>`:''}${A[c.id]?`<span class="tag okt">${A[c.id].length} alarms</span>`:''}${!P[c.id]&&!A[c.id]?'<span class="sub">Specs only</span>':''}</td>
+   <td>${c.official_manual?'<span class="tag okt">Official</span>':'<span class="tag unv">Not found yet</span>'}</td>
+   <td><input type="checkbox" class="chk" data-id="${esc(c.id)}" aria-label="Compare ${esc(c.model)}"${cmp.includes(c.id)?' checked':''}></td></tr>`).join('');
+  const H=codeHits();
+  $('#hits').innerHTML=H.length?`<div class="panel" style="margin-bottom:14px"><h2 style="font-size:18px;margin:14px 14px 4px">Code “${esc(st.q.trim())}” in ${H.length} place${H.length>1?'s':''}</h2><ul class="hits">${H.map(h=>`<li>${h.kind} <b>${esc(h.code)}</b> on <a href="#${esc(h.c)}">${esc(byId[h.c]?.model||h.c)}</a>: ${esc(h.desc)}${h.ok?'':' <span class="tag unv">Unverified</span>'}</li>`).join('')}</ul></div>`:'';
+}
+function toggleCmp(id,on){
+  cmp=cmp.filter(x=>x!==id); if(on)cmp.push(id);
+  if(cmp.length>4){cmp.shift();const b=document.querySelectorAll('#rows .chk');b.forEach(x=>x.checked=cmp.includes(x.dataset.id))}
+  saveCmp();
+}
+
+function viewController(c){
+  const ps=P[c.id]||[],as=A[c.id]||[];
+  const groups=uniq(ps.map(p=>p.group));
+  const spec=['order_codes','status','supply_voltage','inputs','outputs','eev_support','refrigerants','protocols','mounting','display','ip_rating','manual_title','manual_doc_id','manual_version_date'];
+  const val=f=>f==='refrigerants'?esc(c.refrigerants.join(', ')):f==='protocols'?esc(c.protocols_text):esc(c[f]);
+  const nUnvP=ps.filter(p=>!p.ok).length,nUnvA=as.filter(a=>!a.ok).length;
+  app(`<p style="margin-top:22px"><a href="#catalogue">← All controllers</a></p>
+  <h1>${esc(c.model)}</h1>
+  <p class="lede">${esc(c.maker)}${c.series?' · '+esc(c.series)+' series':''} · ${esc(c.function||'')} · ${c.application.map(a=>`<span class="tag">${esc(a)}</span>`).join('')}</p>
+  <div class="bar"><label class="f" style="flex-direction:row;align-items:center;gap:8px;color:var(--ink);font-size:16px"><input type="checkbox" class="chk" id="addc"${cmp.includes(c.id)?' checked':''}> Add to compare</label>${cmp.length>1?`<a class="btn" href="#compare">Open compare (${cmp.length})</a>`:''}</div>
+  ${c.note?`<div class="notice">${esc(c.note)}</div>`:''}
+  <div class="grid2">
+   <div class="panel"><dl class="spec">${spec.filter(f=>c[f]&&(!Array.isArray(c[f])||c[f].length)).map(f=>`<dt>${FIELD[f]}</dt><dd>${val(f)}${unvTag(c,f)}</dd>`).join('')||'<dt>Specs</dt><dd>Not collected yet</dd>'}</dl></div>
+   <div class="panel links"><b>Manuals and documents</b>
+    ${c.links.map(l=>`<a class="btn${l.label==='Manual'?' pri':''}" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} <span aria-hidden="true">↗</span></a>`).join('')||'<p class="sub" style="margin:0">No official manual found yet.</p>'}
+    ${c.manual_language?`<span class="sub">Language: ${esc(c.manual_language)}${c.manual_version_date?' · Version '+esc(c.manual_version_date):''}</span>`:''}
+    ${c.unverified_text?`<span class="sub" style="overflow-wrap:anywhere">Not yet checked in an official source: ${esc(c.unverified_text)}</span>`:''}
+   </div>
+  </div>
+  <h2>Parameters <span class="sub">(${ps.length}${nUnvP?`, ${nUnvP} unverified`:''})</span></h2>
+  ${ps.length?`<div class="bar"><label class="f" style="flex:1 1 260px">Search parameters<input type="search" id="pq" placeholder="Code or description"></label><label class="f" style="flex:0 1 220px">Menu group<select id="pg">${opts(groups,'','All groups')}</select></label></div>
+  <div class="panel"><table class="stack"><thead><tr><th>Code</th><th>Description</th><th>Min</th><th>Max</th><th>Default</th><th>Unit</th><th>Group</th></tr></thead><tbody id="prow"></tbody></table></div>`:'<div class="panel empty">No parameter list collected for this model yet.</div>'}
+  <h2>Alarm codes <span class="sub">(${as.length}${nUnvA?`, ${nUnvA} unverified`:''})</span></h2>
+  ${as.length?`<div class="panel"><table class="stack"><thead><tr><th>Code</th><th>Meaning</th><th>Type</th><th>Cause / action</th></tr></thead><tbody>${as.map(a=>`<tr${a.ok?'':' class="u"'}><td><b>${esc(a.code)}</b>${a.ok?'':' <span class="tag unv">Unverified</span>'}</td><td>${esc(a.desc)}</td><td>${esc(a.cat)}</td><td>${esc(a.action)}${srcNote(a)}</td></tr>`).join('')}</tbody></table></div>`:'<div class="panel empty">No alarm codes collected for this model yet.</div>'}`);
+  $('#addc').addEventListener('change',e=>{toggleCmp(c.id,e.target.checked);viewController(c)});
+  if(ps.length){
+    const draw=()=>{const q=$('#pq').value.trim().toLowerCase(),g=$('#pg').value;
+      $('#prow').innerHTML=ps.filter(p=>(!g||p.group===g)&&(!q||(p.code+' '+p.desc+' '+(p.notes||'')).toLowerCase().includes(q))).map(p=>`<tr${p.ok?'':' class="u"'}><td><b>${esc(p.code)}</b>${p.ok?'':' <span class="tag unv">Unverified</span>'}</td><td>${esc(p.desc)}${p.notes?`<div class="sub">${esc(p.notes)}</div>`:''}${srcNote(p)}</td><td>${esc(p.min)}</td><td>${esc(p.max)}</td><td>${esc(p.def)}</td><td>${esc(p.unit)}</td><td>${esc(p.group)}</td></tr>`).join('')||'<tr><td colspan="7" class="empty">No parameters match.</td></tr>'};
+    $('#pq').addEventListener('input',draw);$('#pg').addEventListener('change',draw);draw();
+  }
+}
+function srcNote(x){return x.ok?'':`<div class="sub">${x.src?`Source: <a href="${esc(x.src)}" target="_blank" rel="noopener">document</a>`:x.srcNote?'Source: '+esc(x.srcNote):''}</div>`}
+
+function viewCompare(){
+  const cs=cmp.map(id=>byId[id]).filter(Boolean);
+  const addOpts=D.controllers.filter(c=>!cmp.includes(c.id)).sort((a,b)=>(P[b.id]?1:0)-(P[a.id]?1:0)||a.model.localeCompare(b.model));
+  const head=`<h1>Compare settings across makers</h1><p class="lede">Pick up to four controllers. Settings are lined up by what they do, so you can see that Danfoss r01, Dixell HY and Eliwell dF1 are all the differential. Each cell shows the code, factory default and range.</p>
+   <div class="bar"><label class="f" style="flex:1 1 320px">Add a controller<select id="add">${opts([],'','Choose…')}${['With parameter list','Specs only'].map((g,i)=>`<optgroup label="${g}">${addOpts.filter(c=>!!P[c.id]===(i===0)).map(c=>`<option value="${esc(c.id)}">${esc(c.model)} (${esc(c.maker)})</option>`).join('')}</optgroup>`).join('')}</select></label>
+   ${cs.length?'<button id="clr">Clear all</button>':''}${cs.length<2?'':`<label class="f" style="flex-direction:row;align-items:center;gap:8px;color:var(--ink);font-size:16px"><input type="checkbox" class="chk" id="only"> Only rows that differ</label>`}</div>`;
+  if(!cs.length){app(head+`<div class="panel empty">Nothing to compare yet. Add controllers above, or tick Compare in the catalogue. A good start: <button id="demo">Danfoss ERC 213 vs Dixell XR60CX vs Eliwell EWPlus 974</button></div>`);bindCmp();$('#demo').addEventListener('click',()=>{cmp=['DAN-ERC213','DIX-XR60CX','ELI-EWPLUS974'].filter(i=>byId[i]);saveCmp();viewCompare()});return}
+  const fns=uniq(cs.flatMap(c=>(P[c.id]||[]).map(p=>p.fn))).filter(f=>f&&f!=='other');
+  const cell=(c,fn)=>{const L=(P[c.id]||[]).filter(p=>p.fn===fn);return L.map(p=>`<div${p.ok?'':' class="unvc"'}><b>${esc(p.code)}</b>${p.def!=null&&p.def!==''?` = ${esc(p.def)} ${esc(p.unit||'')}`:''}${p.min!=null||p.max!=null?`<div class="sub">${esc(p.min??'')} to ${esc(p.max??'')}</div>`:''}<div class="sub">${esc(p.desc)}</div>${p.ok?'':'<span class="tag unv">Unverified</span>'}</div>`).join('<hr style="border:0;border-top:1px dashed var(--rule)">')};
+  const specRows=[['Maker',c=>esc(c.maker)],['Function',c=>esc(c.function)],['Supply',c=>esc(c.supply_voltage)+unvTag(c,'supply_voltage')],['Protocols',c=>esc(c.protocols_text)+unvTag(c,'protocols')],['Refrigerants',c=>esc(c.refrigerants.join(', '))+unvTag(c,'refrigerants')],['EEV support',c=>esc(c.eev_support)+unvTag(c,'eev_support')],['IP rating',c=>esc(c.ip_rating)+unvTag(c,'ip_rating')],['Manual',c=>c.links[0]?`<a href="${esc(c.links[0].url)}" target="_blank" rel="noopener">${esc(c.links[0].label)} ↗</a>`:'<span class="tag unv">Not found yet</span>']];
+  const row=(lab,vals)=>{const plain=vals.map(v=>v.replace(/<[^>]+>/g,'').trim());const same=plain.every(v=>v===plain[0]);return `<tr data-same="${same?1:0}"><td><b>${lab}</b></td>${vals.map(v=>`<td>${v||'<span class="sub">–</span>'}</td>`).join('')}</tr>`};
+  app(head+`<div class="panel scroll"><table class="cmp"><thead><tr><th>Setting</th>${cs.map(c=>`<th><a href="#${esc(c.id)}" style="font-size:16px;font-weight:700;color:var(--ink)">${esc(c.model)}</a><div><button data-rm="${esc(c.id)}" style="min-height:32px;padding:2px 10px;font-size:13px;margin-top:4px">Remove</button></div></th>`).join('')}</tr></thead><tbody>
+   <tr class="sec"><td colspan="${cs.length+1}">Hardware and documents</td></tr>${specRows.map(([l,f])=>row(l,cs.map(f))).join('')}
+   <tr class="sec"><td colspan="${cs.length+1}">Settings by function</td></tr>${fns.length?fns.map(fn=>row(esc(FN_LABEL(fn)),cs.map(c=>cell(c,fn)))).join(''):`<tr><td colspan="${cs.length+1}" class="empty">None of these controllers has a parameter list yet.</td></tr>`}
+  </tbody></table></div>
+  ${cs.some(c=>!P[c.id])?`<p class="sub">${esc(cs.filter(c=>!P[c.id]).map(c=>c.model).join(', '))}: no parameter list collected yet, so only hardware rows are filled.</p>`:''}`);
+  bindCmp();
+  document.querySelectorAll('[data-rm]').forEach(b=>b.addEventListener('click',()=>{cmp=cmp.filter(x=>x!==b.dataset.rm);saveCmp();viewCompare()}));
+  $('#clr')?.addEventListener('click',()=>{cmp=[];saveCmp();viewCompare()});
+  $('#only')?.addEventListener('change',e=>document.querySelectorAll('.cmp tr[data-same="1"]').forEach(r=>r.classList.toggle('hide',e.target.checked)));
+}
+function bindCmp(){$('#add').addEventListener('change',e=>{if(!e.target.value)return;cmp.push(e.target.value);if(cmp.length>4)cmp.shift();saveCmp();viewCompare()})}
+
+function route(){
+  const h=decodeURIComponent(location.hash.slice(1));
+  $('#nav-cat').toggleAttribute('aria-current',!h||h==='catalogue'||!!byId[h]);
+  $('#nav-cmp').toggleAttribute('aria-current',h==='compare');
+  $('#nav-acc').toggleAttribute('aria-current',['login','register','forgot','reset','account'].includes(h));
+  if(window.RDAuth&&RDAuth.route(h)){window.scrollTo(0,0);return}
+  if(h==='compare')viewCompare();else if(byId[h])viewController(byId[h]);else viewCatalogue();
+  window.scrollTo(0,0);
+}
+
+fetch('catalogue.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
+  D=d;for(const c of D.controllers)byId[c.id]=c;
+  for(const p of D.parameters)(P[p.c]??=[]).push(p);
+  for(const a of D.alarms)(A[a.c]??=[]).push(a);
+  cmp=cmp.filter(id=>byId[id]);saveCmp();
+  $('#built').textContent=`Data built ${D.built} from the project's seed spreadsheet.`;
+  $('#yr').textContent=new Date().getFullYear();
+  window.RDRoute=route;addEventListener('hashchange',route);route();
+}).catch(e=>{$('#loading').textContent='Could not load the catalogue data ('+e.message+'). Reload the page to try again.'});
+}
+</script>
+</body>
+</html>
