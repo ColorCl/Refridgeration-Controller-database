@@ -3,7 +3,7 @@ DAN-AKCH650: configured by menus in AK-ST 500 service tool (no parameter codes);
 DAN-EKC223: shares manual with EKC 224; parameters are the combined list, some may apply only to EKC 224.
 DAN-EKE1A/1B: shared EKE 1 manual is cut at 120k chars by the fetch tool and lacks min/max/default tables in reachable text; only access instructions added.
 DAN-AKPC551/781A/782A/AKSM800A/AKCH650: menu-based pack/system controllers without parameter codes; access + alarms only.
-DAN-AKPC781A/782A: alarm text appendix lies beyond the 120k-char fetch limit.
+DAN-AKPC781A/782A: alarm texts read from Appendix B (781A p. 130-131, 782A p. 148-149). These controllers have no keypad parameter codes (set up in AK-ST 500), so no parameter list.
 CAR-IR33/CAR-PJ32: parameter table read from the PDF pages 56-58 in a browser (visual read); time band and HACCP log entries summarised, check values against the manual.
 CAR-EASY/EASYCOMPACT: linked manual is the Russian edition; min/max/default values were not readable, codes and meanings only.
 CAR-MPXONE: parameter table pages 75-82 and alarm table page 89 read in a browser and added to the earlier list; the alarm table may continue after page 89.
