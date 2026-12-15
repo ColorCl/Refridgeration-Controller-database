@@ -1,0 +1,183 @@
+ACCESS|Long-press SET for 3 seconds to open the parameter (SEt) menu. If a password is active the display shows "PS" and the access code must be entered (access codes o05, o64 and P88, factory value 0 = no code). There are three access levels (3 = highest); the manual's R-W column shows which level can read or change each parameter. Short-press SET to save a changed value and step back out through the menu levels to exit.
+P|Thermostat|r00|Cut-out 1 (thermostat setpoint)|setpoint|r03|r02|2.0|°C
+P|Thermostat|r01|Differential 1|differential|0.1|20.0|2.0|K
+P|Thermostat|r02|Max cut-out limit|setpoint_max_limit|r03|50.0|50.0|°C
+P|Thermostat|r03|Min cut-out limit|setpoint_min_limit|-60.0|r02|-60.0|°C
+P|Thermostat|r04|Display readout adjustment|probe_calibration|-10.0|10.0|0.0|K
+P|Thermostat|r05|Temperature unit (0=°C, 1=°F)|display_unit|0|1|0|
+P|Thermostat|r09|S4 air OFF evap A adjustment|probe_calibration|-10.0|10.0|0.0|K
+P|Thermostat|r10|S3 air ON evap A adjustment|probe_calibration|-10.0|10.0|0.0|K
+P|Thermostat|r11|S5 evaporator A adjustment|probe_calibration|-10.0|10.0|0.0|K
+P|Thermostat|r12|Main switch (-1=manual, 0=stop, 1=start)|other|-1|1|0|
+P|Thermostat|r13|Night offset|other|-50.0|50.0|0.0|K
+P|Thermostat|r14|Thermostat mode (1=ON/OFF, 2=modulating)|other|1|2|1|
+P|Thermostat|r15|Thermostat sensor S4 %|other|0|100|100|%
+P|Thermostat|r16|Melt interval|other|0|10|1|h
+P|Thermostat|r17|Melt period|other|0|30|5|min
+P|Thermostat|r19|S2 gas outlet A adjustment|probe_calibration|-10.0|10.0|0.0|K
+P|Thermostat|r21|Cut-out 2|setpoint|-60.0|50.0|2.0|°C
+P|Thermostat|r53|S3 air ON evap B adjustment|probe_calibration|-10.0|10.0|0.0|K
+P|Thermostat|r59|S6 product temp adjustment|probe_calibration|-10.0|10.0|0.0|K
+P|Thermostat|r61|Thermostat sensor S4 % night|other|0|100|100|%
+P|Thermostat|r62|Air heater neutral zone|other|0.0|50.0|5.0|K
+P|Thermostat|r63|Air heater start delay|other|0|240|240|min
+P|Thermostat|r89|Food type preset (0=none, 1=vegetables, 2=dairy, 3=meat/fish, 4=frozen, 5=ice cream)|other|0|5|0|
+P|Thermostat|r93|Differential 2|differential|0.1|20.0|2.0|K
+P|Thermostat|r98|S4 frost protection|other|-60.0|50.0|-60.0|°C
+P|Alarm settings|A03|Alarm delay A|alarm_delay|0|240|30|min
+P|Alarm settings|A04|Door open alarm delay|door_alarm_delay|0|240|60|min
+P|Alarm settings|A12|Alarm delay pull-down A|alarm_delay_after_defrost|0|240|90|min
+P|Alarm settings|A13|High alarm limit 1|high_temp_alarm|-60.0|50.0|8.0|°C
+P|Alarm settings|A14|Low alarm limit 1|low_temp_alarm|-60.0|50.0|-30.0|°C
+P|Alarm settings|A20|High alarm limit 2|high_temp_alarm|-60.0|50.0|8.0|°C
+P|Alarm settings|A21|Low alarm limit 2|low_temp_alarm|-60.0|50.0|-30.0|°C
+P|Alarm settings|A22|S6 high alarm limit 1|high_temp_alarm|-60.0|50.0|8.0|°C
+P|Alarm settings|A23|S6 low alarm limit 1|low_temp_alarm|-60.0|50.0|-30.0|°C
+P|Alarm settings|A24|S6 high alarm limit 2|high_temp_alarm|-60.0|50.0|8.0|°C
+P|Alarm settings|A25|S6 low alarm limit 2|low_temp_alarm|-60.0|50.0|-30.0|°C
+P|Alarm settings|A26|S6 alarm delay|alarm_delay|0|240|60|min
+P|Alarm settings|A27|Alarm delay DI1|alarm_delay|0|240|30|min
+P|Alarm settings|A28|Alarm delay DI2|alarm_delay|0|240|30|min
+P|Alarm settings|A36|Alarm sensor S4 % A|other|0|100|100|%
+P|Alarm settings|A52|S6 alarm pull-down delay|alarm_delay_after_defrost|0|240|90|min
+P|Alarm settings|A53|Alarm delay B|alarm_delay|0|240|30|min
+P|Alarm settings|a01|Use product sensor S6 (0=no, 1=yes)|other|0|1|0|
+P|Compressor|c01|Min ON time|compressor_min_on_time|0|30|0|min
+P|Compressor|c02|Min OFF time|compressor_min_off_time|0|30|0|min
+P|Compressor|c05|Delay between compressors|compressor_start_delay|0|999|5|s
+P|Compressor|c08|Step control mode (1=sequential, 2=cyclic)|other|1|2|2|
+P|Compressor|c85|Comp. 2 control in thermostat band 2 (0=off, 1=on)|other|0|1|1|
+P|Defrost|d01|Defrost method (0=none, 1=electric, 2=hot gas, 4=air/off cycle, 5=electric pulsing)|defrost_type|0|5|1|
+P|Defrost|d02|Defrost stop limit|defrost_end_temp|0.0|50.0|6.0|°C
+P|Defrost|d03|Defrost start interval|defrost_interval|0|240|8|h
+P|Defrost|d04|Max defrost time|defrost_max_duration|d24|360|45|min
+P|Defrost|d05|Time staggering at power-up|other|0|240|0|min
+P|Defrost|d06|Drip-off time|drip_time|0|60|0|min
+P|Defrost|d07|Fan start delay|fan_delay_after_defrost|0|60|0|min
+P|Defrost|d08|Fan start temperature|other|-60.0|10.0|-5.0|°C
+P|Defrost|d09|Fan control during defrost (0=off, 1=on, 2=off at drip, 3=off at high temp)|fan_mode|0|3|1|
+P|Defrost|d10|Defrost stop method (0=time, 1=S5, 2=S4, 3=S5A and S5B)|other|0|3|0|
+P|Defrost|d16|Pump-down delay|other|0|60|0|min
+P|Defrost|d17|Drain delay|other|0|60|0|min
+P|Defrost|d18|Max thermostat run time|other|0|240|0|h
+P|Defrost|d21|Adaptive defrost mode (0=off, 1=monitoring, 2=skip day, 3=skip day/night, 4=full adaptive)|other|0|4|0|
+P|Defrost|d23|Hot gas injection delay|other|0|60|0|min
+P|Defrost|d24|Min defrost time|other|0|d04|0|min
+P|Defrost|d27|Rail heat during defrost (0=off, 1=on, 2=normal control)|other|0|2|1|
+P|Defrost|d28|Defrost stop limit 2|defrost_end_temp|0.0|50.0|6.0|°C
+P|Defrost|d29|Max defrost time 2|defrost_max_duration|d24|360|45|min
+P|Defrost|d40|Display delay after defrost|display_during_defrost|5|240|30|min
+P|Defrost|d41|Fan stop temperature|fan_stop_temp|-20.0|20.0|0.0|°C
+P|Defrost|d46|Fan ECO during defrost (1=ECO speed, 2=full speed)|other|1|2|2|
+P|Injection control|n09|Max superheat limit|superheat_setpoint|n10|20.0|12.0|K
+P|Injection control|n10|Min superheat limit|superheat_setpoint|2.0|n09|3.0|K
+P|Injection control|n11|MOP temperature|other|-60.0|15.0|15.0|°C
+P|Injection control|n13|EEV period time|other|3|6|6|s
+P|Fan control|F04|Fan stop high S5 temperature|fan_stop_temp|-60.0|50.0|50.0|°C
+P|Fan control|F05|Fan pulsing mode (0=none, 1=pulsing at cut-out, 2=pulsing at cut-out night)|fan_mode|0|2|0|
+P|Fan control|F06|Fan period time|other|1|120|5|min
+P|Fan control|F07|Fan ON cycle|other|0|100|100|%
+P|Fan control|F18|Fan speed min limit|other|0|100|70|%
+P|Fan control|F19|Fan speed max limit|other|0|100|100|%
+P|Fan control|F26|Fan speed differential|other|0.0|20.0|2.0|K
+P|Fan control|F27|Fan speed P-band|other|0.1|30.0|5.0|K
+P|Fan control|F28|Fan start time|other|0|240|0|s
+P|Fan control|F29|Fan speed up filter|other|0|999|10|s
+P|Fan control|F30|Fan speed down filter|other|0|999|300|s
+P|Fan control|F31|Fan full speed interval|other|0|96|0|h
+P|Fan control|F32|Fan full speed period|other|0|120|0|min
+P|Time schedule|t00|Defrost schedule enable (0=no, 1=yes)|other|0|1|0|
+P|Time schedule|t02|Defrost start 2 hour|other|0|23|0|h
+P|Time schedule|t12|Defrost start 2 minute|other|0|59|0|min
+P|Time schedule|t03|Defrost start 3 hour|other|0|23|0|h
+P|Time schedule|t13|Defrost start 3 minute|other|0|59|0|min
+P|Time schedule|t04|Defrost start 4 hour|other|0|23|0|h
+P|Time schedule|t14|Defrost start 4 minute|other|0|59|0|min
+P|Time schedule|t05|Defrost start 5 hour|other|0|23|0|h
+P|Time schedule|t15|Defrost start 5 minute|other|0|59|0|min
+P|Time schedule|t06|Defrost start 6 hour|other|0|23|0|h
+P|Time schedule|t16|Defrost start 6 minute|other|0|59|0|min
+P|Time schedule|t07|Clock hour|other|0|23|0|h
+P|Time schedule|t08|Clock minute|other|0|59|0|min
+P|Time schedule|t45|Clock date|other|1|31|1|
+P|Time schedule|t46|Clock month|other|1|12|1|
+P|Time schedule|t47|Clock year|other|0|100|0|
+P|Time schedule|t51-t57|Monday to Sunday follow schedule (0=no, 1=yes)|other|0|1|1|
+P|Time schedule|t58|Event 1 day hour|other|0|23|0|h
+P|Time schedule|t59|Event 1 day minute|other|0|59|0|min
+P|Time schedule|t60|Event 1 night hour|other|0|23|0|h
+P|Time schedule|t61|Event 1 night minute|other|0|59|0|min
+P|Time schedule|t62|Event 2 day hour|other|0|23|0|h
+P|Time schedule|t63|Event 2 day minute|other|0|59|0|min
+P|Time schedule|t64|Event 2 night hour|other|0|23|0|h
+P|Time schedule|t65|Event 2 night minute|other|0|59|0|min
+P|Time schedule|t66-t72|Monday to Sunday event (0=day, 1=night, 2=event 1, 3=event 2)|other|0|3|0|
+P|Humidity|h23|Humidity cut-in|other|0|100|70|%RH
+P|Humidity|h24|Humidity differential|other|1|30|5|%RH
+P|Humidity|h25|Humidity high alarm limit|other|0|100|100|%RH
+P|Humidity|h26|Humidity low alarm limit|other|0|100|0|%RH
+P|Humidity|h27|Humidity alarm delay|other|0|240|60|min
+P|Humidity|h28|Humidity control during defrost (0=no, 1=yes)|other|0|1|0|
+P|Humidity|h29|Humidity sensor min signal|other|0|h30|0|%RH
+P|Humidity|h30|Humidity sensor max signal|other|h29|100|100|%RH
+P|Humidity|h31|Humidity control mode (0=none, 1=humidifier, 2=dehumidifier)|other|0|2|0|
+P|Humidity|h32|Humidity max temperature|other|h33|70.0|70.0|°C
+P|Humidity|h33|Humidity min temperature|other|-5.0|h32|2.0|°C
+P|Miscellaneous|o01|Output delay at power-up|other|0|600|5|s
+P|Miscellaneous|o02|DI1 configuration|digital_input_config|0|30|0|
+P|Miscellaneous|o03|Network address|network_address|0|240|0|
+P|Miscellaneous|o04|Service pin (0=off, 1=on)|other|0|1|0|
+P|Miscellaneous|o05|Access code 3|password|0|999|0|
+P|Miscellaneous|o06|Temperature sensor type (0=Pt1000, 1=PTC1000, 2=NTC5k, 3=NTC10k, 4=user-defined)|other|0|4|0|
+P|Miscellaneous|o16|Max hold time|other|0|360|20|min
+P|Miscellaneous|o17|Display air S4 percentage|other|0|100|100|%
+P|Miscellaneous|o20|Pe transmitter minimum range|pressure_transmitter_range|-1.0|5.0|-1.0|bar
+P|Miscellaneous|o21|Pe transmitter maximum range|pressure_transmitter_range|6.0|200.0|12.0|bar
+P|Miscellaneous|o27|AO1 minimum voltage|other|0.0|o28|0.0|V
+P|Miscellaneous|o28|AO1 maximum voltage|other|o27|10.0|10.0|V
+P|Miscellaneous|o30|Refrigerant type selection|refrigerant_type|0|54|0|
+P|Miscellaneous|o37|DI2 configuration|digital_input_config|0|30|0|
+P|Miscellaneous|o38|Light control mode|other|1|5|1|
+P|Miscellaneous|o39|Light signal via network (0=off, 1=on)|other|0|1|0|
+P|Miscellaneous|o41|Rail heat ON cycle day|other|0|100|100|%
+P|Miscellaneous|o42|Rail heat ON cycle night|other|0|100|100|%
+P|Miscellaneous|o43|Rail heat period time|other|6|60|6|min
+P|Miscellaneous|o46|Case cleaning mode (0=off, 1=fans run, 2=cleaning)|other|0|2|0|
+P|Miscellaneous|o61|Application mode|other|1|9|1|
+P|Miscellaneous|o64|Access code 2|password|0|999|0|
+P|Miscellaneous|o67|Factory reset (0=off, 1=on)|other|0|1|0|
+P|Miscellaneous|o84|DI3 configuration|digital_input_config|0|30|0|
+P|Miscellaneous|o85|Rail heat control mode (0=on, 1=day/night timer, 2=dew point)|other|0|2|0|
+P|Miscellaneous|o86|Dew point minimum limit|other|-10.0|o87|2.0|°C
+P|Miscellaneous|o87|Dew point maximum limit|other|o86|50.0|12.0|°C
+P|Miscellaneous|o88|Rail heat minimum ON cycle|other|0|100|30|%
+P|Miscellaneous|o89|Injection restart delay with door open|other|0|240|30|min
+P|Miscellaneous|o90|Fan at forced closing|other|0|3|1|
+P|Miscellaneous|o97|Display readout (1=display air, 2=S6 product)|other|1|2|1|
+P|Miscellaneous|o98|Light at main switch off (0=off, 1=normal control)|other|0|1|0|
+P|Control|P41|Alarm relay priority|other|0|3|2|
+P|Control|P60|Blinds maximum open time|other|0|60|5|min
+P|Control|P65|Fan stop at blinds closing|other|0|300|0|s
+P|Control|P82|Rail heat PWM period time|other|4|60|10|s
+P|Control|P83|Refrigerant factor K1|other|-999|999|300|
+P|Control|P84|Refrigerant factor K2|other|-999|999|300|
+P|Control|P85|Refrigerant factor K3|other|-999|999|300|
+P|Control|P86|Max superheat liquid control A|superheat_setpoint|P87|20.0|3.0|K
+P|Control|P87|Min superheat liquid control A|superheat_setpoint|0.0|P86|1.0|K
+P|Control|P88|Access code 1|password|0|999|0|
+P|Control|P89|Display keyboard lock (0=none, 1=local, 2=network)|other|0|2|0|
+P|Control|P92|LLSV closing delay|other|0|300|5|s
+P|Output config|q02-q06|DO2 to DO6 function selection|other|0|17||
+P|Output config|q09|AO1 configuration|other|0|5|0|
+P|Manual control|q11|EEV manual override|other|0|100|0|%
+P|Manual control|q12-q27|Manual override of each output (compressor, fan, defrost, rail heat, alarm, light, valves, blinds, heater, humidifier)|other|0|1|0|
+P|Alarm priority|q28-q37|Alarm priorities per alarm group (0=disabled, 1=high, 2=medium, 3=low)|other|0|3||
+P|Alarm priority|q39|Food temperature sensor (1=thermostat air, 2=alarm air, 3=S3, 4=S6)|other|1|4|2|
+P|Manual control|q45|Liquid line solenoid override|other|0|1|0|
+P|Manual control|q46|Dehumidifier override|other|0|1|0|
+P|Manual control|q57|Fan speed override|other|0|100|0|%
+P|Leak detection|q59|Leak alarm action (0=none, 1=shutdown+fans off, 2=shutdown+fans on)|other|0|2|0|
+P|Manual control|q82|Leak shut-off valve override|other|0|1|0|
+P|Leak detection|q84|Leak alarm reset delay|other|0|300|0|min
+P|Leak detection|q85|Fan ECO at leak (1=ECO speed, 2=full speed)|other|1|2|2|
+A|A45|Standby: controller stopped by main switch|system/communication|Check main switch r12

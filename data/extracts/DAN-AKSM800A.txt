@@ -1,0 +1,18 @@
+ACCESS|Log in on the local screen with user name and password, or open the unit's IP address in a web browser (HTTPS recommended) and log in to StoreView Web. Settings are under the Configuration menu; the first admin user is created in the setup wizard (the manual gives no default user/password). Changes are stored in the unit database; new IP settings need "Press to Initialize" on the Comm screen. Controllers on the network have their own parameter lists, reached from the device list.
+A|Host Comm error|Host network communication failed|system/communication|Check host network cabling and settings between linked units
+A|Host count error|Unit(s) dropped off the host network|system/communication|Check connection and address switch of the missing unit
+A|I/O Network Fail|Communication to AK I/O failed|system/communication|Check I/O module wiring and network
+A|Flash Memory fail|System memory failure|system/communication|Contact Danfoss support
+A|Database Cleared|System database was cleared|other|Restore or re-import the database if not intended
+A|File Error|Critical file (e.g. device list) missing or not loaded|other|Reload files via software update or database import
+A|Alarm fail remote|Alarms could not be sent to remote service|system/communication|Check internet access and remote service subscription
+A|Alarm fail e-mail|Alarms could not be sent by e-mail|system/communication|Check mail server, login and recipients
+A|Alarm fail XML|Alarms could not be sent to XML service|system/communication|Check XML connection settings
+A|NTP Failure|Network time sync failed|system/communication|Check NTP server address and network
+A|Ram Disk Full|Working memory nearly full (mostly EDF files)|system/communication|Reduce loaded files or restart
+A|Freq Response On|Frequency response alarm active|other|Review alarm details and related device settings
+A|Ethernet Fail|Ethernet connection failed|system/communication|Check cable and port
+A|Static IP fail|Static IP could not be applied|system/communication|Check IP settings on Comm screen
+A|DHCP failure|No IP address from DHCP|system/communication|Check DHCP server or set fallback IP
+A|Load level high|System load high|system/communication|Reduce load or review configured functions
+A|History collection failure|History data not collected|system/communication|Check history configuration and devices

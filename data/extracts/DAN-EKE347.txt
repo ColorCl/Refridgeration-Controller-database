@@ -1,0 +1,104 @@
+ACCESS|Press Enter once on the home screen for the read-only Status menu. Press and hold Enter on the home screen to open Setup & service and log in with a password: Daily 100, Service 200, Commissioning 300 (factory values, change them in the Display menu). Press Back 1-3 times to return to the home screen, or press and hold Back to log out (also automatic after the login timeout).
+P|Reference|r12|Main switch on/off|other|0|1|0|
+P|Reference|R01|Liquid level setpoint|setpoint|0|100|50|%
+P|Reference|N07|Operation mode (master/slave/IO)|other|0|2|0|
+P|Alarm setup|a01|Upper level alarm limit|other|0|100|85|%
+P|Alarm setup|a02|Lower level alarm limit|other|0|100|15|%
+P|Alarm setup|a03|Upper level alarm delay|alarm_delay|0|999|50|s
+P|Alarm setup|a04|Lower level alarm delay|alarm_delay|0|999|10|s
+P|Alarm setup|a05|Upper level hysteresis|other|0|20|5|%
+P|Alarm setup|a06|Lower level hysteresis|other|0|20|3|%
+P|Alarm setup|a07|Level alarm mode (time or hysteresis)|other|0|1|0|
+P|Alarm setup|a08|Common alarm follow setting|other|0|3|0|
+P|Alarm setup|a12|Oscillation detect band|other|0|100|100|%
+P|Alarm setup|a13|Oscillation detect timeout|other|2|30|20|min
+P|Alarm setup|a14|IO lower level limit|other|0|100|5|%
+P|Alarm setup|a15|IO upper level limit|other|0|100|95|%
+P|Alarm setup|a16|IO lower level hysteresis|other|0|20|3|%
+P|Alarm setup|a17|IO upper level hysteresis|other|0|20|3|%
+P|Alarm setup|a18|IO lower delay|other|0|999|10|s
+P|Alarm setup|a19|IO upper delay|other|0|999|50|s
+P|Alarm setup|a20|IO level limit|other|0|100|50|%
+P|Alarm setup|a21|IO level delay|other|0|999|10|s
+P|Alarm setup|a22|IO level hysteresis|other|0|20|3|%
+P|Alarm setup|a23|IO level action (falling or rising)|other|0|1|0|
+P|Alarm setup|a25|Force pump off in stopped mode|other|0|1|0|
+P|Control|N03|Control method (on/off, P, PI)|other|0|2|2|
+P|Control|n35|Regulating principle (low or high side)|other|0|1|0|
+P|Control|n04|P-band|other|5|200|30|%
+P|Control|n05|Integration time Tn|other|60|600|400|s
+P|Control|n34|Neutral zone|other|0|25|2|%
+P|Control|N06|Difference (on/off control)|differential|0.5|25|2|%
+P|Control|n13|AKV/AKVA period time|other|3|15|6|s
+P|Control|n32|Max opening degree|other|1|100|100|%
+P|Control|n33|Min opening degree|other|0|99|0|%
+P|Display|o11|Language|other|0|8|0|
+P|Display|K01|Brightness|other|0|100|80|%
+P|Display|K05|Contrast|other|0|100|40|%
+P|Display|o17|Output indication (level or OD)|other|0|1|0|
+P|Display|K04|Login timeout|other|1|120|10|min
+P|Display|K06|Backlight timeout|other|0|120|2|min
+P|Display|o05|Password daily|password|0|999|100|
+P|Display|K02|Password service|password|0|999|200|
+P|Display|K03|Password commissioning|password|0|999|300|
+P|IO config|I09|System configuration (ICAD/AKV/NC)|other|0|4|0|
+P|IO config|o31|Level signal setup|other|0|3|0|
+P|IO config|o32|Voltage at low liquid level|other|0|10|0|V
+P|IO config|o33|Voltage at high liquid level|other|0|10|10|V
+P|IO config|I06|Current at low liquid level|other|0|20|4|mA
+P|IO config|I07|Current at high liquid level|other|0|20|20|mA
+P|IO config|o34|Valve position feedback setup|other|0|2|0|
+P|IO config|I02|Voltage at closed valve|other|0|10|0|V
+P|IO config|I03|Voltage at open valve|other|0|10|10|V
+P|IO config|I04|Current at closed valve|other|0|20|4|mA
+P|IO config|I05|Current at open valve|other|0|20|20|mA
+P|IO config|I18|Common alarm output setup|other|0|3|1|
+P|IO config|I08|Multiple valve setup|other|0|4|0|
+P|IO config|I13|Multiple valve pattern (parallel or sequence)|other|0|1|0|
+P|IO config|I10|Valve A capacity|other|0|100|50|%
+P|IO config|I11|Valve B capacity|other|0|100|50|%
+P|IO config|I12|Valve C capacity|other|0|100|30|%
+P|IO config|I17|ICAD takeover opening degree|other|0|100|80|%
+P|IO config|I19|IO module setup|other|0|1|0|
+P|Communication|G01|CAN ID|network_address|1|127|1|
+P|Communication|G02|CAN baud rate|baud_rate|0|5|4|
+P|Communication|G06|Modbus ID|network_address|0|120|1|
+P|Communication|G05|Modbus baud rate|baud_rate|0|8|6|
+P|Communication|G08|Modbus mode (8N1, 8E1, 8N2)|other|0|2|1|
+P|Communication|G07|Modbus mapping (operation or setup)|other|0|1|0|
+P|Communication|G09|Valve B CAN ID|other|1|127|2|
+P|Communication|G10|Valve C CAN ID|other|1|127|3|
+P|Communication|G11|IO module CAN ID|other|1|127|4|
+P|Service|o18|Manual mode on/off|other|0|1|0|
+P|Service|o45|Manual opening degree|other|0|100|50|%
+P|Service|B06|Manual high alarm|other|0|1|0|
+P|Service|B07|Manual common alarm|other|0|1|1|
+P|Service|B08|Manual low alarm|other|0|1|0|
+P|Service|B09|Apply factory defaults|other|0|1|0|
+A|E1|Internal error|system/communication|Restart; replace controller if it persists
+A|E21|Level signal out of range|sensor|Check level transmitter wiring and signal range
+A|E22|Valve position signal out of range|other|Check valve feedback wiring and range
+A|E95|Sensor supply overload|sensor|Check for short or excess load on sensor supply
+A|E96|AKS 4100 error|sensor|Check AKS 4100 transmitter and connection
+A|E97|Too much current on AI3|sensor|Check AI3 wiring
+A|E98|Too much current on AI4|sensor|Check AI4 wiring
+A|E99|DO4 overload|other|Check DO4 load and wiring
+A|A1|Upper level limit exceeded|other|Check liquid inflow and upper limit
+A|A2|Lower level limit exceeded|other|Check liquid supply and lower limit
+A|A45|Standby mode|other|Set main switch to run
+A|A80|Valve B CAN ID conflict|system/communication|Give valve B a unique CAN ID
+A|A81|Valve C CAN ID conflict|system/communication|Give valve C a unique CAN ID
+A|A82|IO module CAN ID conflict|system/communication|Give the IO module a unique CAN ID
+A|A83|IO module communication error|system/communication|Check CAN connection to IO module
+A|A85|Communication to master lost|system/communication|Check CAN connection to master
+A|A86|Min/max opening degree conflict|other|Min opening must be below max
+A|A87|Common alarm hardware conflict|other|Check common alarm output setup
+A|A88|Control method conflict|other|Check control method on all controllers
+A|A89|Multiple valve setup conflict|other|Check multiple valve setup and pattern
+A|A90|Valve C alarm|other|Inspect valve C and drive
+A|A91|Valve B alarm|other|Inspect valve B and drive
+A|A92|Oscillation in level signal|other|Adjust P-band/Tn; check for unstable level
+A|A96|Valve position alarm|other|Check valve, drive and feedback
+A|A97|Multiple valve capacity alarm|other|Check valve capacity settings
+A|A98|Valve C communication error|system/communication|Check CAN wiring and ID of valve C
+A|A99|Valve B communication error|system/communication|Check CAN wiring and ID of valve B

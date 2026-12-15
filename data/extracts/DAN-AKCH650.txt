@@ -1,0 +1,13 @@
+ACCESS|Settings are made with the AK-ST 500 Service Tool on a PC connected to the network plug on the controller front, or from a system manager; there is no code-based keypad menu on the controller itself. Log in as user SUPV (default access code 123). Open Configuration with the orange spanner button, go to Lock/Unlock configuration and set it to Unlocked before changing inputs/outputs; changes take effect when the configuration is locked again. Access codes are changed under Authorization.
+A|Oil pressure safety|Oil pressure safety input tripped|pressure|Check oil pressure and pump; reset the safety switch
+A|Over current safety|Motor overcurrent input tripped|other|Check motor load and wiring
+A|Motor protect. safety|Motor protection input tripped|other|Check motor protector and thermal overload
+A|Disch. temp. safety|Discharge gas temperature safety tripped|temperature|Check discharge temperature and cooling
+A|Disch. press. safety|Discharge pressure safety tripped|pressure|Check condenser and discharge pressure
+A|General safety|General compressor safety circuit open|other|Check safety circuit wiring and devices
+A|VSD comp. error|Compressor variable speed drive error|other|Check the drive for fault codes
+A|Flow switch|No flow on cold pump|other|Check pump operation and flow switch
+A|Cold pump monitoring|Cold pump monitoring input tripped|other|Check pump and its monitoring signal
+A|Fan protection|Fan protection input tripped|other|Check fan motor and protection device
+A|VSD Cond. protection|Condenser drive protection tripped|other|Check the condenser fan drive
+A|DI Alarm 1-10|General digital alarm input active|door/DI|Check the connected device and input wiring

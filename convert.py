@@ -55,7 +55,8 @@ for c in sheet(wb, 'Controllers'):
       'display': c['display'], 'ip_rating': c['ip_rating'], 'manual_title': c['manual_title'],
       'manual_doc_id': c['manual_doc_id'], 'manual_version_date': c['manual_version_date'] and str(c['manual_version_date']),
       'manual_language': c['manual_language'], 'links': links, 'official_manual': bool(urls(c.get('manual_url'))),
-      'verified_fields': split(c['verified_fields'], ','), 'unverified_fields': unv_tags, 'unverified_text': unv_text, 'note': note})
+      'verified_fields': split(c['verified_fields'], ','), 'unverified_fields': unv_tags, 'unverified_text': unv_text, 'note': note,
+      'param_access': c.get('param_access'), 'param_access_ok': c.get('param_access_verified') == 'yes'})
 def src(r):
     u = r.get('source_url') or ''
     if not u: return None, None
@@ -65,12 +66,12 @@ for p in sheet(wb, 'Parameters'):
     u, lab = src(p)
     params.append({'c': p['controller_id'], 'group': p['menu_group'], 'code': p['code'] and str(p['code']),
       'desc': p['description'], 'fn': p['canonical_function'], 'min': p['min'], 'max': p['max'], 'def': p['default'],
-      'unit': p['unit'], 'notes': clean_text(p['notes']), 'ok': p['verified'] == 'yes', 'src': u, 'srcNote': lab})
+      'unit': p['unit'], 'notes': clean_text(p['notes']), 'ok': p['verified'] == 'yes', 'auto': p['verified'] == 'auto', 'src': u, 'srcNote': lab})
 alarms = []
 for a in sheet(wb, 'Alarms'):
     u, lab = src(a)
     alarms.append({'c': a['controller_id'], 'code': a['code'] and str(a['code']), 'desc': a['description'],
-      'cat': a['category'], 'action': clean_text(a['action_or_cause']), 'ok': a['verified'] == 'yes', 'src': u, 'srcNote': lab})
+      'cat': a['category'], 'action': clean_text(a['action_or_cause']), 'ok': a['verified'] == 'yes', 'auto': a['verified'] == 'auto', 'src': u, 'srcNote': lab})
 for x in params + alarms:
     for k, v in list(x.items()):
         if isinstance(v, (int, float)) and not isinstance(v, bool): x[k] = str(v)

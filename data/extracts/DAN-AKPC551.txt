@@ -1,0 +1,27 @@
+ACCESS|Hold Enter for 2 seconds to get the password prompt, set the code with the arrow keys and confirm with Enter. Factory codes: 100 = level 1 (end user), 200 = level 2 (installer), 300 = level 3 (configuration). Settings are in plain-text menus (no parameter codes). Press X to go back; settings are stored when confirmed with Enter.
+A|Standby mode (Main sw. OFF)|Control stopped by main switch|other|Set main switch ON; check any external main switch
+A|PoA / PoB sensor error|Suction pressure transmitter A or B defective|sensor|Check transmitter wiring and signal
+A|S4A / S4B sensor error|Media temperature sensor S4A or S4B defective|sensor|Check sensor and wiring
+A|SsA / SsB sensor error|Suction gas temperature sensor defective|sensor|Check sensor and wiring
+A|SdA / SdB sensor error|Discharge gas temperature sensor defective|sensor|Check sensor and wiring
+A|Pc sensor error|Condensing pressure transmitter defective|sensor|Check transmitter wiring and signal
+A|S7 sensor error|Condenser media temperature sensor defective|sensor|Check sensor and wiring
+A|Sc3 sensor error|Outdoor air temperature sensor defective|sensor|Check sensor and wiring
+A|Sd Comp. 1A / 1B sensor error|Discharge sensor on digital scroll/stream compressor defective|sensor|Check that compressor's Sd sensor
+A|Saux sensor error|General thermostat sensor defective|sensor|Check sensor and wiring
+A|Refrigerant not selected|No refrigerant chosen|other|Select refrigerant in settings
+A|Output in manual mode|An output is set to manual|other|Set the output back to Auto
+A|IO configuration error|Functions not assigned to hardware IO|system/communication|Check IO summary for "!" marks
+A|GA1-GA3 "alarm text"|General DI alarm input active (user text)|door/DI|Check the device behind the DI
+A|PoA / PoB Low suction pressure|Suction pressure below min safety limit; compressors cut out|pressure|Check charge, valves and load
+A|LP A / LP B safety switch cut out|Low-pressure switch tripped|pressure|Check LP switch and system pressure
+A|PoA / PoB High suction pressure|Suction pressure above alarm limit|pressure|Check load and capacity
+A|SsA / SsB High superheat|Suction superheat too high|temperature|Check expansion valves and feed
+A|SsA / SsB Low superheat|Suction superheat too low|temperature|Check expansion valves and feed
+A|SdA / SdB High discharge temp.|Discharge temperature near safety limit|temperature|Check condenser, cooling and compressor
+A|Comp. 1A / 1B High disch. temp|High discharge temperature on digital/stream compressor|temperature|Check that compressor's cooling
+A|Compressor safety cut out|Compressor safety input opened|other|Check that compressor's safety circuit
+A|Pc High condensing pressure|Condensing pressure at high safety limit|pressure|Check condenser fans, airflow and charge
+A|HP safety switch cutout|High-pressure switch tripped|pressure|Check HP switch and condenser
+A|Common fan safety cut out|Common condenser fan safety fault|other|Check fan safety circuit and motors
+A|Fan 1-8 safety cut out|Individual fan safety fault|other|Check that fan's safety circuit and motor
