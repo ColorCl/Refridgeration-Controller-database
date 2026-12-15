@@ -8,7 +8,7 @@ CAR-IR33/CAR-PJ32: parameter table read from the PDF pages 56-58 in a browser (v
 CAR-EASY/EASYCOMPACT: linked manual is the Russian edition; min/max/default values were not readable, codes and meanings only.
 CAR-MPXONE: parameter table pages 75-82 and alarm table page 89 read in a browser and added to the earlier list; the alarm table may continue after page 89.
 CAR-UCHILLER: parameter tables (pages 86-93) and alarm list (pages 110-111) read in a browser; read-only dashboard values and the speed drive alarm log left out.
-CAR-EVDEVOLUTIONTWIN: access text taken from the EVD evolution (single) manual; parameter and alarm tables of the twin manual not read yet.
+CAR-EVDEVOLUTIONTWIN: driver A parameter table (p. 36-41) and alarm table (p. 51-52) read from the twin manual; driver B table (p. 42-46) not copied separately (same parameters). The "Unit of measure" row at the foot of p. 38 was not legible and is left out.
 CAR-UCHILLER3: full pLD keypad parameter list (p. 23-24) and alarm table A001-A111 (p. 73-75). The longer pGD list (p. 25-40, EEV driver settings etc.) is only partly included.
 CAR-EVDICE, CAR-CPCO, CAR-PCOWEB, CAR-PR300, CAR-PR300T: manuals longer than the fetch limit and/or application-dependent (cpCO programmable, pCOWeb gateway); not extracted.
 Carel in general: full tables need the PDF read locally (e.g. pdftotext on Kim's PC), the web fetch stops at 120k characters.

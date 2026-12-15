@@ -1,1 +1,115 @@
-ACCESS|Press Esc until the standard screen appears, then press Prg to reach the password screen (starts at 0001). Press Enter and type the password, 22 for Service or 66 for Manufacturer, from the rightmost digit, confirming each digit with Enter. Choose a parameter with UP/DOWN, Enter to edit, UP/DOWN to change and Enter to save. Esc exits; the display returns to standard mode after 5 minutes without input.
+ACCESS|Press Esc until the standard screen appears, then press Prg to reach the password screen (starts at 0001). Press Enter and type the password, 22 for Service or 66 for Manufacturer, from the rightmost digit, confirming each digit with Enter. Choose a parameter with UP/DOWN, Enter to edit, UP/DOWN to change and Enter to save. Esc exits; the display returns to standard mode after 5 minutes without input. The parameter table below is the driver A table (manual section 8.1); driver B has its own table with the same parameters (section 8.2). Choose the driver with the A/B key on the display; parameters marked CO in the manual are shared by both drivers.
+P|Configuration||Network address|network_address|1|207|pLAN 30, others 198|
+P|Configuration||Refrigerant (0 = user defined, 1-26 = R22, R134a, R404A, R407C, R410A ... R23)|refrigerant_type|0|26|R404A|
+P|Configuration||Valve type (0 = user defined, 1 = CAREL E2V, 2-23 = Alco, Sporlan, Danfoss models, 24 = disabled)||0|24|CAREL E2V|
+P|Configuration||Probe S1 type (ratiometric 0-5 V or electronic 4-20 mA pressure transducers)|pressure_transmitter_range|||Ratiometric -1 to 9.3 barg|
+P|Configuration||Main control (cabinet/cold room, CO2, AC/chiller, EPR, hot gas bypass, gas cooler, positioner, programmable, liquid level; 0-26)||0|26|Multiplexed showcase/cold room|
+P|Configuration||Probe S2 type (CAREL NTC, NTC-HT, combined NTC, 0-10 V, NTC-LT)||0|5|CAREL NTC|
+P|Configuration||Auxiliary control (disabled, high condensing temp. protection on S3, modulating thermostat on S4, backup probes S3/S4, subcooling, inverse HiTcond)||0|10|Disabled|
+P|Configuration||Probe S3 type (ratiometric 0-5 V or electronic 4-20 mA, 24 = CAREL liquid level)||0|24|Ratiometric -1 to 9.3 barg|
+P|Configuration||Relay configuration (disabled, alarm, solenoid, valve + alarm, reversed alarm, valve status, direct command, faulty closure)||1|9|Alarm relay|
+P|Configuration||Probe S4 type (CAREL NTC, NTC-HT, combined NTC, NTC-LT)||0|5|CAREL NTC|
+P|Configuration||DI2 configuration (disabled, valve optimisation after defrost, battery alarm, valve forced open, regulation start/stop, backup, security)|digital_input_config|1|7|Regulation start/stop (tLAN/RS485), Regulation backup (pLAN)|
+P|Configuration||Display main variable 1 (valve opening, superheat, pressures, temperatures, probe readings ...)||1|23|Superheat|
+P|Configuration||Display main variable 2||1|23|Valve opening|
+P|Configuration||S1 probe alarm management (no action, valve forced closed, valve at fixed position)||1|3|Valve at fixed position|
+P|Configuration||S2 probe alarm management (no action, valve forced closed, valve at fixed position)||1|3|Valve at fixed position|
+P|Configuration||S3 probe alarm management||1|3|No action|
+P|Configuration||S4 probe alarm management||1|3|No action|
+P|Configuration||DI1 configuration (as DI2)|digital_input_config|1|7|Regulation start/stop (tLAN/RS485), Regulation backup (pLAN)|
+P|Configuration||Language (Italian, English)||||Italian|
+P|Configuration||Auxiliary refrigerant (-1 = user defined, 0 = same as main regulation, 1-26 refrigerant list)||-1|26|R404A|
+P|Probes||S1 calibration offset|probe_calibration|-85 (-1233)|85 (1233)|0|barg (psig), mA
+P|Probes||S1 calibration gain on 4-20 mA||-20|20|1|
+P|Probes||S1 pressure minimum value|pressure_transmitter_range|-20 (-290)|S1 pressure max|-1|barg (psig)
+P|Probes||S1 pressure maximum value|pressure_transmitter_range|S1 pressure min|200 (2900)|9.3|barg (psig)
+P|Probes||S1 alarm minimum pressure||-20 (-290)|S1 alarm max|-1|barg (psig)
+P|Probes||S1 alarm maximum pressure||S1 alarm min|200 (2900)|9.3|barg (psig)
+P|Probes||S2 calibration offset|probe_calibration|-20 (-36)|20 (36)|0|°C (°F), volt
+P|Probes||S2 calibration gain on 0-10 V||-20|20|1|
+P|Probes||S2 alarm minimum temperature||-85 (-121)|S2 alarm max|-50|°C (°F)
+P|Probes||S2 alarm maximum temperature||S2 alarm min|200 (392)|105|°C (°F)
+P|Probes||S3 calibration offset|probe_calibration|-60 (-870)|60 (870)|0|barg (psig)
+P|Probes||S3 calibration gain on 4-20 mA||-20|20|1|
+P|Probes||S3 pressure minimum value|pressure_transmitter_range|-20 (-290)|S3 pressure max|-1|barg (psig)
+P|Probes||S3 pressure maximum value|pressure_transmitter_range|S3 pressure min|200 (2900)|9.3|barg (psig)
+P|Probes||S3 alarm minimum pressure||-20 (-290)|S3 alarm max|-1|barg (psig)
+P|Probes||S3 alarm maximum pressure||S3 alarm min|200 (2900)|9.3|barg (psig)
+P|Probes||S4 calibration offset|probe_calibration|-20 (-36)|20 (36)|0|°C (°F)
+P|Probes||S4 alarm minimum temperature||-85 (-121)|S4 alarm max|-50|°C (°F)
+P|Probes||S4 alarm maximum temperature||S4 alarm min|200 (392)|105|°C (°F)
+P|Probes||Maximum difference S1/S3 (pressure)||0|200 (2900)|0|bar (psig)
+P|Probes||Maximum difference S2/S4 (temperature)||0|180 (324)|0|°C (°F)
+P|Control||Superheat set point|superheat_setpoint|LowSH threshold|180 (324)|11|K (°F)
+P|Control||Valve opening at start-up (evaporator/valve capacity ratio)||0|100|50|%
+P|Control||Valve open in standby (0 = closed, 1 = open as per Valve position in standby)||0|1|0|
+P|Control||Valve position in standby (0 = 25%, 1-100 = % opening)||0|100|0|%
+P|Control||Hot gas bypass temperature set point||-85 (-121)|200 (392)|10|°C (°F)
+P|Control||Hot gas bypass pressure set point||-20 (-290)|200 (2900)|3|barg (psig)
+P|Control||EPR pressure set point||-20 (-290)|200 (2900)|3.5|barg (psig)
+P|Control||PID proportional gain||0|800|15|
+P|Control||PID integral time||0|1000|150|s
+P|Control||PID derivative time||0|800|5|s
+P|Control||LowSH protection threshold||-40 (-72)|SH set point|5|K (°F)
+P|Control||LowSH protection integral time||0|800|15|s
+P|Control||LOP protection threshold||-85 (-121)|MOP threshold|-50|°C (°F)
+P|Control||LOP protection integral time||0|800|0|s
+P|Control||MOP protection threshold||LOP threshold|200 (392)|50|°C (°F)
+P|Control||MOP protection integral time||0|800|20|s
+P|Control||Enable manual valve positioning||0|1|0|
+P|Control||Manual valve position||0|9999|0|step
+P|Control||Liquid level set point||0|100|50|%
+P|Special||HiTcond threshold (programmable control)||-85 (-121)|200 (392)|80|°C (°F)
+P|Special||HiTcond integral time (programmable control)||0|800|20|s
+P|Special||Modulating thermostat set point (programmable control)||-85 (-121)|200 (392)|0|°C (°F)
+P|Special||Modulating thermostat differential (programmable control)||0.1 (0.2)|100 (180)|0.1|°C (°F)
+P|Special||Modulating thermostat SH set point offset (programmable control)||0|100 (180)|0|K (°F)
+P|Special||Coefficient A for CO2 control||-100|800|3.3|
+P|Special||Coefficient B for CO2 control||-100|800|-22.7|
+P|Special||Force manual tuning (0 = no, 1 = yes)||0|1|0|
+P|Special||Tuning method (0-100 automatic, 101-141 manual selection, 255 PID model identified)||0|255|0|
+P|Special||Network settings (0 = 4800, 1 = 9600, 2 = 19200 bit/s)|baud_rate|0|2|2|bit/s
+P|Special||Power supply mode (0 = 24 Vac, 1 = 24 Vdc)||0|1|0|
+P|Special||Enable single mode on twin (0 = twin, 1 = single)||0|1|0|
+P|Special||Stop manual positioning if network error (0 = normal operation, 1 = stop)||0|1|0|
+P|Special||Programmable regulation configuration||0|32767|0|
+P|Special||Programmable regulation input||0|32767|0|
+P|Special||Programmable SH regulation options||0|32767|0|
+P|Special||Programmable regulation set point||-800 (-11603)|800 (11603)|0|
+P|Special||Customised refrigerant: dew and bubble curve coefficients a-f high/low (only for refrigerant 0 = user defined)||-32768|32767||
+P|Special||Faulty closure alarm status (0/1)||0|1|0|
+P|Alarm configuration||Low superheat alarm delay (LowSH, 0 = alarm disabled)|alarm_delay|0|18000|300|s
+P|Alarm configuration||Low evaporation temperature alarm delay (LOP, 0 = alarm disabled)|alarm_delay|0|18000|300|s
+P|Alarm configuration||High evaporation temperature alarm delay (MOP, 0 = alarm disabled)|alarm_delay|0|18000|600|s
+P|Alarm configuration||High condensing temperature alarm delay (HiTcond, programmable control)|alarm_delay|0|18000|600|s
+P|Alarm configuration||Low suction temperature alarm threshold|low_temp_alarm|-60 (-76)|200 (392)|-50|°C (°F)
+P|Alarm configuration||Low suction temperature alarm delay (0 = alarm disabled)|alarm_delay|0|18000|300|s
+P|Valve||EEV minimum steps||0|9999|50|step
+P|Valve||EEV maximum steps||0|9999|480|step
+P|Valve||EEV closing steps||0|9999|500|step
+P|Valve||EEV rated speed||1|2000|50|step/s
+P|Valve||EEV rated current||0|800|450|mA
+P|Valve||EEV holding current||0|250|100|mA
+P|Valve||EEV duty cycle||1|100|30|%
+P|Valve||Synchronise position in opening||0|1|1|
+P|Valve||Synchronise position in closing||0|1|1|
+A|Probe S1|Probe S1 faulty or outside the set alarm range|sensor|Automatic reset; effect depends on Probe S1 alarm management; check probe connections and the Pressure S1 min/max alarm values
+A|Probe S2|Probe S2 faulty or outside the set alarm range|sensor|Automatic reset; effect depends on Probe S2 alarm management; check probe connections and the Temperature S2 min/max alarm values
+A|Probe S3|Probe S3 faulty or outside the set alarm range|sensor|Automatic reset; effect depends on Probe S3 alarm management; check probe connections and the Pressure S3 min/max alarm values
+A|Probe S4|Probe S4 faulty or outside the set alarm range|sensor|Automatic reset; effect depends on Probe S4 alarm management; check probe connections and the Temperature S4 min/max alarm values
+A|LowSH|Low superheat protection activated|temperature|Automatic reset; check LowSH protection threshold and alarm delay
+A|LOP|Low evaporation temperature (LOP) protection activated|temperature|Automatic reset; check LOP protection threshold and alarm delay
+A|MOP|High evaporation temperature (MOP) protection activated|temperature|Automatic reset; check MOP protection threshold and alarm delay
+A|Low suction temperature|Threshold and delay time exceeded|temperature|Automatic reset, no effect on control; check threshold and delay parameters
+A|EEPROM damaged|EEPROM for operating and/or unit parameters damaged|system/communication|Total shutdown, not self-resetting; replace the controller / contact service
+A|EEV motor error|Valve motor fault or not connected|other|Control interrupted, automatic reset; check motor connections, switch controller off and on
+A|LAN error|LAN network communication or connection error (NET LED flashing or off)|system/communication|Control based on DI1/DI2, automatic reset; check network address and that the pCO is on
+A|Display connection error|No communication between controller and display (ERROR message)|system/communication|No effect on control; check controller/display and connectors
+A|Driver B disconnected|Connection error, driver B|system/communication|Driver B forced closing, automatic reset; replace the controller
+A|Alarms active on driver A|Generic error, driver A (red alarm LED A)|other|See the alarm list for driver A
+A|Alarms active on driver B|Generic error, driver B (red alarm LED B)|other|See the alarm list for driver B
+A|Battery discharged|Battery discharged or faulty, or electrical connection interrupted|system/communication|Replace the battery if the alarm stays more than 3 hours (EVBAT00500 recharge time)
+A|Adaptive control ineffective|Tuning failed|other|No effect, automatic reset; change the Main control parameter
+A|Wrong power supply mode|DC power supply with Power supply mode set to AC|system/communication|Total shutdown; check Power supply mode parameter and supply
+A|Pressure difference|Maximum pressure difference threshold exceeded (S1-S3)|pressure|Check probe connections and the Probe S1/S3 alarm management and min/max alarm parameters
+A|Temperature difference|Maximum temperature difference threshold exceeded (S2-S4)|temperature|Automatic reset; effect depends on Probe S2/S4 alarm management; check probe connections and the Temperature S2/S4 min/max alarm values
