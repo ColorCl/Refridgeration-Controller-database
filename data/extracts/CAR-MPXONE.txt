@@ -1,0 +1,108 @@
+ACCESS|Hold PRG for 3 seconds on the standard display to get the password prompt (PSd). Press PRG, set the password with UP/DOWN and confirm with PRG: user (PDU), service 22 (PDS) or manufacturer 44 (PDM); the manual's quick example uses 33. Browse categories with UP/DOWN, open with PRG, change with UP/DOWN and save with PRG. Exit with ESC then PRG, or hold PRG for 3 seconds; the display returns by itself after about 1 minute without key presses.
+P|Display|/5|Unit of measure (0 = °C/barg, 1 = °F/psig)|display_unit|0|1|0|
+P|Display|/6|Display decimal point (0 = yes, 1 = no)|other|0|1|0|
+P|Display|/t|Show alarms on remote display|other|0|1|0|
+P|Display|/t1|User terminal display selection|other|0|16|9|
+P|Display|/t2|Remote display selection|other|0|16|0|
+P|Connectivity|PDM|Manufacturer password|password|0|99|44|
+P|Connectivity|PDS|Service password|password|0|99|22|
+P|Connectivity|PDU|User password|password|0|99||
+P|Connectivity|H5|Enable keypad and NFC functions|other|0|1|1|
+P|Connectivity|H8|Buzzer enable|other|0|1|1|
+P|Commissioning|In|Unit type (0 = secondary, 1 = main)|other|0|1|0|
+P|Commissioning|Sn|Number of secondary units in local network|other|0|9|0|
+P|Commissioning|H0|Serial / main-secondary network address|network_address|1|247|199|
+P|Commissioning|H3|BMS protocol (0 = CAREL, 1 = Modbus)|other|0|1|1|
+P|Probes|/P1|Probe type group 1 (S1-S3)|other|0|1|1|
+P|Probes|/P2|Probe type group 2 (S4, S5)|other|0|6|6|
+P|Probes|/P3|Probe type group 3 (S6)|other|0|6|1|
+P|Probes|/P5|Probe type group 5 (S8)|other|1|6|6|
+P|Probes|/FA|Outlet temperature probe (Sm) assignment|other|-4|8|1|
+P|Probes|/Fb|Defrost temperature probe (Sd) assignment|other|-4|8|2|
+P|Probes|/Fc|Intake temperature probe (Sr) assignment|other|-4|8|3|
+P|Probes|/Fd|Superheated gas probe (tGS) assignment|other|-4|8|0|
+P|Probes|/FE|Saturated evaporation pressure/temperature probe assignment|other|-4|8|0|
+P|Probes|/FF|Defrost probe 2 (Sd2) assignment|other|-4|8|0|
+P|Probes|/UE|Max reading of evaporation pressure probe|pressure_transmitter_range|/LE|200|9.3|barg
+P|Probes|/LE|Min reading of evaporation pressure probe|pressure_transmitter_range|-1|/UE|-1|barg
+P|Probes|/cA|Outlet probe (Sm) calibration|probe_calibration|-20|20|0|K
+P|Probes|/cb|Defrost probe (Sd) calibration|probe_calibration|-20|20|0|K
+P|Probes|/cc|Intake probe (Sr) calibration|probe_calibration|-20|20|0|K
+P|Probes|/2|Probe measurement stability|other|1|15|9|
+P|Probes|/4|Virtual probe mix (0 = outlet, 100 = intake)|other|0|100|0|%
+P|Valve|P1|Electronic valve type|other|0|6|0|
+P|Valve|PH|Refrigerant type|refrigerant_type|0|47|3|
+P|Valve|P10|Close solenoid on low superheat / low suction temperature|other|0|1|1|
+P|Valve|PM5|Close solenoid valve on MOP|other|0|1|0|
+P|Digital inputs|DIA|Immediate external alarm input|digital_input_config|-1|5|0|
+P|Digital inputs|DIb|Delayed external alarm input|digital_input_config|-1|5|0|
+P|Digital inputs|DIc|Enable defrost input|digital_input_config|-1|5|0|
+P|Digital inputs|DId|Start defrost input|digital_input_config|-1|5|0|
+P|Digital inputs|DIE|Door switch input (stops control)|digital_input_config|-1|5|0|
+P|Digital inputs|DIF|Remote ON/OFF input|digital_input_config|-1|5|0|
+P|Digital inputs|DIG|Curtain switch input|digital_input_config|-1|5|0|
+P|Digital inputs|DIL|Timed digital input|digital_input_config|-1|5|0|
+P|Digital inputs|DIM|Standby mode input|digital_input_config|-1|5|0|
+P|Digital inputs|DIn|Clean mode input|digital_input_config|-1|5|0|
+P|Digital inputs|DIo|Working parameter set change input|digital_input_config|-1|5|0|
+P|Digital inputs|DIP|Door switch input without control stop|digital_input_config|-1|5|0|
+P|Digital inputs|DIr|Start/stop defrost input|digital_input_config|-1|5|0|
+P|Digital inputs|A9|Digital input broadcast from main to secondaries|digital_input_config|-1|5|1|
+P|Digital inputs|rIA-rIr|Digital input logic (0 = direct, 1 = reverse)|other|0|1|0|
+P|Outputs|DOA|Output for solenoid/compressor|other|0|4|3|
+P|Outputs|DOb|Output for alarm|other|0|4|0|
+P|Outputs|DOc|Output for auxiliary|other|0|4|0|
+P|Outputs|DOd|Auxiliary output serving main (secondaries)|other|0|4|0|
+P|Outputs|DOE|Output for light|other|0|4|4|
+P|Outputs|DOF|Light output serving main (secondaries)|other|0|4|0|
+P|Outputs|DOG|Output for defrost|other|0|4|1|
+P|Outputs|DOH|Output for auxiliary evaporator defrost|other|0|4|0|
+P|Outputs|DOI|Output for evaporator fans|other|0|4|2|
+P|Outputs|DOo|Output for timed function|other|0|4|0|
+P|Outputs|DOP|Output for drain heater|other|0|4|0|
+P|Outputs|DOQ|Output for anti-sweat heater|other|0|4|0|
+P|Outputs|DOS|Output for generic on/off stage|other|0|4|0|
+P|Outputs|rOA-rOP|Digital output logic (0 = direct, 1 = reverse)|other|0|1|0|
+P|Outputs|/AA|Analogue output for modulating evaporator fans|other|0|2|0|
+P|Outputs|/Ab|Analogue output for modulating valve|other|0|2|0|
+P|Outputs|/Ac|Analogue output for modulating anti-sweat heaters|other|0|2|0|
+P|Outputs|/Ad|Analogue output for generic modulating function|other|0|2|0|
+P|Outputs|H9|Output switched by time bands (0 = light, 1 = AUX)|other|0|1|0|
+P|Outputs|H14|Light on-time after door closes|other|0|240|0|min
+P|Alarms|Ad|High/low temperature alarm delay|alarm_delay|0|240|120|min
+P|Alarms|Add|High temperature alarm bypass with door open|other|1|240|30|min
+P|Alarms|Tdoor|Door open alarm delay|door_alarm_delay|1|240|30|min
+P|Alarms|dIt|Timed input duration|other|0|999|0|min
+P|Alarms|CLt|Max clean mode time|other|0|999|0|min
+P|Defrost|dI|Max interval between defrosts|defrost_interval|0|240|8|h
+P|Defrost|dP1|Max defrost duration|defrost_max_duration|1|240|45|min
+P|Defrost|d5|Defrost delay at power-on|defrost_at_startup|0|240|0|min
+P|Defrost|r3|End defrost by timeout signal|other|0|1|0|
+P|Control|c0|Compressor and fan enable delay at power-on|compressor_start_delay|0|240|0|min
+P|Control|St|Set point|setpoint|r1|r2||°C
+P|Control|rd|Differential|differential|0.1|99.9|2|K
+P|Control|rC|Operating mode (0 = direct, 1 = reverse)|other|0|1|0|
+P|Control|r1|Min set point|setpoint_min_limit|-50|r2|-50|°C
+P|Control|r2|Max set point|setpoint_max_limit|r1|200|50|°C
+P|Control|r4|Automatic night set point shift|other|-50|50|0|K
+P|Control|r6|Night control probe (0 = virtual, 1 = intake)|other|0|1|0|
+P|Control|r7|Main solenoid valve (0 = local, 1 = network)|other|0|1|0|
+P|Control|Stt|Max standby time|other|0|240|0|min
+P|Time bands|tS1-8 / tE1-8|Time band start/end (day, hour, minute)|other||||
+A|IA|Immediate external alarm from digital input|door/DI|Check the device on the DIA input
+A|rE|Control probe alarm|sensor|Check control probe wiring and assignment (/FA, /Fc)
+A|MA|Communication error with main (secondary only)|system/communication|Check RS485 wiring, terminator and addresses
+A|AH|High temperature alarm (relative)|temperature|Check temperature and cooling
+A|AHA|High temperature alarm (absolute)|temperature|Check temperature and cooling
+A|AL|Low temperature alarm (relative)|temperature|Check set point and control
+A|ALA|Low temperature alarm (absolute)|temperature|Check set point and control
+A|Ed1|Defrost ended by max time|defrost|Check heater, defrost probe and dP1
+A|dor|Door open alarm|door/DI|Close the door; check door switch input
+A|LSA|Low suction temperature (valve)|pressure|Check charge and expansion valve
+A|LowSH|Low superheat (valve)|pressure|Check expansion valve and superheat
+A|MOP|Max operating pressure (valve)|pressure|Check evaporation pressure
+A|E1|Probe 1 alarm|sensor|Check probe 1 wiring
+A|E2|Probe 2 alarm|sensor|Check probe 2 wiring
+A|E3|Probe 3 alarm|sensor|Check probe 3 wiring
+A|EE|Memory/configuration error|system/communication|Reset or reconfigure; contact service if it persists
+A|Etc|Clock error|system/communication|Reset date and time

@@ -1,0 +1,40 @@
+ACCESS|On the pLD/pGD0 keypad press UP or DOWN, then Sel, enter the password with UP/DOWN and confirm with Sel (a wrong password shows 0, repeat). User password 22, manufacturer password 66. Press Prg to leave; on the pLD it steps back one level at a time.
+P|Antifreeze|A1|Antifreeze / low room temperature alarm set point|other|-99.9|99.9|3.0|°C
+P|Antifreeze|A2|Antifreeze alarm differential|other|-99.9|99.9|1.0|K
+P|Antifreeze|A3|Antifreeze heater set point|other|-99.9|99.9|5.0|°C
+P|Antifreeze|A4|Antifreeze heater differential|other|-99.9|99.9|1.0|K
+P|Antifreeze|A5|Support heater set point, cooling|other|-99.9|99.9|30.0|°C
+P|Antifreeze|A6|Support heater differential, cooling|other|-99.9|99.9|1.0|K
+P|Antifreeze|A7|Support heater 1 set point, heating|other|15.0|50.0|25.0|°C
+P|Antifreeze|A8|Support heater 1 differential, heating|other|0.0|10.0|5.0|K
+P|Antifreeze|A9|Support heater 2 set point, heating|other|15.0|50.0|24.0|°C
+P|Antifreeze|A10|Support heater 2 differential, heating|other|0.0|10.0|5.0|K
+P|Antifreeze|A11|Support heater activation delay, heating|other|0|60|15|min
+P|Probes|/1|Offset analogue input B1|probe_calibration|-9.9|9.9|0|°C/bar
+P|Probes|/3|Offset analogue input B3|probe_calibration|-9.9|9.9|0|bar
+P|Probes|/5|Offset analogue input B5|probe_calibration|-9.9|9.9|0|°C
+P|Probes||Pressure probe S1 min end scale|pressure_transmitter_range|-9.9|99.9|-1.0|barg
+P|Probes||Pressure probe S1 max end scale|pressure_transmitter_range|0.0|99.9|9.3|barg
+P|Defrost|d1|Start defrost threshold|other|-99.9|99.9|2.0|°C/bar
+P|Defrost|d2|End defrost threshold|other|-99.9|99.9|12.0|°C/bar
+P|Defrost|d4|Min set point to start sliding defrost|other|0.0|99.9|0.5|°C/bar
+P|Alarms|P1|Evaporator flow switch delay at start-up|other|0|999|15|s
+P|Alarms|P2|Evaporator flow switch delay in operation|other|0|999|3|s
+P|Alarms|P3|Condenser flow switch delay at start-up|other|0|999|15|s
+P|Alarms|P4|Condenser flow switch delay in operation|other|0|999|3|s
+P|Compressors||Compressor min ON time|compressor_min_on_time|0|9999|60|s
+P|Compressors||Compressor min OFF time|compressor_min_off_time|0|9999|360|s
+P|Compressors||Min time between starts of different compressors|other|0|9999|10|s
+P|Compressors||Min time between starts of same compressor|other|0|9999|450|s
+P|Control|r4|Cooling set point|setpoint|-99.9|99.9|12.0|°C
+P|Control|r5|Heating set point|other|-99.9|99.9|45.0|°C
+P|Control|r6|Min set point from B8, cooling|setpoint_min_limit|-99.9|99.9|7.0|°C
+P|Control|r7|Max set point from B8, cooling|setpoint_max_limit|-99.9|99.9|17.0|°C
+P|Control|r8|Min set point from B8, heating|other|-99.9|99.9|40.0|°C
+P|Control|r9|Max set point from B8, heating|other|-99.9|99.9|50.0|°C
+P|Control|r10|Temperature control band|differential|0|99.9|3.0|K
+P|Control|r17|Outside temperature set point limit|other|-99.9|99.9|-10.0|°C
+P|Control|r18|Outside temperature differential limit|other|-9.9|9.9|2.0|K
+P|Unit config|H7|Supervisor serial address|network_address|0|200|1|
+P|Access||User password|password|0|9999|22|
+P|Access||Manufacturer password|password|0|9999|66|

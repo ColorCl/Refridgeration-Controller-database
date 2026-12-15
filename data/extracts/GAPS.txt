@@ -4,3 +4,11 @@ DAN-EKC223: shares manual with EKC 224; parameters are the combined list, some m
 DAN-EKE1A/1B: shared EKE 1 manual is cut at 120k chars by the fetch tool and lacks min/max/default tables in reachable text; only access instructions added.
 DAN-AKPC551/781A/782A/AKSM800A/AKCH650: menu-based pack/system controllers without parameter codes; access + alarms only.
 DAN-AKPC781A/782A: alarm text appendix lies beyond the 120k-char fetch limit.
+CAR-IR33/CAR-PJ32: shared ir33 platform manual; parameter table lies beyond the 120k-char fetch limit. Access + alarms only.
+CAR-EASY/EASYCOMPACT: linked manual is the Russian edition; min/max/default values were not readable, codes and meanings only.
+CAR-MPXONE: manual cut at 120k chars; parameter list incomplete (fan, compressor, many defrost parameters missing).
+CAR-UCHILLER: manual longer than the fetch limit; parameter and alarm tables not reached, access text only.
+CAR-EVDEVOLUTIONTWIN: access text taken from the EVD evolution (single) manual, same display; parameter and alarm tables beyond the fetch limit.
+CAR-UCHILLER3: manual cut at 120k chars; partial parameter list, no alarm table.
+CAR-EVDICE, CAR-HEOS, CAR-CPCO, CAR-PCOWEB, CAR-PR300, CAR-PR300T: manuals longer than the fetch limit and/or application-dependent (cpCO programmable, pCOWeb gateway); not extracted.
+Carel in general: full tables need the PDF read locally (e.g. pdftotext on Kim's PC), the web fetch stops at 120k characters.

@@ -1,0 +1,25 @@
+ACCESS|Frequent (F) parameters: hold PRG for more than 5 seconds. Configuration (C) parameters: hold PRG and SET together for more than 5 seconds, set the password with UP/DOWN (factory password 22) and confirm with SET. Scroll with UP/DOWN, press SET to show and change a value and SET to confirm; store all changes by holding PRG for more than 5 seconds. After 60 seconds without a key press the menu closes without saving, and switching off before saving also loses the changes.
+A|LP|Low pressure alarm from pressure switch|pressure|Check refrigerant pressure; resets automatically
+A|HI|High temperature alarm|temperature|Check cabinet temperature and load
+A|LO|Low temperature alarm|temperature|Check set point and control
+A|IA|Immediate alarm from external digital input|door/DI|Check the external contact; compressor is stopped
+A|dA|Delayed alarm from external digital input|door/DI|Check the external contact (delay A7)
+A|dor|Door open too long|door/DI|Close the door
+A|Ed1|Defrost on evaporator 1 ended by timeout|defrost|Check defrost probe and heater/hot gas
+A|Ed2|Defrost on evaporator 2 ended by timeout|defrost|Check defrost probe and heater/hot gas
+A|Pd|Pump-down ended by maximum time|pressure|Check pump-down valve for leaks
+A|AtS|Compressor autostart during pump-down|pressure|Pump-down valve may be leaking
+A|cht|High condenser temperature pre-alarm|temperature|Clean condenser, check fans
+A|CHt|High condenser temperature alarm|temperature|Clean condenser, check fans
+A|AFr|Antifreeze alarm|temperature|Check antifreeze probe and temperature
+A|HA|HACCP high temperature alarm saved|other|View and delete in the HACCP menu
+A|HF|HACCP power failure alarm saved|other|View and delete in the HACCP menu
+A|rE|Control probe error|sensor|Check or replace the control probe
+A|E0|Probe 1 error|sensor|Check probe wiring, replace probe
+A|E1|Probe 2 error|sensor|Check probe wiring, replace probe
+A|E2|Probe 3 error|sensor|Check probe wiring, replace probe
+A|E3|Probe 4 error|sensor|Check probe wiring, replace probe
+A|E4|Probe 5 error|sensor|Check probe wiring, replace probe
+A|Etc|Real-time clock alarm|other|Reset the clock
+A|EE|EEPROM error, unit parameters|other|Contact service
+A|EF|EEPROM error, operating parameters|other|Re-save parameters; contact service if it recurs

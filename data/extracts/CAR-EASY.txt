@@ -1,0 +1,64 @@
+ACCESS|Hold SET for more than 3 seconds to enter the parameter menu and enter the password 22 when asked. Scroll with UP/DOWN, press SET to show and change a value and SET to confirm it. The menu closes on its own after a period without key presses. Note: after changing /5 (°C/°F) all temperature parameters must be re-entered.
+P|Probes|/2|Probe reading stability filter|other||||
+P|Probes|/3|Display update speed (easy split only)|other|0|15||
+P|Probes|/C1|Probe 1 offset|probe_calibration||||°C
+P|Probes|/C2|Probe 2 offset|probe_calibration||||°C
+P|Probes|/C3|Probe 3 offset (not on easy compact)|probe_calibration||||°C
+P|Probes|/P|Probe type (0 standard NTC, 1 high-temp NTC; easy split)|other|0|1||
+P|Display|/4|Probe shown on display|other||||
+P|Display|/5|Temperature unit (0 = °C, 1 = °F)|display_unit|0|1||
+P|Display|/6|Decimal point on display (0 = with decimal, 1 = without)|other|0|1||
+P|Display|/7|Probe 2 alarm enable (M models)|other|0|1||
+P|Control|St|Setpoint|setpoint||||°C
+P|Control|r1|Minimum allowed setpoint|setpoint_min_limit||||°C
+P|Control|r2|Maximum allowed setpoint|setpoint_max_limit||||°C
+P|Control|r3|Mode (0 direct with defrost, 1 direct without defrost, 2 reverse)|other|0|2||
+P|Control|r4|Night setpoint offset|other||||K
+P|Control|rd|Control differential|differential||||K
+P|Compressor|c0|Compressor and fan start delay at power-on|compressor_start_delay||||min
+P|Compressor|c1|Minimum time between compressor starts|other||||min
+P|Compressor|c2|Minimum compressor off time|compressor_min_off_time||||min
+P|Compressor|c3|Minimum compressor on time|compressor_min_on_time||||min
+P|Compressor|c4|Compressor run time with probe 1 fault (0 = off, 100 = always on)|compressor_on_time_probe_fault|0|100||min
+P|Compressor|c11|Second compressor start delay (easy split)|other||||min
+P|Compressor|cc|Continuous cycle duration|other||||h
+P|Compressor|c6|Alarm bypass after continuous cycle|other||||h
+P|Defrost|dI|Defrost interval (0 = only manual/scheduled)|defrost_interval||||h (min if dC=1)
+P|Defrost|dt|Defrost end temperature|defrost_end_temp||||°C
+P|Defrost|dP|Max defrost duration|defrost_max_duration||||min (s if dC=1)
+P|Defrost|d0|Defrost type (heater or hot gas, by temperature or time)|defrost_type|0|4||
+P|Defrost|d4|Defrost at power-on|defrost_at_startup|0|1||
+P|Defrost|d5|Defrost delay at power-on or from DI|other||||min
+P|Defrost|d6|Display frozen during defrost|display_during_defrost|0|1||
+P|Defrost|dd|Drip time after defrost|drip_time||||min
+P|Defrost|d8|Alarm bypass after defrost or door opening|alarm_delay_after_defrost||||h
+P|Defrost|d9|Defrost priority over compressor protection times|other|0|1||
+P|Defrost|d/|Defrost probe reading (display only)|other||||
+P|Defrost|dC|Time base for dI and dP (0 = h/min, 1 = min/s)|other|0|1||
+P|Alarm|A0|Alarm and fan differential|other||||K
+P|Alarm|AL|Low temperature alarm threshold|low_temp_alarm||||°C
+P|Alarm|AH|High temperature alarm threshold|high_temp_alarm||||°C
+P|Alarm|Ad|Temperature alarm delay|alarm_delay||||min
+P|Alarm|Ac|Dirty condenser alarm temperature|other||||°C
+P|Alarm|AE|Condenser pre-alarm differential|other||||K
+P|Alarm|Acd|Dirty condenser alarm delay|other||||min
+P|Alarm|A4|Digital input function|digital_input_config|0|14||
+P|Alarm|A7|Delay for external alarm and door input|other||||min
+P|Alarm|A8|Alarm when defrost ends by max time|other||||
+P|Other|H0|Serial network address|network_address||||
+P|Other|H1|Auxiliary output function|other||||
+P|Other|H4|Buzzer disable|other||||
+P|Other|H6|Manual defrost by key combination (easy split)|other|0|1||
+P|Other|H7|Fourth relay on/off (easy split)|other|0|1|1|
+P|Other|EZY|Preset parameter set (EY on easy compact)|other||||
+A|E0|Probe 1 fault (compressor runs on c4 timing)|sensor|Check or replace probe 1 and wiring
+A|E1|Probe 2 fault|sensor|Check or replace probe 2 and wiring
+A|E2|Probe 3 fault|sensor|Check or replace probe 3 and wiring
+A|HI|High temperature alarm|temperature|Check cooling and setpoint
+A|LO|Low temperature alarm|temperature|Check setpoint and low limit
+A|IA|External alarm from digital input|door/DI|Check external device on the input
+A|dor|Door open alarm|door/DI|Close door, check door switch
+A|Ed|Defrost ended by max time|defrost|Check heater/hot gas and defrost probe
+A|CHt|Dirty condenser alarm (control stopped)|other|Clean condenser; reset by power cycle
+A|cht|Dirty condenser pre-alarm|other|Plan condenser cleaning
+A|SrC|Service request (easy split)|other|Carry out scheduled service
