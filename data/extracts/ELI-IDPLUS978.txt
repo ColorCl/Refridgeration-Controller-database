@@ -1,0 +1,99 @@
+ACCESS|Press and release SET for the machine status menu. Hold SET for more than 5 seconds to open programming: installer parameters (PA2) are protected by password 15 (factory), user parameters (PA1) have no password by default; if both are active you choose the label. Change a value with UP/DOWN and confirm with SET (after 15 seconds without a key press the shown value is confirmed). Press STANDBY (ESC) to go back one level. Switch the controller off and on after changing configuration (H) parameters.
+P|SEt|SEt|Set point|setpoint|LSE|HSE|0.0|°C
+P|CP|diF|Differential|differential|0.1|30.0|2.0|K
+P|CP|HSE|Max set point|setpoint_max_limit|LSE|302|99.0|°C
+P|CP|LSE|Min set point|setpoint_min_limit|-58.0|HSE|-50.0|°C
+P|CP|OSP|Economy set point offset|other|-30.0|30.0|3.0|K
+P|CP|Hc|Control mode (C cold, H hot)|other|||C|
+P|CP|Ont|Compressor ON time with faulty probe|compressor_on_time_probe_fault|0|250|0|min
+P|CP|OFt|Compressor OFF time with faulty probe|compressor_off_time_probe_fault|0|250|1|min
+P|CP|dOn|Compressor start delay after request|compressor_start_delay|0|250|0|s
+P|CP|dOF|Delay after switch-off before restart|compressor_min_off_time|0|250|0|min
+P|CP|dbi|Delay between compressor starts|other|0|250|0|min
+P|CP|OdO|Output delay at power-on|other|0|250|0|min
+P|CP|dcS|Deep cooling set point|other|-58.0|302|0.0|°C
+P|CP|tdc|Deep cooling duration|other|0|255|0|x10 min
+P|CP|dcc|Defrost delay after deep cooling|other|0|255|0|min
+P|dEF|dtY|Defrost type (0 electric, 1 reverse cycle, 2 independent)|defrost_type|0|2|0|
+P|dEF|dit|Defrost interval|defrost_interval|0|250|6|h
+P|dEF|dCt|Defrost interval count mode|other|0|2|1|
+P|dEF|dOH|Delay of first defrost|other|0|59|0|min
+P|dEF|dEt|Max defrost duration|defrost_max_duration|1|250|30|min
+P|dEF|dSt|Defrost end temperature|defrost_end_temp|-50.0|150|8.0|°C
+P|dEF|dPO|Defrost at start-up|defrost_at_startup|n|y|n|
+P|FAn|FSt|Fan stop temperature|fan_stop_temp|-58.0|302|50.0|°C
+P|FAn|FAd|Fan differential|other|1.0|50.0|2.0|K
+P|FAn|Fdt|Fan delay after defrost|fan_delay_after_defrost|0|250|0|min
+P|FAn|dt|Drip time|drip_time|0|250|0|min
+P|FAn|dFd|Fans off during defrost|other|n|y|y|
+P|FAn|FCO|Fans with compressor off|fan_mode|0|2|0|
+P|FAn|FOn|Fan ON time (day duty cycle)|other|0|99|0|min
+P|FAn|FOF|Fan OFF time (day duty cycle)|other|0|99|0|min
+P|FAn|Fnn|Fan ON time (night duty cycle)|other|0|99|0|min
+P|FAn|FnF|Fan OFF time (night duty cycle)|other|0|99|0|min
+P|FAn|ESF|Night mode enable|other|n|y|n|
+P|AL|Att|Alarm limits absolute (0) or relative (1)|other|0|1|0|
+P|AL|AFd|Alarm differential|other|1.0|50.0|2.0|K
+P|AL|HAL|High temperature alarm|high_temp_alarm|LAL|302|50.0|°C
+P|AL|LAL|Low temperature alarm|low_temp_alarm|-58.0|HAL|-50.0|°C
+P|AL|PAO|Alarm bypass after power failure|other|0|10|0|h
+P|AL|dAO|Temperature alarm bypass after defrost|alarm_delay_after_defrost|0|999|0|min
+P|AL|OAO|Alarm delay after DI disabled|other|0|10|0|h
+P|AL|tdO|Door open alarm delay|door_alarm_delay|0|250|0|min
+P|AL|tAO|Temperature alarm delay|alarm_delay|0|250|0|min
+P|AL|dAt|Alarm on defrost timeout|other|n|y|n|
+P|AL|rLO|External alarm locks controller|other|n|y|n|
+P|AL|SA3|Probe 3 alarm set point|other|-58.0|302|0.0|°C
+P|AL|dA3|Probe 3 alarm differential|other|1.0|50.0|1.0|K
+P|Lit|dOd|Door switch stops fans/compressor|other|0|3|0|
+P|Lit|dAd|Digital input activation delay|other|0|255|0|min
+P|Lit|dCO|Compressor delay after door opened|other|0|255|1|min
+P|Lit|AuP|AUX output linked to door|other|n|y|n|
+P|PrE|PEn|Pressure switch errors allowed|other|0|15|0|
+P|PrE|PEI|Pressure switch error interval|other|1|99|1|min
+P|PrE|PEt|Compressor delay after pressure switch|other|0|255|0|min
+P|Add|PtS|Protocol (t Televis, d Modbus)|other|||t|
+P|Add|dEA|Device index in family|network_address|0|14|0|
+P|Add|FAA|Device family|other|0|14|0|
+P|Add|Pty|Modbus parity|other|||n|
+P|Add|StP|Modbus stop bits|other|||1b|
+P|diS|LOC|Keypad lock|other|n|y|n|
+P|diS|PS1|User password (PA1)|password|0|250|0|
+P|diS|PS2|Installer password (PA2)|password|0|250|15|
+P|diS|ndt|Show decimal point|other|n|y|y|
+P|diS|CA1|Probe 1 calibration|probe_calibration|-12.0|12.0|0.0|K
+P|diS|CA2|Probe 2 calibration|probe_calibration|-12.0|12.0|0.0|K
+P|diS|CA3|Probe 3 calibration|probe_calibration|-12.0|12.0|0.0|K
+P|diS|ddL|Display during defrost|display_during_defrost|0|2|0|
+P|diS|Ldd|Display lock timeout after defrost|other|0|255|30|min
+P|diS|dro|Display unit (0 °C, 1 °F)|display_unit|0|1|0|
+P|diS|ddd|Value shown on display|other|0|3|1|
+P|HCP|SHH|HACCP max threshold|other|-55.0|150|0.0|°C
+P|HCP|SLH|HACCP min threshold|other|-55.0|150|0.0|°C
+P|HCP|drA|HACCP min time in range|other|0|99|0|min
+P|HCP|drH|HACCP alarm reset time|other|0|250|0|h
+P|HCP|H50|HACCP and alarm relay enable|other|0|2|0|
+P|HCP|H51|HACCP alarm bypass time|other|0|250|0|min
+P|CnF|H00|Probe type (0 PTC, 1 NTC, 2 Pt1000)|other|0|2|1|
+P|CnF|H11|DI1 function and polarity|digital_input_config|-9|9|0|
+P|CnF|H12|DI2 function and polarity|digital_input_config|-9|9|0|
+P|CnF|H21|Output 1 function|other|0|6|1|
+P|CnF|H22|Output 2 function|other|0|6|2|
+P|CnF|H23|Output 3 function|other|0|6|3|
+P|CnF|H24|Output 4 function|other|0|7|4|
+P|CnF|H25|Buzzer enable|other|0|8|4|
+P|CnF|H31|UP key function|other|0|7|1|
+P|CnF|H32|DOWN key function|other|0|7|0|
+P|CnF|H42|Evaporator probe present|other|n|y|y|
+P|CnF|H43|Probe 3 present|other|n|y|n|
+A|E1|Probe 1 error|sensor|Check probe type and wiring, replace probe
+A|E2|Probe 2 error|sensor|Check probe type and wiring, replace probe
+A|E3|Probe 3 error|sensor|Check probe type and wiring, replace probe
+A|AH1|High temperature alarm|temperature|Clears when Pb1 drops below HAL
+A|AL1|Low temperature alarm|temperature|Clears when Pb1 rises above LAL
+A|EA|External alarm|door/DI|Remove external cause on DI
+A|OPd|Door open alarm|door/DI|Close the door
+A|Ad2|Defrost ended by timeout|defrost|Check defrost; clears at next defrost
+A|COH|Overheating alarm (probe 3)|temperature|Clears when temperature drops below SA3 - dA3
+A|nPA|Pressure switch alarm (auto reset)|other|Remove cause on DI
+A|PAL|Pressure switch alarm (manual reset)|other|Power cycle, then reset with rAP
