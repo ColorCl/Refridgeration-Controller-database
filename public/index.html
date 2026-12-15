@@ -68,6 +68,22 @@ dl.spec dt{color:var(--mut);font-size:14px}
 .empty{padding:28px;text-align:center;color:var(--mut)}
 footer{margin-top:48px;border-top:1px solid var(--rule);padding:20px 0 40px;color:var(--mut);font-size:14px}
 .hide{display:none}
+.welcome{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);grid-template-areas:"head form" "body form";column-gap:32px;align-items:start;padding-top:20px}
+.w-head{grid-area:head}.w-body{grid-area:body}.welcome .signin{grid-area:form}
+@media(max-width:900px){.welcome{grid-template-columns:minmax(0,1fr);grid-template-areas:"head" "form" "body";row-gap:8px}}
+.signin button[type=submit]{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:700}
+.welcome .kicker{display:inline-block;margin:24px 0 0;color:var(--accink);font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:14px}
+.welcome h1{margin-top:6px}
+.welcome .signin{margin-top:32px;max-width:none}
+@media(max-width:900px){.welcome .signin{margin-top:0}}
+.stats{list-style:none;padding:0;margin:20px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+@media(max-width:600px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stats li{background:var(--pan);border:1px solid var(--rule);border-top:4px solid var(--acc);border-radius:8px;padding:12px 14px;color:var(--mut);font-size:14px}
+.stats b{display:block;color:var(--ink);font-size:28px;line-height:1.1}
+.feats{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px}
+.feats li{padding-inline-start:16px;border-inline-start:3px solid var(--rule)}
+.feats b{display:block}
+
 header .rd{display:inline-block;background:var(--acc);color:#fff;font-size:13px;letter-spacing:.04em;text-transform:uppercase;padding:2px 8px;border-radius:4px;margin-inline-end:8px;vertical-align:2px}
 .auth{max-width:440px;padding:22px;margin-top:8px;display:flex;flex-direction:column;gap:14px}
 .auth input{min-height:44px;padding:8px 10px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);width:100%}
@@ -80,9 +96,9 @@ header .rd{display:inline-block;background:var(--acc);color:#fff;font-size:13px;
 <body>
 <header><div class="wrap">
 <a class="brand" href="#catalogue"><span class="rd">Rosmo Digital</span> Controller catalogue</a>
-<nav><a href="#catalogue" id="nav-cat">Catalogue</a><a href="#compare" id="nav-cmp">Compare<b id="cmpn">0</b></a><a href="#login" id="nav-acc">Sign in</a></nav>
+<nav><a href="#catalogue" id="nav-cat" class="hide">Catalogue</a><a href="#compare" id="nav-cmp" class="hide">Compare<b id="cmpn">0</b></a><a href="#login" id="nav-acc">Sign in</a></nav>
 </div></header>
-<main class="wrap" id="app"><p class="lede" style="margin-top:28px" id="loading">Loading catalogue…</p></main>
+<main class="wrap" id="app"><p class="lede" style="margin-top:28px" id="loading">Loading…</p></main>
 <footer class="wrap">
 <p><b>Controller catalogue by Rosmo Digital.</b> Links go only to manufacturer and distributor documents; manuals are not copied here. Rows marked <span class="tag unv">Unverified</span> were not checked against an official manual (for example, taken from a third-party copy) and should be confirmed before use on site.</p>
 <p id="built"></p>
@@ -229,23 +245,39 @@ function bindCmp(){$('#add').addEventListener('change',e=>{if(!e.target.value)re
 
 function route(){
   const h=decodeURIComponent(location.hash.slice(1));
-  $('#nav-cat').toggleAttribute('aria-current',!h||h==='catalogue'||!!byId[h]);
+  $('#nav-cat').toggleAttribute('aria-current',!!D&&(!h||h==='catalogue'||!!byId[h]));
   $('#nav-cmp').toggleAttribute('aria-current',h==='compare');
   $('#nav-acc').toggleAttribute('aria-current',['login','register','forgot','reset','account'].includes(h));
-  if(window.RDAuth&&RDAuth.route(h)){window.scrollTo(0,0);return}
+  if(!window.RDAuth){return}
+  if(RDAuth.route(h)){window.scrollTo(0,0);return}
+  if(!D){app('<p class="lede" style="margin-top:28px">Loading catalogue…</p>');return}
   if(h==='compare')viewCompare();else if(byId[h])viewController(byId[h]);else viewCatalogue();
   window.scrollTo(0,0);
 }
 
-fetch('catalogue.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
-  D=d;for(const c of D.controllers)byId[c.id]=c;
-  for(const p of D.parameters)(P[p.c]??=[]).push(p);
-  for(const a of D.alarms)(A[a.c]??=[]).push(a);
-  cmp=cmp.filter(id=>byId[id]);saveCmp();
-  $('#built').textContent=`Data built ${D.built} from the project's seed spreadsheet.`;
-  $('#yr').textContent=new Date().getFullYear();
-  window.RDRoute=route;addEventListener('hashchange',route);route();
-}).catch(e=>{$('#loading').textContent='Could not load the catalogue data ('+e.message+'). Reload the page to try again.'});
+let loading=null;
+window.RDApp={
+  route,
+  loaded:()=>!!D,
+  load(token){
+    if(D)return Promise.resolve();
+    if(loading)return loading;
+    loading=fetch('/api/catalogue',{headers:{Authorization:'Bearer '+token},cache:'no-store'}).then(async r=>{
+      if(!r.ok){const j=await r.json().catch(()=>({}));throw new Error(j.error||('HTTP '+r.status))}
+      return r.json();
+    }).then(d=>{
+      D=d;for(const c of D.controllers)byId[c.id]=c;
+      for(const p of D.parameters)(P[p.c]??=[]).push(p);
+      for(const a of D.alarms)(A[a.c]??=[]).push(a);
+      cmp=cmp.filter(id=>byId[id]);saveCmp();
+      $('#built').textContent=`Data built ${D.built} from the project's seed spreadsheet.`;
+      route();
+    }).catch(e=>{loading=null;app(`<p class="notice" style="margin-top:28px">Could not load the catalogue (${esc(e.message)}). Reload the page to try again.</p>`);throw e});
+    return loading;
+  }
+};
+$('#yr').textContent=new Date().getFullYear();
+addEventListener('hashchange',route);
 }
 </script>
 </body>

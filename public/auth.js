@@ -7,7 +7,7 @@ const { createClient } = window.supabase;
 const cfg = window.RD_CONFIG || {};
 const $ = s => document.querySelector(s);
 const esc = v => v == null ? "" : String(v).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const VIEWS = ["login", "register", "forgot", "reset", "account"];
+const VIEWS = ["welcome", "login", "register", "forgot", "reset", "account"];
 const MIN_PW = 10;
 const base = location.origin + location.pathname;
 
@@ -21,7 +21,8 @@ if (cfg.SUPABASE_URL && cfg.SUPABASE_ANON_KEY) {
 function nav() {
   const a = $("#nav-acc"); if (!a) return;
   a.textContent = user ? "Account" : "Sign in";
-  a.href = user ? "#account" : "#login";
+  a.href = user ? "#account" : "#welcome";
+  for (const id of ["#nav-cat", "#nav-cmp"]) $(id)?.classList.toggle("hide", !user);
 }
 function page(title, lede, body) {
   $("#app").innerHTML = `<h1>${title}</h1>${lede ? `<p class="lede">${lede}</p>` : ""}${body}`;
@@ -50,20 +51,49 @@ const friendly = e => {
   return "Something went wrong. Try again in a moment.";
 };
 
+function welcomeHTML() {
+  return `<section class="welcome">
+    <div class="w-head">
+      <p class="kicker">Rosmo Digital</p>
+      <h1>Every refrigeration controller in one place</h1>
+      <p class="lede">Manuals, parameter lists and alarm codes for the controllers you meet on site, from <span id="w-makers">Danfoss, Carel, Dixell, Eliwell, Wurm and more</span>. Built for service technicians in Norway and the rest of Europe.</p>
+    </div>
+    <div class="w-body">
+      <ul class="stats" id="w-stats" aria-label="What is in the catalogue"></ul>
+      <ul class="feats">
+        <li><b>Find the right manual fast.</b> Search by model, series or order code. Links go straight to the manufacturer's own documents.</li>
+        <li><b>Look up any alarm or parameter code.</b> Type a code such as E01 or r01 and see what it means on each controller.</li>
+        <li><b>Compare controllers side by side.</b> Line up setpoints, differentials and defrost settings across makers.</li>
+      </ul>
+    </div>
+    ${form("f", [
+      { name: "email", label: "Email", type: "email", ac: "email" },
+      { name: "password", label: "Password", type: "password", ac: "current-password" }
+    ], "Sign in", `<a href="#forgot">Forgot your password?</a><br>New here? <a href="#register"><b>Create a free account</b></a>`).replace('<form class="panel auth"', '<form class="panel auth signin" aria-label="Sign in"').replace('<p class="msg hide"', '<h2 style="margin:0">Sign in</h2><p class="msg hide"')}
+  </section>`;
+}
+async function fillStats() {
+  try {
+    const r = await fetch("stats.json", { cache: "no-cache" }); if (!r.ok) return;
+    const st = await r.json(); const ul = $("#w-stats"); if (!ul) return;
+    ul.innerHTML = [[st.controllers, "controllers"], [st.makers.length, "makers"], [st.parameters, "parameters"], [st.alarms, "alarm codes"]]
+      .map(([n, l]) => `<li><b>${esc(n)}</b>${esc(l)}</li>`).join("");
+    const m = $("#w-makers"); if (m && st.makers.length) m.textContent = st.makers.slice(0, -1).join(", ") + " and " + st.makers.at(-1);
+  } catch {}
+}
+
 function render(h) {
   if (!sb) {
-    page("Accounts", "", `<div class="panel auth"><p class="msg">Accounts are not switched on yet. The catalogue works without an account.</p></div>`);
+    page("Controller catalogue", "", `<div class="panel auth"><p class="msg">Sign-in is not set up yet. Try again later.</p></div>`);
     return;
   }
   if (recovering && h !== "reset") { location.hash = "reset"; return; }
-  if (user && (h === "login" || h === "register" || h === "forgot")) { location.hash = "account"; return; }
-  if (!user && (h === "account" || (h === "reset" && !recovering))) { location.hash = "login"; return; }
+  if (user && (h === "login" || h === "welcome" || h === "register" || h === "forgot")) { location.hash = "catalogue"; return; }
+  if (!user && (h === "account" || (h === "reset" && !recovering))) { location.hash = "welcome"; return; }
 
-  if (h === "login") {
-    page("Sign in", "Sign in to your Rosmo Digital account.", form("f", [
-      { name: "email", label: "Email", type: "email", ac: "email" },
-      { name: "password", label: "Password", type: "password", ac: "current-password" }
-    ], "Sign in", `<a href="#forgot">Forgot your password?</a> · <a href="#register">Create an account</a>`));
+  if (h === "login" || h === "welcome") {
+    $("#app").innerHTML = welcomeHTML();
+    fillStats();
     $("#f").addEventListener("submit", async e => {
       e.preventDefault(); const f = e.target; busy(f, true);
       const { error } = await sb.auth.signInWithPassword({ email: f.email.value.trim(), password: f.password.value });
@@ -116,16 +146,25 @@ function render(h) {
       <a class="btn" href="#reset" id="chg">Change password</a>
       <button class="btn" id="out" type="button">Sign out</button></div>`);
     $("#chg").addEventListener("click", e => { e.preventDefault(); recovering = true; location.hash = "reset"; });
-    $("#out").addEventListener("click", async () => { await sb.auth.signOut(); location.hash = "catalogue"; });
+    $("#out").addEventListener("click", async () => { await sb.auth.signOut(); location.replace(base + "#welcome"); location.reload(); });
   }
 }
 
-window.RDAuth = { route(h) { if (!VIEWS.includes(h)) return false; render(h); return true; } };
+window.RDAuth = {
+  route(h) {
+    if (VIEWS.includes(h)) { render(h); return true; }
+    if (!user) { render("welcome"); return true; }
+    return false;
+  }
+};
 
 if (sb) {
   sb.auth.onAuthStateChange((event, session) => {
+    const was = user;
     user = session?.user ?? null; nav();
     if (event === "PASSWORD_RECOVERY") { recovering = true; location.hash = "reset"; }
+    if (event === "SIGNED_OUT" && was) { location.replace(base + "#welcome"); location.reload(); return; }
+    if (user && session && event === "SIGNED_IN") setTimeout(() => startApp(session), 0);
   });
   const { data } = await sb.auth.getSession();
   user = data.session?.user ?? null;
@@ -137,5 +176,11 @@ if (sb) {
     if (err) { location.hash = "login"; setTimeout(() => { const f = $("#f"); if (f) say(f, "That link has expired or was already used. Request a new one."); }, 50); }
   }
 }
+function startApp(session) {
+  if (!session || !window.RDApp || RDApp.loaded()) return;
+  RDApp.load(session.access_token).catch(() => {});
+}
+
 nav();
-if (window.RDRoute) window.RDRoute();
+if (sb && user) { const { data } = await sb.auth.getSession(); startApp(data.session); }
+if (window.RDApp) RDApp.route();

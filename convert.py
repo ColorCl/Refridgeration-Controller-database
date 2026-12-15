@@ -79,4 +79,9 @@ s = json.dumps(out, ensure_ascii=False, separators=(',',':'))
 import re as _r
 for m in _r.finditer(r".{80}(manualslib|manualmachine|manuals.plus).{40}", s): print("LEAK", m.group(0))
 open(sys.argv[2], 'w').write(s)
+# Public counts for the welcome page (no catalogue content), written next to the site.
+if len(sys.argv) > 3:
+    stats = {'built': out['built'], 'controllers': len(ctrls), 'makers': sorted({c['maker'] for c in ctrls}),
+             'parameters': len(params), 'alarms': len(alarms)}
+    open(sys.argv[3], 'w').write(json.dumps(stats, ensure_ascii=False))
 print(len(ctrls), len(params), len(alarms), len(s), 'bytes')

@@ -3,16 +3,19 @@
 A public catalogue of refrigeration controllers (Danfoss, Carel, Dixell, Eliwell, Wurm and more) for service technicians: manual links, parameter lists, alarm codes and a side-by-side compare. Static site, hosted on Vercel, with accounts through Supabase Auth.
 
 ## Files
-- `index.html`: the whole site (catalogue, controller pages, compare). Loads `catalogue.json`.
-- `catalogue.json`: all data, generated from `data/controller-catalogue-seed.xlsx`. Do not edit by hand.
-- `convert.py`: turns the spreadsheet into `catalogue.json`.
-- `auth.js`, `config.js`: registration with email confirmation, sign in, sign out, lost password and new password (Supabase Auth, PKCE flow). `vendor/` holds the Supabase client library v2.120.0 so the site has no script CDN.
-- `vercel.json`: security headers.
+- `public/`: the site that Vercel serves. `index.html` (catalogue, controller pages, compare), `auth.js` (welcome page, sign in, register, lost password), `config.js` (Supabase URL and publishable key), `stats.json` (public counts for the welcome page), `vendor/` (Supabase client library, so the site has no script CDN).
+- `private/catalogue.json`: all catalogue data. Not public: only `api/catalogue.js` reads it.
+- `api/catalogue.js`: Vercel function. Checks the visitor's Supabase session (signed in, email confirmed) and only then returns the data.
+- `data/controller-catalogue-seed.xlsx`: the source spreadsheet.
+- `convert.py`: turns the spreadsheet into `private/catalogue.json` and `public/stats.json`.
+- `vercel.json`: serves `public/` only, bundles `private/` with the function, and sets security headers.
+
+Visitors who are not signed in see only the welcome page. Catalogue data is never sent to them.
 
 ## Adding or fixing data
 1. Edit `data/controller-catalogue-seed.xlsx` (sheets Controllers, Parameters, Alarms).
-2. Run `python3 -I convert.py data/controller-catalogue-seed.xlsx catalogue.json` (needs `openpyxl`).
-3. Open a pull request. Vercel builds a preview for it; merging to `main` updates the live site.
+2. Run `python3 -I convert.py data/controller-catalogue-seed.xlsx private/catalogue.json public/stats.json` (needs `openpyxl`).
+3. Open a pull request. Merging to `main` updates the live site.
 
 Link policy in convert.py: only manufacturer and distributor domains become links. Mirror sites are shown as "third-party copy, not linked". Rows with verified = no show an "Unverified" label.
 
