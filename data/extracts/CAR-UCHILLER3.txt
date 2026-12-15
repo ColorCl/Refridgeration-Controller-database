@@ -38,3 +38,209 @@ P|Control|r18|Outside temperature differential limit|other|-9.9|9.9|2.0|K
 P|Unit config|H7|Supervisor serial address|network_address|0|200|1|
 P|Access||User password|password|0|9999|22|
 P|Access||Manufacturer password|password|0|9999|66|
+P|Probes|/2|Calibration offset for analogue input B2|probe_calibration|-9.9|9.9|0|°C/bar
+P|Probes|/4|Calibration offset for analogue input B4|probe_calibration|-9.9|9.9|0|bar
+P|Probes|/6|Calibration offset for analogue input B6|probe_calibration|-9.9|9.9|0|°C
+P|Probes|/7|Calibration offset for analogue input B7|probe_calibration|-9.9|9.9|0|°C
+P|Probes|/8|Calibration offset for analogue input B8|probe_calibration|-9.9|9.9|0|%/°C
+P|Probes|/9|Calibration offset for analogue input B9|probe_calibration|-9.9|9.9|0|°C
+P|Probes|/10|Calibration offset for analogue input B10|probe_calibration|-9.9|9.9|0|°C
+P|Antifreeze|A12|Device start-up mode in antifreeze with unit off (DISABLED / HEAT & PUMP ON / HEAT & UNIT ON / HEATER ONLY ON)|other|||DISABLED|
+P|Sensors (read only)|B1|Value of analogue input B1|other|-99.9|99.9||°C/bar
+P|Sensors (read only)|B2|Value of analogue input B2|other|-99.9|99.9||°C/bar
+P|Sensors (read only)|B3|Value of analogue input B3|other|-99.9|99.9||bar
+P|Sensors (read only)|B4|Value of analogue input B4|other|-99.9|99.9||bar
+P|Sensors (read only)|B5|Value of analogue input B5|other|-99.9|99.9||°C
+P|Sensors (read only)|B6|Value of analogue input B6|other|-99.9|99.9||°C
+P|Sensors (read only)|B7|Value of analogue input B7|other|-99.9|99.9||°C
+P|Sensors (read only)|B8|Value of analogue input B8|other|-99.9|99.9||%/°C
+P|Sensors (read only)|B9|Value of analogue input B9|other|-99.9|99.9||°C
+P|Sensors (read only)|B10|Value of analogue input B10|other|-99.9|99.9||°C
+P|Sensors (read only)|B11|Status of digital input 1|other||||
+P|Sensors (read only)|B12|Status of digital input 2|other||||
+P|Sensors (read only)|B14|Status of digital input 4|other||||
+P|Sensors (read only)|B15|Status of digital input 5|other||||
+P|Sensors (read only)|B16|Status of digital input 6|other||||
+P|Sensors (read only)|B17|Status of digital input 7|other||||
+P|Sensors (read only)|B18|Status of digital input 8|other||||
+P|Sensors (read only)|B19|Status of digital input 9|other||||
+P|Sensors (read only)|B20|Status of digital input 10|other||||
+P|Sensors (read only)|B21|Status of digital input 11|other||||
+P|Sensors (read only)|B22|Status of digital input 12|other||||
+P|Sensors (read only)|B23|Status of digital input 13|other||||
+P|Sensors (read only)|B24|Status of digital input 14|other||||
+P|Sensors (read only)|B25|Status of digital input 15|other||||
+P|Sensors (read only)|B26|Status of digital input 16|other||||
+P|Sensors (read only)|B27|Status of digital input 17|other||||
+P|Sensors (read only)|B28|Status of digital input 18|other||||
+P|Sensors (read only)|B29|Status of digital output 1|other||||
+P|Sensors (read only)|B30|Status of digital output 2|other||||
+P|Sensors (read only)|B31|Status of digital output 3|other||||
+P|Sensors (read only)|B32|Status of digital output 4|other||||
+P|Sensors (read only)|B33|Status of digital output 5|other||||
+P|Sensors (read only)|B34|Status of digital output 6|other||||
+P|Sensors (read only)|B35|Status of digital output 7|other||||
+P|Sensors (read only)|B36|Status of digital output 8|other||||
+P|Sensors (read only)|B37|Status of digital output 9|other||||
+P|Sensors (read only)|B38|Status of digital output 10|other||||
+P|Sensors (read only)|B39|Status of digital output 11|other||||
+P|Sensors (read only)|B40|Status of digital output 12|other||||
+P|Sensors (read only)|B41|Status of digital output 13|other||||
+P|Sensors (read only)|B42|Status of digital output 14|other||||
+P|Sensors (read only)|B43|Status of analogue output 1|other||||V
+P|Sensors (read only)|B44|Status of analogue output 2|other||||V
+P|Sensors (read only)|B45|Status of analogue output 5|other||||V
+P|Compressors|c1|Condenser pump operating hours x 1000|other|0|999||h
+P|Compressors|c2|Condenser pump operating hours|other|0|999||h
+P|Compressors|c3|Evaporator pump / main fan operating hours x 1000|other|0|999||h
+P|Compressors|c4|Evaporator pump / main fan operating hours|other|0|999||h
+P|Compressors|c5|Evaporator pump 2 operating hours x 1000|other|0|999||h
+P|Compressors|c6|Evaporator pump 2 operating hours|other|0|999||h
+P|Compressors|c7|Compressor 1 operating hours circuit 1 x 1000|other|0|999||h
+P|Compressors|c8|Compressor 1 operating hours circuit 1|other|0|999||h
+P|Compressors|c9|Compressor 2 operating hours circuit 1 x 1000|other|0|999||h
+P|Compressors|c10|Compressor 2 operating hours circuit 1|other|0|999||h
+P|Compressors|c11|Compressor 3 operating hours circuit 1 x 1000|other|0|999||h
+P|Compressors|c12|Compressor 3 operating hours circuit 1|other|0|999||h
+P|Compressors|c13|Compressor 1 operating hours circuit 2 x 1000|other|0|999||h
+P|Compressors|c14|Compressor 1 operating hours circuit 2|other|0|999||h
+P|Compressors|c15|Compressor 2 operating hours circuit 2 x 1000|other|0|999||h
+P|Compressors|c16|Compressor 2 operating hours circuit 2|other|0|999||h
+P|Compressors|c17|Compressor 3 operating hours circuit 2 x 1000|other|0|999||h
+P|Compressors|c18|Compressor 3 operating hours circuit 2|other|0|999||h
+P|Compressors|c19|Manually force compressor 1 circuit 1|other|N|Y|N|
+P|Compressors|c20|Manually force compressor 2 circuit 1|other|N|Y|N|
+P|Compressors|c21|Manually force compressor 3 circuit 1|other|N|Y|N|
+P|Compressors|c22|Manually force compressor 1 circuit 2|other|N|Y|N|
+P|Compressors|c23|Manually force compressor 2 circuit 2|other|N|Y|N|
+P|Compressors|c24|Manually force compressor 3 circuit 2|other|N|Y|N|
+P|Defrost|d3|Enable sliding defrost function|other|N|Y|N|
+P|Defrost|d5|Outside temperature threshold to start sliding defrost|other|-99.9|99.9|0.0|°C
+P|Defrost|d6|Outside temperature threshold for maximum sliding defrost|other|-99.9|99.9|0.0|°C
+P|Fans|F1|Start hour for low-noise operation|other|0|23|0|h
+P|Fans|F2|Start minutes for low-noise operation|other|0|59|0|min
+P|Fans|F3|End hour for low-noise operation|other|0|23|0|h
+P|Fans|F4|End minutes for low-noise operation|other|0|59|0|min
+P|Fans|F5|Low-noise set point in cooling|other|0.0|99.9|0.0|°C/bar
+P|Fans|F6|Low-noise set point in heating|other|0.0|99.9|0.0|°C/bar
+P|Unit config|H1|Enable unit ON/OFF from digital input|other|N|Y|N|
+P|Unit config|H2|Enable cooling/heating selection from digital input|other|N|Y|N|
+P|Unit config|H3|Enable unit ON/OFF from supervisor|other|N|Y|N|
+P|Unit config|H4|Enable cooling/heating selection from supervisor|other|N|Y|N|
+P|Unit config|H5|Supervisor protocol (CAREL, MODBUS, LONWORKS, RS232, analogue modem, GSM modem)|other|||CAREL|
+P|Unit config|H6|Supervisor serial baud rate (1200-19200)|baud_rate|1200|19200|19200|baud
+P|Control|r1|Active set point (read only)|other||||°C
+P|Control|r2|Current outside temperature compensation value (B7) (read only)|other||||°C
+P|Control|r3|Current set point from analogue input B8 (read only)|other||||°C
+P|Control|r11|Enable set point compensation|other|N|Y|N|
+P|Control|r12|Maximum compensation value|other|-99.9|99.9|5.0|K
+P|Control|r13|Minimum outside temperature for compensation in cooling|other|-99.9|99.9|25.0|°C
+P|Control|r14|Maximum outside temperature for compensation in cooling|other|-99.9|99.9|35.0|°C
+P|Control|r15|Minimum outside temperature for compensation in heating|other|-99.9|99.9|10.0|°C
+P|Control|r16|Maximum outside temperature for compensation in heating|other|-99.9|99.9|0.0|°C
+P|Clock|t1|Hour setting|other|0|23||h
+P|Clock|t2|Minutes setting|other|0|59||min
+P|Clock|t3|Day setting|other|1|31||
+P|Clock|t4|Month setting|other|1|12||
+P|Clock|t5|Year setting|other|0|99||
+A|A001|Antifreeze alarm 1|temperature|DIN, manual reset; stops compressors, pump, fans
+A|A002|Antifreeze alarm 2|temperature|AIN, selectable reset; stops compressors
+A|A003|Evaporator pump thermal overload|other|DIN, manual reset
+A|A004|Condenser pump thermal overload|other|DIN, manual reset
+A|A005|Evaporator flow switch alarm|other|DIN, manual reset; delay at start and in steady operation
+A|A006|Condenser flow switch alarm|other|DIN, manual reset; total unit shutdown
+A|A007|Main fan thermal overload|other|DIN, manual reset
+A|A008|Evaporator pump 2 thermal overload|other|DIN, manual reset
+A|A009|Low pressure circuit 1 (pressure switch)|pressure|DIN, selectable reset; stops compressors
+A|A010|Low pressure circuit 2 (pressure switch)|pressure|DIN, selectable reset; stops compressors
+A|A011|High pressure circuit 1 (pressure switch)|pressure|DIN, selectable reset; stops compressors
+A|A012|High pressure circuit 2 (pressure switch)|pressure|DIN, selectable reset; stops compressors
+A|A013|Compressor 1 thermal overload circuit 1|other|DIN, selectable reset
+A|A014|Compressor 2 thermal overload circuit 1|other|DIN, selectable reset
+A|A015|Compressor 3 thermal overload circuit 1|other|DIN, selectable reset
+A|A016|Compressor 1 thermal overload circuit 2|other|DIN, selectable reset
+A|A017|Compressor 2 thermal overload circuit 2|other|DIN, selectable reset
+A|A018|Compressor 3 thermal overload circuit 2|other|DIN, selectable reset
+A|A019|Fan 1 thermal overload circuit 1|other|DIN, selectable reset
+A|A020|Fan 2 thermal overload circuit 1|other|DIN, selectable reset
+A|A021|Fan 1 thermal overload circuit 2|other|DIN, selectable reset
+A|A022|Fan 2 thermal overload circuit 2|other|DIN, selectable reset
+A|A023|High pressure circuit 1 (transducer)|pressure|AIN, manual reset
+A|A024|High pressure circuit 2 (transducer)|pressure|AIN, manual reset
+A|A025|Probe B1 faulty or disconnected|sensor|AIN, manual reset, 60 s delay
+A|A026|Probe B2 faulty or disconnected|sensor|AIN, manual reset, 60 s delay
+A|A027|Probe B3 faulty or disconnected|sensor|AIN, manual reset, 60 s delay
+A|A028|Probe B4 faulty or disconnected|sensor|AIN, manual reset, 60 s delay
+A|A029|Probe B5 faulty or disconnected|sensor|AIN, manual reset, 60 s delay
+A|A030|Probe B6 faulty or disconnected|sensor|AIN, manual reset, 60 s delay
+A|A031|Probe B7 faulty or disconnected|sensor|AIN, manual reset, 60 s delay
+A|A032|Probe B8 faulty or disconnected|sensor|AIN, manual reset, 60 s delay
+A|A033|Probe B9 faulty or disconnected|sensor|AIN, manual reset, 60 s delay
+A|A034|Probe B10 faulty or disconnected|sensor|AIN, manual reset, 60 s delay
+A|A035|Fan/main pump operating hour threshold|other|SYS, manual reset; maintenance
+A|A036|Compressor 1 operating hour threshold circuit 1|other|SYS, manual reset; maintenance
+A|A037|Compressor 2 operating hour threshold circuit 1|other|SYS, manual reset; maintenance
+A|A038|Compressor 3 operating hour threshold circuit 1|other|SYS, manual reset; maintenance
+A|A039|Compressor 1 operating hour threshold circuit 2|other|SYS, manual reset; maintenance
+A|A040|Compressor 2 operating hour threshold circuit 2|other|SYS, manual reset; maintenance
+A|A041|Compressor 3 operating hour threshold circuit 2|other|SYS, manual reset; maintenance
+A|A042|Main pump 2 operating hour threshold|other|SYS, manual reset; maintenance
+A|A043|Clock board broken or not connected|system/communication|SYS, selectable reset, approx. 5 min delay; disables clock functions
+A|A044|Low pressure circuit 1 (transducer)|pressure|AIN, selectable reset; delays differ for chiller, heat pump, defrost
+A|A045|Low pressure circuit 2 (transducer)|pressure|AIN, selectable reset; delays differ for chiller, heat pump, defrost
+A|A046|Low room temperature alarm|temperature|AIN, manual reset
+A|A047|Condenser pump operating hour threshold|other|SYS, manual reset; maintenance
+A|A048|Serious alarm from digital input|door/DI|DIN, manual reset; stops compressors, pumps, fans
+A|A059|Test SMS on alarm sent successfully|system/communication|SYS, manual reset
+A|A060|Driver 1 EEPROM error|system/communication|EEV driver, manual reset; circuit cannot start
+A|A061|Driver 2 EEPROM error|system/communication|EEV driver, manual reset; circuit cannot start
+A|A062|Driver 3 EEPROM error|system/communication|EEV driver, manual reset; circuit cannot start
+A|A063|Driver 4 EEPROM error|system/communication|EEV driver, manual reset; circuit cannot start
+A|A064|Driver 1 EEV motor error|other|EEV driver, manual reset, 10 s; circuit cannot start
+A|A065|Driver 2 EEV motor error|other|EEV driver, manual reset, 10 s; circuit cannot start
+A|A066|Driver 3 EEV motor error|other|EEV driver, manual reset, 10 s; circuit cannot start
+A|A067|Driver 4 EEV motor error|other|EEV driver, manual reset, 10 s; circuit cannot start
+A|A068|Driver 1 MOP timeout|pressure|EEV driver, manual reset, settable delay; stops the circuit
+A|A069|Driver 2 MOP timeout|pressure|EEV driver, manual reset, settable delay; stops the circuit
+A|A070|Driver 3 MOP timeout|pressure|EEV driver, manual reset, settable delay; stops the circuit
+A|A071|Driver 4 MOP timeout|pressure|EEV driver, manual reset, settable delay; stops the circuit
+A|A072|Driver 1 LOP timeout|pressure|EEV driver, manual reset, settable delay; stops the circuit
+A|A073|Driver 2 LOP timeout|pressure|EEV driver, manual reset, settable delay; stops the circuit
+A|A074|Driver 3 LOP timeout|pressure|EEV driver, manual reset, settable delay; stops the circuit
+A|A075|Driver 4 LOP timeout|pressure|EEV driver, manual reset, settable delay; stops the circuit
+A|A076|Driver 1 low superheat|temperature|EEV driver, manual reset, settable delay; stops the circuit
+A|A077|Driver 2 low superheat|temperature|EEV driver, manual reset, settable delay; stops the circuit
+A|A078|Driver 3 low superheat|temperature|EEV driver, manual reset, settable delay; stops the circuit
+A|A079|Driver 4 low superheat|temperature|EEV driver, manual reset, settable delay; stops the circuit
+A|A080|Driver 1 EEV not closed when power OFF|other|EEV driver, manual reset; circuit cannot start
+A|A081|Driver 2 EEV not closed when power OFF|other|EEV driver, manual reset; circuit cannot start
+A|A082|Driver 3 EEV not closed when power OFF|other|EEV driver, manual reset; circuit cannot start
+A|A083|Driver 4 EEV not closed when power OFF|other|EEV driver, manual reset; circuit cannot start
+A|A084|Driver 1 high superheat|temperature|EEV driver, manual reset, settable delay; stops the circuit
+A|A085|Driver 2 high superheat|temperature|EEV driver, manual reset, settable delay; stops the circuit
+A|A086|Driver 3 high superheat|temperature|EEV driver, manual reset, settable delay; stops the circuit
+A|A087|Driver 4 high superheat|temperature|EEV driver, manual reset, settable delay; stops the circuit
+A|A088|Driver 1 probe S1 fault|sensor|EEV driver, manual reset; stops the circuit
+A|A089|Driver 2 probe S1 fault|sensor|EEV driver, manual reset; stops the circuit
+A|A090|Driver 3 probe S1 fault|sensor|EEV driver, manual reset; stops the circuit
+A|A091|Driver 4 probe S1 fault|sensor|EEV driver, manual reset; stops the circuit
+A|A092|Driver 1 probe S2 fault|sensor|EEV driver, manual reset; stops the circuit
+A|A093|Driver 2 probe S2 fault|sensor|EEV driver, manual reset; stops the circuit
+A|A094|Driver 3 probe S2 fault|sensor|EEV driver, manual reset; stops the circuit
+A|A095|Driver 4 probe S2 fault|sensor|EEV driver, manual reset; stops the circuit
+A|A096|Driver 1 probe S3 fault|sensor|EEV driver, manual reset; stops the circuit
+A|A097|Driver 2 probe S3 fault|sensor|EEV driver, manual reset; stops the circuit
+A|A098|Driver 3 probe S3 fault|sensor|EEV driver, manual reset; stops the circuit
+A|A099|Driver 4 probe S3 fault|sensor|EEV driver, manual reset; stops the circuit
+A|A100|Driver 1 Go Ahead request|system/communication|EEV driver, manual reset; circuit cannot start until confirmed
+A|A101|Driver 2 Go Ahead request|system/communication|EEV driver, manual reset; circuit cannot start until confirmed
+A|A102|Driver 3 Go Ahead request|system/communication|EEV driver, manual reset; circuit cannot start until confirmed
+A|A103|Driver 4 Go Ahead request|system/communication|EEV driver, manual reset; circuit cannot start until confirmed
+A|A104|Driver 1 LAN disconnected|system/communication|SYS, manual reset, 30 s; stops the circuit
+A|A105|Driver 2 LAN disconnected|system/communication|SYS, manual reset, 30 s; stops the circuit
+A|A106|Driver 3 LAN disconnected|system/communication|SYS, manual reset, 30 s; stops the circuit
+A|A107|Driver 4 LAN disconnected|system/communication|SYS, manual reset, 30 s; stops the circuit
+A|A108|Driver 1 autosetup not completed|system/communication|SYS, manual reset
+A|A109|Driver 2 autosetup not completed|system/communication|SYS, manual reset
+A|A110|Driver 3 autosetup not completed|system/communication|SYS, manual reset
+A|A111|Driver 4 autosetup not completed|system/communication|SYS, manual reset
