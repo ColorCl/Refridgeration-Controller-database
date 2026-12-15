@@ -1,0 +1,61 @@
+ACCESS|Hold SET + DOWN for 3 seconds to enter the user programming level (Pr1). For the hidden level (Pr2), enter Pr1, then hold SET + DOWN for more than 7 seconds until "Pr2" is shown. No password is described. Press SET to show a value, change it with UP/DOWN and press SET to store it and move on. Exit with SET + UP, or wait 15 seconds without pressing a key (the shown value is stored).
+P|Regulation|Set|Set point|setpoint|LS|US|3.0|°C
+P|Pr1|Hy|Differential|differential|0.1|25.5|2.0|K
+P|Pr2|LS|Min set point|setpoint_min_limit|-50|SET|-50.0|°C
+P|Pr2|US|Max set point|setpoint_max_limit|SET|110|110|°C
+P|Pr1|Ot|Thermostat probe calibration|probe_calibration|-12.0|12.0|0.0|K
+P|Pr2|P3P|Third probe present (else digital input)|other|n|y|n|
+P|Pr2|O3|Third probe calibration|probe_calibration|-12.0|12.0|0|K
+P|Pr2|P4P|Fourth probe present|other|n|y|n|
+P|Pr2|O4|Fourth probe calibration|probe_calibration|-12.0|12.0|0|K
+P|Pr2|OdS|Output delay at power-up|compressor_start_delay|0|255|0|min
+P|Pr1|AC|Anti-short-cycle delay (min compressor off time)|compressor_min_off_time|0|50|1|min
+P|Pr2|CCt|Continuous cycle duration|other|0.0|24.0|0.0|h
+P|Pr2|CCS|Set point for continuous cycle|other|-55.0|150.0|3|°C
+P|Pr2|COn|Compressor ON time with faulty probe|compressor_on_time_probe_fault|0|255|15|min
+P|Pr2|COF|Compressor OFF time with faulty probe|compressor_off_time_probe_fault|0|255|30|min
+P|Pr1|CH|Action type (CL cooling, Ht heating)|other|||CL|
+P|Pr2|CF|Temperature unit (°C/°F)|display_unit|||°C|
+P|Pr1|rES|Display resolution (in integer, dE decimal)|other|||dE|
+P|Pr2|dLy|Display update delay|other|0|20.0|0|min
+P|Pr1|IdF|Interval between defrosts|defrost_interval|1|120|8|h
+P|Pr1|MdF|Defrost duration|defrost_max_duration|0|255|20|min
+P|Pr2|dFd|Display during defrost (rt, it, SEt, DEF)|display_during_defrost|||it|
+P|Pr2|dAd|Max display delay after defrost|other|0|255|30|min
+P|Pr2|ALc|Alarm reference (Ab absolute, rE relative)|other|||Ab|
+P|Pr1|ALU|High temperature alarm|high_temp_alarm|SET|110|110|°C
+P|Pr1|ALL|Low temperature alarm|low_temp_alarm|-50.0|SET|-50.0|°C
+P|Pr2|AFH|Temperature alarm recovery differential|other|0.1|25.5|1|K
+P|Pr2|ALd|Temperature alarm delay|alarm_delay|0|255|15|min
+P|Pr2|dAo|Temperature alarm bypass after power-up|other|0|23h50m|1.3|h
+P|Pr2|AP2|Probe for condenser alarm|other|||P4|
+P|Pr2|AL2|Condenser low temperature alarm|other|-55|150|-40|°C
+P|Pr2|AU2|Condenser high temperature alarm|other|-55|150|110|°C
+P|Pr2|AH2|Condenser alarm recovery differential|other|0.1|25.5|5|K
+P|Pr2|Ad2|Condenser alarm delay|other|0|254|15|min
+P|Pr2|dA2|Condenser alarm bypass after power-up|other|0|23h50m|1.3|h
+P|Pr2|bLL|Compressor off on condenser low alarm|other|n|Y|n|
+P|Pr2|AC2|Compressor off on condenser high alarm|other|n|Y|n|
+P|Pr2|tbA|Silence alarm relay by key press|other|n|y|y|
+P|Pr2|oA1|Second relay function|other|||Lig|
+P|Pr2|AoP|Alarm relay polarity|other|oP|cL|cL|
+P|Pr1|i1P|Digital input polarity|other|oP|CL|cL|
+P|Pr1|i1F|Digital input function|digital_input_config|||dor|
+P|Pr1|did|Digital input alarm / door alarm delay|door_alarm_delay|0|255|15|min
+P|Pr2|nPS|Pressure switch activations before alarm|other|0|15|15|
+P|Pr2|odc|Compressor and fan state with door open|other|||no|
+P|Pr2|rrd|Restart outputs after door alarm|other|n|Y|y|
+P|Pr2|HES|Set point shift in energy saving|other|-30|30|0|K
+P|Pr2|Adr|Serial (Modbus) address|network_address|0|247|1|
+P|Pr1|PbC|Probe type (Ptc/ntc)|other|||ntc|
+P|Pr2|onF|ON/OFF key function|other|||nu|
+A|P1|Room probe failure|sensor|Check probe wiring; compressor runs on COn/COF
+A|P3|Third probe failure|sensor|Check third probe
+A|P4|Fourth probe failure|sensor|Check fourth probe
+A|HA|High temperature alarm|temperature|Check for overheating
+A|LA|Low temperature alarm|temperature|Check for overcooling
+A|HA2|Condenser high temperature|temperature|Check condenser cooling; compressor per AC2
+A|LA2|Condenser low temperature|temperature|Check condenser sensor; compressor per bLL
+A|dA|Door open|door/DI|Close the door
+A|EA|External alarm|door/DI|Check external device
+A|CA|Serious external alarm (i1F=bAL) or pressure switch alarm (i1F=PAL)|door/DI|Check external device / pressure switch; outputs off

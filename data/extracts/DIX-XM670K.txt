@@ -1,0 +1,64 @@
+ACCESS|Hold SET + DOWN for a few seconds until the display blinks to open the user list (Pr1). For the hidden list (Pr2), select "Pr2" in Pr1, press SET and enter the security code 321 digit by digit with UP/DOWN and SET; alternatively hold SET + DOWN for 30 seconds right after power-on. Press SET to store a value and move on; exit with SET + UP or wait 15 seconds.
+P|Regulation|SEt|Set point|setpoint|LS|US|2.0|°C
+P|Regulation|Hy|Differential|differential|||2.0|K
+P|Regulation|Int|Integral time for room PI regulator (XM679K)|other|0|255|150|s
+P|Regulation|CrE|Continuous regulation (XM679K)|other|||n|
+P|Regulation|LS|Min set point|setpoint_min_limit|-55.0|SET|-30|°C
+P|Regulation|US|Max set point|setpoint_max_limit|SET|150.0|20|°C
+P|Regulation|odS|Output delay at start-up|compressor_start_delay|0|255|0|min
+P|Regulation|AC|Anti-short-cycle delay|compressor_min_off_time|0|60|0|min
+P|Regulation|CCt|Continuous cycle duration|other|0.0|24.0|0.0|h
+P|Regulation|CCS|Continuous cycle set point|other|-55.0|150.0|2.0|°C
+P|Regulation|Con|Valve/compressor ON time with faulty probe|compressor_on_time_probe_fault|0|255|15|min
+P|Regulation|CoF|Valve/compressor OFF time with faulty probe|compressor_off_time_probe_fault|0|255|30|min
+P|Display|CF|Temperature unit|display_unit|||°C|
+P|Display|PrU|Pressure mode (relative/absolute)|other|||rEL|
+P|Display|PMU|Pressure unit (bar, PSI, MPa)|other|||bAr|
+P|Display|PMd|Show pressure as temperature or pressure|other|||tEM|
+P|Display|rES|Resolution (in integer, dE decimal)|other|||dE|
+P|Display|Lod|Probe on local display|other|||P1|
+P|Display|rEd|Probe on remote display|other|||P1|
+P|Display|dLy|Display update delay|other|0|24.0|0|min
+P|Probes|rPA|Regulation probe A|other|||P1|
+P|Probes|rPb|Regulation probe B|other|||nP|
+P|Probes|rPE|Virtual regulation probe mix|other|0|100|100|%
+P|EEV|FtY|Refrigerant type|refrigerant_type|||404|
+P|EEV|SSH|Superheat set point|superheat_setpoint||||K
+P|EEV|CyP|Valve cycle period|other|1|15|6|s
+P|EEV|Pb|Superheat proportional band|other||||K
+P|EEV|rS|Superheat band offset|other||||K
+P|EEV|inC|Superheat integration time|other|0|255|120|s
+P|EEV|PEO|Valve opening with probe error|other|0|100|50|%
+P|EEV|PEd|Delay before stop on probe error|other|0|239|On|s
+P|EEV|OPE|Start-up opening|other|0|100|85|%
+P|EEV|SFd|Start function duration|other|0.0|42.0|1.3|min
+P|EEV|OPd|Opening after defrost|other|0|100|100|%
+P|EEV|Pdd|Post-defrost function duration|other|0.0|42.0|1.3|min
+A|P1|Probe 1 failure|sensor|Check wiring; output runs on Con/CoF
+A|P2|Probe 2 failure|sensor|Defrost ends on time; check evaporator probe
+A|P3|Probe 3 failure|sensor|Check probe 3
+A|P4|Probe 4 failure|sensor|Check probe 4
+A|P5|Probe 5 failure|sensor|Check probe 5
+A|P6|Probe 6 failure|sensor|Check probe 6
+A|PPF|Slave not receiving shared pressure|pressure|Check LAN link to master transducer
+A|CPF|Remote probe 4 not working|sensor|Check probe 4 and remote link
+A|HA|High temperature alarm|temperature|Check cooling and set point
+A|LA|Low temperature alarm|temperature|Check set point and limits
+A|HAd|Defrost probe high temperature|defrost|Check defrost settings
+A|LAd|Defrost probe low temperature|defrost|Check defrost probe
+A|HAF|Fan probe high temperature|temperature|Check fan probe
+A|LAF|Fan probe low temperature|temperature|Check fan probe
+A|StP|Regulation paused|other|Normal during pause interval
+A|PAL|Pressure switch lockout (outputs off)|door/DI|Check pressure switch
+A|dA|Door open|door/DI|Close the door
+A|EA|External alarm|door/DI|Check external device
+A|CA|Serious external alarm (outputs off)|door/DI|Check external device
+A|LOP|Min operating pressure reached|pressure|Check suction pressure
+A|MOP|Max operating pressure reached|pressure|Check suction pressure
+A|LSH|Low superheat (valve closed)|other|Check superheat and valve
+A|MSH|High superheat|other|Check valve and refrigerant charge
+A|rtC|Clock settings lost|system/communication|Set the clock; defrost runs on interval meanwhile
+A|rtF|Clock failure|system/communication|Service the controller
+A|EE|EEPROM failure (outputs off)|system/communication|Service the controller
+A|Err|Hot key upload/download error|system/communication|Repeat the transfer
+A|noL|Keyboard cannot reach controller|system/communication|Check connection

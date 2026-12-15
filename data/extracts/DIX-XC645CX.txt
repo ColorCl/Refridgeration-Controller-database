@@ -1,0 +1,84 @@
+ACCESS|User level (Pr1): hold SET + DOWN for 3 seconds, press SET to edit a value, change it with UP/DOWN and press SET to store. Hidden level (Pr2): in Pr1 select "Pr2", press SET and enter the code 3210 digit by digit with UP/DOWN and SET. Exit with SET + UP or let the menu time out (changes are kept).
+P|Pr1|StC1|Compressor set point|setpoint|LSE|HSE|-10.0|°C/bar
+P|Pr1|SEtF|Fan (condenser) set point|other|LSF|HSF|30.0|°C/bar
+P|Pr2|Pbd|Compressor proportional band / neutral zone|differential|0.1|30.0|5.0|°C/bar
+P|Pr2|rS|Proportional band offset|other|-12.0|12.0|0.0|°C/bar
+P|Pr2|inC|Integral time (PI)|other|0|999|500|s
+P|Pr2|SUt|Digital valve energised at start-up|other|0|3|2|s
+P|Pr2|tdS|Digital scroll cycle time|other|10|40|15|s
+P|Pr2|PM|Digital compressor min capacity|other|10|PMA|30|%
+P|Pr2|PMA|Digital compressor max capacity|other|PM|100|100|%
+P|Pr2|ton|Time at PMA before starting a load|other|0|255|60|s
+P|Pr2|toF|Time at PM before stopping a load|other|0|255|30|s
+P|Pr2|MinP|Min capacity for lubrication check|other|0|100|0|%
+P|Pr2|oFon|Min off time before same compressor restarts|compressor_min_off_time|0|255||min
+P|Pr2|onon|Min time between two starts of same compressor|other|0|255||min
+P|Pr2|don|Delay between starts of two compressors|other|0|99.5||min
+P|Pr2|doF|Delay between stops of two compressors|other|0|99.5||min
+P|Pr2|donF|Min time a stage stays on|compressor_min_on_time|0|99.5||min
+P|Pr2|MAon|Max continuous compressor ON time (0 = off)|other|0|24||h
+P|Pr2|Fon|Delay between starts of two fans|other|0|255||s
+P|Pr2|FoF|Delay between stops of two fans|other|0|255||s
+P|Pr2|LSE|Min compressor set point|setpoint_min_limit||||°C/bar
+P|Pr2|HSE|Max compressor set point|setpoint_max_limit||||°C/bar
+P|Pr2|PA04|Probe 1 reading at 4 mA|pressure_transmitter_range|-1.0|PA20|-0.5|bar
+P|Pr2|PA20|Probe 1 reading at 20 mA|pressure_transmitter_range|PA04|61.0|11.0|bar
+P|Pr2|FA04|Probe 2 reading at 4 mA|pressure_transmitter_range|-1.0|FA20|0.0|bar
+P|Pr2|FA20|Probe 2 reading at 20 mA|pressure_transmitter_range|FA04|61.0|30.0|bar
+P|Pr2|CAL|Probe 1 calibration|probe_calibration|-12.0|12.0|0.0|°C/bar
+P|Pr2|FCAL|Probe 2 calibration|probe_calibration|-12.0|12.0|0.0|°C/bar
+P|Pr2|O3|Probe 3 calibration|probe_calibration|-12.0|12.0|0.0|°C/bar
+P|Pr2|O4|Probe 4 calibration|probe_calibration|-12.0|12.0|0.0|K
+P|Pr2|P1C|Probe 1 type (nP, Cur 4-20 mA, rat 0-5 V, NTC)|other|||Cur|
+P|Pr2|P2C|Probe 2 type|other|||Cur|
+P|Pr2|P3C|Probe 3 type|other|||nP|
+P|Pr2|P4C|Probe 4 type|other|||nP|
+P|Pr2|FtyP|Refrigerant type|refrigerant_type|||404|
+P|Pr2|dEU|Display as temperature or pressure|other|||tPr|
+P|Pr2|CF|Temperature unit|display_unit|||°C|
+P|Pr2|PMU|Pressure unit|other|||bar|
+P|Pr2|dGty|Digital compressor type (scroll/stream)|other|||SCrL|
+P|Pr2|StP|Valve output polarity|other|||oP|
+P|Pr2|ALMr|Manual reset of compressor/fan alarms|other|||no|
+P|Pr2|iF01-iF07|Digital input 1-7 functions|digital_input_config|||oA1-oA4, LP1, HP, LL|
+P|Pr2|iP01-iP07|Digital input polarity|other|||cL|
+P|Pr2|d1d|DI1 activation delay|other|0|255|0|s
+P|Pr2|did|Liquid level alarm delay|other|0|255|20|min
+P|Pr2|didA|External alarm delay|other|0|255|20|min
+P|Pr2|LAL|Low pressure alarm (compressors)|other|PA04|HAL||bar
+P|Pr2|HAL|High pressure alarm (compressors)|other|LAL|PA20||bar
+P|Pr2|tAo|Compressor pressure alarm delay|alarm_delay|0|255||min
+P|Pr2|LAF|Low pressure alarm (fans)|other|FA04|HAF||bar
+P|Pr2|HAF|High pressure alarm (fans)|other|LAF|FA20||bar
+P|Pr2|AFd|Fan pressure alarm delay|other|0|255||min
+P|Pr2|dLd|Discharge temperature alarm delay|other|0|15||min
+P|Pr2|PEn|LP switch trips before lockout|other|0|15||
+P|Pr2|PEI|LP switch trip counting window|other|0|15||min
+P|Pr2|PnF|HP switch trips before lockout|other|0|15||
+P|Pr2|PiF|HP switch trip counting window|other|1|15||min
+P|Pr2|SEr|Service interval|other|1|9990||h
+P|Pr2|Adr|Modbus address|network_address|1|247||
+P|Pr2|ASH0|Low superheat pre-alarm differential|other|0.1|30.0||K
+P|Pr2|ASH2|Low superheat alarm threshold|other|0.1|15.0||K
+P|Pr2|ASH3|Low superheat alarm delay|other|0|255||s
+A|E01L|Electronic low pressure cut-out|pressure|Compressors off until suction pressure recovers
+A|E0L1|Mechanical LP switch open|pressure|Check suction pressure and switch wiring
+A|E0H|HP switch open|pressure|Check condenser and fans
+A|P1|Suction probe failure|sensor|Check probe wiring and range
+A|P2|Condenser probe failure|sensor|Check probe wiring and range
+A|P3|Probe 3 failure|sensor|Check probe
+A|P4|Probe 4 failure|sensor|Check probe
+A|EA1-EA6|Load safety input active (load 1-6)|door/DI|Load off; check its protection device
+A|C1-LA|Suction pressure below LAL|pressure|Check suction side
+A|F-LA|Condensing pressure below LAF|pressure|Check condenser side
+A|C1-HA|Suction pressure above HAL|pressure|Check suction side
+A|F-HA|Condensing pressure above HAF|pressure|Check fans and condenser
+A|A5|Liquid level input active|other|Check receiver level
+A|A12|Configuration error (outputs/probes)|other|Correct output and probe settings
+A|A14|Maintenance due|system/communication|Reset running hours after service
+A|dtL|Discharge temperature too high|temperature|Digital compressor off; check discharge temperature
+A|InF|Inverter fan input active|other|Analog fan output off until input clears
+A|FC01|Running-proof failure compressor (auto reset)|other|Compressor restarts after safety timers
+A|LC01|Repeated running-proof failures (manual reset)|other|Check contactor feedback, reset manually
+A|PrSH|Low superheat pre-alarm|temperature|Check expansion valve and superheat
+A|ALSH|Low superheat alarm|temperature|Compressors may stop (ASH4); check superheat

@@ -12,3 +12,5 @@ CAR-EVDEVOLUTIONTWIN: access text taken from the EVD evolution (single) manual, 
 CAR-UCHILLER3: manual cut at 120k chars; partial parameter list, no alarm table.
 CAR-EVDICE, CAR-HEOS, CAR-CPCO, CAR-PCOWEB, CAR-PR300, CAR-PR300T: manuals longer than the fetch limit and/or application-dependent (cpCO programmable, pCOWeb gateway); not extracted.
 Carel in general: full tables need the PDF read locally (e.g. pdftotext on Kim's PC), the web fetch stops at 120k characters.
+DIX-XM670K: manual cut at 100k chars; defrost, fan, alarm and DI parameters not reached.
+DIX-IPG108: linked document is a sales leaflet, no parameter list.

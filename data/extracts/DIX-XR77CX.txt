@@ -1,0 +1,108 @@
+ACCESS|Hold SET + DOWN for 3 seconds to open the user menu (Pr1). Pick a parameter, press SET to show the value, change it with UP/DOWN and press SET to store it. For the hidden menu (Pr2), enter Pr1, release, then hold SET + DOWN for more than 7 seconds. No password is listed. Exit with SET + UP or wait 15 seconds (values are stored on timeout).
+P|Regulation|SEt|Set point|setpoint|LS|US|-5.0|°C
+P|Regulation|HY|Differential|differential|0.1|25.5|2.0|K
+P|Regulation|LS|Min set point|setpoint_min_limit|-100|SET|-50.0|°C
+P|Regulation|US|Max set point|setpoint_max_limit|SET|150|110|°C
+P|Regulation|ot|Thermostat probe calibration|probe_calibration|-12.0|12.0|0.0|K
+P|Regulation|P2P|Evaporator probe present|other|||Y|
+P|Regulation|oE|Evaporator probe calibration|probe_calibration|-12.0|12.0|0.0|K
+P|Regulation|P3P|Third probe present (n = terminals used as DI)|other|||n|
+P|Regulation|o3|Third probe calibration|probe_calibration|-12.0|12.0|0|K
+P|Regulation|P4P|Fourth probe present|other|||n|
+P|Regulation|o4|Fourth probe calibration|probe_calibration|-12.0|12.0|0|K
+P|Regulation|odS|Output delay at power-up|compressor_start_delay|0|255|0|min
+P|Regulation|AC|Anti-short-cycle delay|compressor_min_off_time|0|50|1|min
+P|Regulation|rtr|Regulation mix P1/P2 (100 = P1)|other|0|100|100|%
+P|Regulation|CCt|Continuous cycle duration|other|0.0|24h00|0.0|h
+P|Regulation|CCS|Set point for continuous cycle|other|-55|150|-5|°C
+P|Regulation|Con|Compressor ON time with faulty probe|compressor_on_time_probe_fault|0|255|15|min
+P|Regulation|CoF|Compressor OFF time with faulty probe|compressor_off_time_probe_fault|0|255|30|min
+P|Display|CF|Temperature unit|display_unit|||°C|
+P|Display|rES|Resolution (dE decimal, in integer)|other|||dE|
+P|Display|Lod|Probe shown on display|other|||P1|
+P|Display|rEd|Probe shown on X-REP remote display|other|||P1|
+P|Display|dLY|Display delay for rising temperature|other|0|20 min|0|min
+P|Display|dtr|Probe mix for display|other|1|99|50|%
+P|Defrost|EdF|Defrost mode (rtC clock, in interval)|other|||rtC|
+P|Defrost|tdF|Defrost type (EL heater, in hot gas)|defrost_type|||EL|
+P|Defrost|dFP|Probe for defrost end|other|||P2|
+P|Defrost|dSP|Probe for second evaporator defrost end|other|||nP|
+P|Defrost|dtE|Defrost end temperature|defrost_end_temp|-55|50.0|8|°C
+P|Defrost|dtS|Second evaporator defrost end temperature|defrost_end_temp|-55|50.0|8|°C
+P|Defrost|idF|Interval between defrosts|defrost_interval|0|120|6|h
+P|Defrost|MdF|Max defrost duration|defrost_max_duration|0|255|30|min
+P|Defrost|MdS|Max defrost duration, second evaporator|defrost_max_duration|0|255|30|min
+P|Defrost|dSd|Defrost start delay|other|0|255|0|min
+P|Defrost|dFd|Display during defrost (rt, it, SEt, dEF)|display_during_defrost|||it|
+P|Defrost|dAd|Max display hold after defrost|other|0|255|30|min
+P|Defrost|Fdt|Drip time|drip_time|0|120|0|min
+P|Defrost|dPo|Defrost at start-up|defrost_at_startup|||n|
+P|Defrost|dAF|Defrost delay after fast freezing|other|0.0|24h00|0.0|h
+P|Fans|FnC|Fan mode (C-n, o-n, C-Y, o-Y)|fan_mode|||o-n|
+P|Fans|Fnd|Fan delay after defrost|fan_delay_after_defrost|0|255|10|min
+P|Fans|FCt|Temperature gap forcing fans on (0 = off)|other|0|50|10|K
+P|Fans|FSt|Fan stop temperature|fan_stop_temp|-55|50.0|2|°C
+P|Fans|Fon|Fan ON time with compressor off|other|0|15|0|min
+P|Fans|FoF|Fan OFF time with compressor off|other|0|15|0|min
+P|Fans|FAP|Probe for fan control|other|||P2|
+P|Aux relay|ACH|Auxiliary thermostat action (CL cooling, Ht heating)|other|||CL|
+P|Aux relay|SAA|Auxiliary relay set point|other|-100|150|0.0|°C
+P|Aux relay|SHY|Auxiliary relay differential|other|0.1|25.5|2.0|K
+P|Aux relay|ArP|Probe for auxiliary relay|other|||nP|
+P|Aux relay|Sdd|Auxiliary relay off during defrost|other|||n|
+P|Alarms|ALP|Probe for temperature alarm|other|||P1|
+P|Alarms|ALC|Alarm mode (Ab absolute, rE relative)|other|||Ab|
+P|Alarms|ALU|High temperature alarm|high_temp_alarm|-100|150|110.0|°C
+P|Alarms|ALL|Low temperature alarm|low_temp_alarm|-100|150|-50.0|°C
+P|Alarms|AFH|Alarm recovery differential|other|0.1|25.5|2.0|K
+P|Alarms|ALd|Temperature alarm delay|alarm_delay|0|255|15|min
+P|Alarms|dAo|Temperature alarm bypass after start-up|other|0.0|24h00|1.3|h
+P|Condenser alarm|AP2|Probe for condenser alarm|other|||P4|
+P|Condenser alarm|AL2|Condenser low temperature alarm|other|-100|150|-40|°C
+P|Condenser alarm|AU2|Condenser high temperature alarm|other|-100|150|110|°C
+P|Condenser alarm|AH2|Condenser alarm recovery differential|other|0.1|25.5|5|K
+P|Condenser alarm|Ad2|Condenser alarm delay|other|0|254|15|min
+P|Condenser alarm|dA2|Condenser alarm bypass after start-up|other|0.0|24h00|1.3|h
+P|Condenser alarm|bLL|Compressor off on condenser low alarm|other|||n|
+P|Condenser alarm|AC2|Compressor off on condenser high alarm|other|||n|
+P|Outputs|tbA|Silence alarm relay by key press|other|||Y|
+P|Outputs|oA3|Second relay function|other|||LiG|
+P|Outputs|SbL|Light state in Sabbath mode|other|||n|
+P|Outputs|AoP|Alarm relay polarity|other|||CL|
+P|Digital inputs|i1P|DI1 polarity|other|||CL|
+P|Digital inputs|i1F|DI1 function (dor, dEF)|digital_input_config|||dor|
+P|Digital inputs|i2P|DI2 polarity|other|||CL|
+P|Digital inputs|i2F|DI2 function (EAL, bAL, PAL, dor, dEF, ES, AUS, Htr, FAn, HdF, onF)|digital_input_config|||EAL|
+P|Digital inputs|did|Digital input alarm delay|other|0|255|15|min
+P|Digital inputs|doA|Door open alarm delay|door_alarm_delay|0|255|15|min
+P|Digital inputs|nPS|Pressure switch activations before alarm|other|0|15|15|
+P|Digital inputs|odC|Compressor and fan state with door open|other|||F-C|
+P|Digital inputs|rrd|Restart outputs after door alarm|other|||Y|
+P|Energy saving|HES|Set point shift in energy saving|other|-30|30|0|K
+P|Energy saving|iLE|Energy saving start, workdays|other|0.0|23h50|0.0|h
+P|Energy saving|dLE|Energy saving length, workdays|other|0|23h50|0|h
+P|Energy saving|iSE|Energy saving start, holidays|other|0|23h50|0.0|h
+P|Energy saving|dSE|Energy saving length, holidays|other|0|24h00|0|h
+P|Clock|Hur|Current hour|other|0|23||h
+P|Clock|Min|Current minute|other|0|59||min
+P|Clock|dAY|Current weekday|other||||
+P|Clock|Hd1|First weekly holiday|other|||nu|
+P|Clock|Hd2|Second weekly holiday|other|||nu|
+P|Clock|Ld1-Ld6|Workday defrost start times 1-6 (nu = off)|other|0.0|23h50|6.0 / 13.0 / 21.0 / nu|h
+P|Clock|Sd1-Sd6|Holiday defrost start times 1-6 (nu = off)|other|0.0|23h50|6.0 / 13.0 / 21.0 / nu|h
+P|Other|Adr|Modbus address|network_address|1|247|1|
+P|Other|PbC|Probe type (Pt1000 or ntC)|other|||ntC|
+P|Other|onF|ON/OFF key function (nu, oFF, ES)|other|||nu|
+A|P1|Thermostat probe failure|sensor|Check wiring; compressor runs on Con/CoF
+A|P2|Evaporator probe failure|sensor|Check wiring; defrost ends on time
+A|P3|Third probe failure|sensor|Check wiring
+A|P4|Fourth probe failure|sensor|Check wiring
+A|HA|High temperature alarm|temperature|Check load and cooling
+A|LA|Low temperature alarm|temperature|Check set point
+A|HA2|Condenser high temperature|temperature|Check condenser airflow and cleanliness
+A|LA2|Condenser low temperature|temperature|Check sensor and condenser
+A|dA|Door open|door/DI|Close the door
+A|EA|External alarm|door/DI|Check external device
+A|CA|Serious external alarm (bAL) or pressure switch alarm (PAL), outputs off|door/DI|Check external device / pressure switch; power cycle after PAL
+A|rtc|Real-time clock alarm|system/communication|Set time and date
+A|rtF|Real-time clock board failure|system/communication|Contact service
