@@ -10,7 +10,8 @@ CAR-MPXONE: parameter table pages 75-82 and alarm table page 89 read in a browse
 CAR-UCHILLER: parameter tables (pages 86-93) and alarm list (pages 110-111) read in a browser; read-only dashboard values and the speed drive alarm log left out.
 CAR-EVDEVOLUTIONTWIN: driver A parameter table (p. 36-41) and alarm table (p. 51-52) read from the twin manual; driver B table (p. 42-46) not copied separately (same parameters). The "Unit of measure" row at the foot of p. 38 was not legible and is left out.
 CAR-UCHILLER3: full pLD keypad parameter list (p. 23-24) and alarm table A001-A111 (p. 73-75). The longer pGD list (p. 25-40, EEV driver settings etc.) is only partly included.
-CAR-EVDICE, CAR-CPCO, CAR-PCOWEB, CAR-PR300, CAR-PR300T: manuals longer than the fetch limit and/or application-dependent (cpCO programmable, pCOWeb gateway); not extracted.
+CAR-EVDICE, CAR-CPCO, CAR-PCOWEB: manuals longer than the fetch limit and/or application-dependent (cpCO programmable, pCOWeb gateway); not extracted.
+CAR-PR300, CAR-PR300T: parameter table is about 22 dense pages by screen (mask) index (pR300 manual p. 51-72); section 8 describes alarm handling but has no code table. Not extracted yet; can be read page by page in the browser if wanted.
 Carel in general: full tables need the PDF read locally (e.g. pdftotext on Kim's PC), the web fetch stops at 120k characters.
 DIX-XM670K: full parameter list (all groups) from manual 026-1218 r5.4; ranges in °C/K; trA/SOA/SdP/ASr/PbA/AMi/AMA/AMt have no default in our copy.
 DIX-IPG108: linked document is a sales leaflet, no parameter list.
