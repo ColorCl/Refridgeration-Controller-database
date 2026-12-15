@@ -16,3 +16,7 @@ DIX-XM670K: manual cut at 100k chars; defrost, fan, alarm and DI parameters not 
 DIX-IPG108: linked document is a sales leaflet, no parameter list.
 ELI-IDPLUS961: manual page covers 961/974 (971 not covered); 961 rows filtered from the shared list.
 ELI-FREEEVO: programmable controller, parameters depend on the application; not extracted.
+SIE-POL688: linked page is a document listing (data sheet, Climatix programmable); not extracted.
+COP-EC2-551 / COP-EC2-XC645CX: linked document is a French replacement guide, no parameter list.
+BIT-CM-RC-01: configured in BITZER BEST software; access text and discharge-gas alarms only.
+Eckelmann and Wurm: manuals need a login or a JS viewer; not extracted.

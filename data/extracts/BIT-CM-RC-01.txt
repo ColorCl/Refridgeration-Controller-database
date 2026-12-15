@@ -1,0 +1,4 @@
+ACCESS|The module has no keypad menu: connect with BITZER BEST SOFTWARE on a PC or mobile device, by Bluetooth or with a BEST interface converter on CN14. Click NEW, choose CM-RC-01 and CONNECT; the Bluetooth password is 8670 from firmware 2.6.58.00 (2 on earlier firmware). Settings are in the CONFIGURATION menu, capacity limits under CONTROL FUNCTIONS; Modbus baud rate under communication (standard 19.2 kbps).
+A|Discharge gas warning (140 °C)|Discharge gas temperature warning|temperature|Check operating limits and lubrication
+A|Discharge gas fault (150 °C)|Discharge gas over limit, compressor switches off|temperature|Find and fix the cause before restart
+A|Discharge gas reset (135 °C)|Level where the lockout can be reset|temperature|Reset only after discharge gas has cooled to this level
